@@ -260,5 +260,5 @@ domain/memo/
 | `docs/service.md` | 확인, 변경 없음 | §5 흐름도는 원장 중심이고 보호자 탐색 경험(메모·체크리스트·북마크·비교) 노드가 없음. 이 티켓에서 추가하지 않음 — 유치원 부가 기능 슬라이스가 다 들어온 뒤 한 번에 반영 여부 판단(별도) |
 | `docs/conventions/api-contract.md` | 확인, 변경 없음 | 날짜포맷 규약은 KD3-495(`§2`)로 이미 dev에 존재 — memo는 `LocalDate`만 씀(C6). memo 전용 판단 기준(템플릿 위치·JSON 저장)은 `domains/memo.md` |
 | `docs/adr/` | 해당 없음 | 신규 결정 없음 — 버전·컷오버는 ADR 0011/0012 그대로 적용. `MediaPurpose` 확장·슬라이스 분해는 이 문서·`domains/memo.md`에 기록 |
-| Flyway migration | 신규 | `V10__create_memos.sql`, `V11__create_memo_photos.sql`, `V12__create_checklist_submissions.sql` |
+| Flyway migration | 신규 | `V10__create_memos.sql`, `V11__create_memo_photos.sql`, `V12__create_checklist_submissions.sql` (`dev` 병합 시 `V13`~`V15`로 번호 변경) |
 | Notion API 명세 | 미완(사람 몫) | v1 memo/checklist 6개 엔드포인트 |

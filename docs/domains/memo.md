@@ -13,9 +13,9 @@
 
 | 저장소 | 이름 | 비고 |
 |---|---|---|
-| MySQL (JPA) | `memos` (V10) | `(user_code, target_id)` 유니크 1행 = 메모 텍스트. `user_code`는 auth 토큰 subject(`UserCode`), `target_id`는 `kindergartens.naver_place_id`. FK 제약 없음. 레거시 `free_memo`의 "매 저장 새 row + 히스토리"를 폐기하고 원자적 upsert 1행으로 재설계 |
-| MySQL (JPA) | `memo_photos` (V11) | `(user_code, target_id, object_key)` 유니크. **`memos` row에 매이지 않고 `(user_code, target_id)`를 직접 키로 갖는다** — 텍스트와 독립된 기능. 개별 추가·삭제, 유치원당 최대 5장(애플리케이션 검증). `object_key`는 `media` commit 후 영구 key(`memo/{userCode}/{filename}`). `BaseEntity` 미상속(라이프사이클을 도메인이 관리) |
-| MySQL (JPA) | `checklist_submissions` (V12) | `(user_code, target_id)` 유니크 1행. `answers`는 `{questionCode: value}` JSON 문자열을 담는 **`TEXT` 컬럼**(`AttributeConverter`) — 통째로만 읽고 써서 JSON 타입 불필요. `template_version`은 답변 시점 템플릿 버전. 원자적 upsert. 레거시 `checklist_submission` + `checklist_answer`(폴리모픽 4컬럼)를 통합 |
+| MySQL (JPA) | `memos` (V13) | `(user_code, target_id)` 유니크 1행 = 메모 텍스트. `user_code`는 auth 토큰 subject(`UserCode`), `target_id`는 `kindergartens.naver_place_id`. FK 제약 없음. 레거시 `free_memo`의 "매 저장 새 row + 히스토리"를 폐기하고 원자적 upsert 1행으로 재설계 |
+| MySQL (JPA) | `memo_photos` (V14) | `(user_code, target_id, object_key)` 유니크. **`memos` row에 매이지 않고 `(user_code, target_id)`를 직접 키로 갖는다** — 텍스트와 독립된 기능. 개별 추가·삭제, 유치원당 최대 5장(애플리케이션 검증). `object_key`는 `media` commit 후 영구 key(`memo/{userCode}/{filename}`). `BaseEntity` 미상속(라이프사이클을 도메인이 관리) |
+| MySQL (JPA) | `checklist_submissions` (V15) | `(user_code, target_id)` 유니크 1행. `answers`는 `{questionCode: value}` JSON 문자열을 담는 **`TEXT` 컬럼**(`AttributeConverter`) — 통째로만 읽고 써서 JSON 타입 불필요. `template_version`은 답변 시점 템플릿 버전. 원자적 upsert. 레거시 `checklist_submission` + `checklist_answer`(폴리모픽 4컬럼)를 통합 |
 | 리소스 파일 | `resources/checklists/registration.ko-KR.json` | 상담 체크리스트 템플릿. **DB 테이블 없음** — 레거시 `checklist_template`/`checklist_section`/`checklist_question`/`question_option`은 미이관. 5섹션 13문항(TRI_STATE 12 + INTEGER 1). 기동 시 1회 로드해 (a) 템플릿 조회 응답 (b) 답변 저장 검증 (c) 답변 조회 시 문항 라벨 채우기에 모두 쓰인다 |
 
 ## 1. 불변식 · 제약

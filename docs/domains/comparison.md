@@ -13,7 +13,7 @@
 
 | 저장소 | 이름 | 비고 |
 |---|---|---|
-| MySQL (JPA) | `comparison_histories` (V13) | `(user_code, kindergarten_id_a, kindergarten_id_b)` 유니크 1행. `user_code`는 auth 토큰 subject(`UserCode`), `kindergarten_id_*`는 `kindergartens.naver_place_id`. **두 ID를 사전순 정렬해 저장** — `[A,B]`/`[B,A]`를 같은 이력으로 dedup(레거시 `HashSet` 동등성). `BaseEntity` 상속(`created_at`/`updated_at`/`deleted_at`). `compared_at` 컬럼 없이 `updated_at`을 comparedAt으로. FK 제약 없음 |
+| MySQL (JPA) | `comparison_histories` (V16) | `(user_code, kindergarten_id_a, kindergarten_id_b)` 유니크 1행. `user_code`는 auth 토큰 subject(`UserCode`), `kindergarten_id_*`는 `kindergartens.naver_place_id`. **두 ID를 사전순 정렬해 저장** — `[A,B]`/`[B,A]`를 같은 이력으로 dedup(레거시 `HashSet` 동등성). `BaseEntity` 상속(`created_at`/`updated_at`/`deleted_at`). `compared_at` 컬럼 없이 `updated_at`을 comparedAt으로. FK 제약 없음 |
 
 레거시 `comparison_history`(`userId` String + `kindergartenIds` CSV)를 재설계했다. 레거시는 임의 개수 ID를 담을 수 있는 CSV였으나 실제 비교는 항상 2곳이라 두 컬럼으로 고정했다.
 

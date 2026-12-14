@@ -70,7 +70,7 @@
 ## 구현 결과
 
 - `domain/bookmark` 정석형 헥사고날 슬라이스를 추가했다. 저장·해제·목록 유스케이스와 JPA 영속성, kindergarten·memo·auth 주소 조회 어댑터를 분리했다.
-- `V14__create_bookmarks.sql`은 `bookmarks` 테이블과 `(user_code, kindergarten_id)` 유니크, 사용자별 최신 저장순 인덱스를 만든다. `BaseEntity` 컬럼을 따르되 해제는 물리 삭제한다.
+- `V14__create_bookmarks.sql`은 `bookmarks` 테이블과 `(user_code, kindergarten_id)` 유니크, 사용자별 최신 저장순 인덱스를 만든다. `BaseEntity` 컬럼을 따르되 해제는 물리 삭제한다. (`dev` 병합 시 번호를 `V17`로 변경했다.)
 - 목록은 bookmark 저장 순서를 보존하면서 현재 존재하는 유치원만 카드로 조립한다. 유치원 카드 루트·카테고리·요금은 배치 조회해 목록 크기에 비례한 쿼리를 만들지 않는다. 메모는 `memoDate`, 거리는 `HOME` 우선의 `HOME`·`OTHER` 직선거리 문자열로 반환한다.
 - 관계 변경은 `PUT`·`DELETE /api/v1/kindergartens/{kindergartenId}/bookmark`로, 보관함 목록은 `GET /api/v1/users/me/bookmarks`로 변경했다. 목록 응답은 `kindergarten` 카드와 사용자별 `memoDate`·`distances`를 중첩한다.
 

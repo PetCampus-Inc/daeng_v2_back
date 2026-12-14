@@ -66,7 +66,7 @@ KD3-465 memo/checklist가 확립한 패턴을 따른다: `@AuthenticationPrincip
 ## 작업 범위
 
 1. **`domain/comparison` 슬라이스 생성** — `domain`/`application`/`adapter` 표준 헥사고날 구조.
-2. **Flyway `V13__create_comparison_histories.sql`**
+2. **Flyway `V13__create_comparison_histories.sql`** (`dev` 병합 시 번호를 `V16`으로 변경)
 
    ```sql
    CREATE TABLE comparison_histories (

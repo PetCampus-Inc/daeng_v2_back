@@ -1,4 +1,4 @@
-> 생성: 2026-08-02 13:45 · 최종 수정: 2026-09-16 23:18
+> 생성: 2026-08-02 13:45 · 최종 수정: 2026-12-14 11:18
 
 # 데이터 인벤토리
 
@@ -55,10 +55,11 @@
 | MySQL | `withdraw_reason` | 탈퇴 사유 | auth/user | auth/user | `REDESIGN` | `미착수` | 탈퇴 이력/사유 데이터 후보 | auth/user 슬라이스 | 보존 기간, 개인정보 삭제 정책 |
 | MySQL | `user_address` | 사용자 주소 | user/mypage | user/mypage | `REDESIGN` | `완료` | 사용자 저장 주소 후보. address 검색/좌표 변환 API와 별도 | mypage/address 슬라이스 (`POST /api/v0/mypage/address`) | HOME 주소 필수 여부, 좌표 저장 여부, 주소 타입 |
 | MySQL | `user_notification_setting` | user_notification_setting | user/notification | notification | `REDESIGN` | `미착수` | 사용자 알림 설정 후보. 레거시는 KD3-287에서 이 테이블을 건드리지 않고 `notification_preference`를 새로 만들어 두 개가 공존한다 | notification 슬라이스 | 두 테이블 중 어느 쪽이 진실인지 확정하고 신규 서버에서는 하나로 합친다 |
-| MySQL | `pet` | 반려견 | pet | pet | `REDESIGN` | `미착수` | 반려견 핵심 데이터 후보 | pet 슬라이스 | 보호자 관계, 대표 반려견, 삭제 정책 |
+| MySQL | `pet` | 반려견 | pet | pet | `REDESIGN` | `진행중` | 반려견 핵심 데이터 후보 | pet 슬라이스 ([`KD3-430`](../work/KD3-430-pet-domain-foundation-schema.md)) | HTTP API·유스케이스 구현 완료(KD3-431~434: `CreatePetController`/`GetPetController`/`GetPetsController`/`UpdatePetController`/`SetRepresentativeController`/`DeletePetController`와 대응 서비스), 기존 데이터 backfill 미착수 |
+| MySQL | `pets` | (초안 없음) | pet | pet | `REDESIGN` | `진행중` | 신규 스키마. 소유자·breed_id는 다른 도메인 애그리게잇에 대한 느슨한 참조(FK 제약 없음). 대표견 단일성은 `representative_user_id`(nullable, UNIQUE) 컬럼으로 DB가 보장 | pet 슬라이스 ([`KD3-430`](../work/KD3-430-pet-domain-foundation-schema.md)) | 활성 pet 0건 상태의 동시 등록(첫 pet 경쟁) 시 최대 5마리 보장은 `PetRegistrationConcurrencyTest`(Testcontainers MySQL)로 검증 완료(KD3-430, KD3-497에서 유스케이스 경유로 재검증) |
 | MySQL | `tb_breed` | 견종 | pet/reference | pet | `DROP` | `해당없음` | 레거시가 KD3-370에서 `breed_catalog`를 신설해 대체했고 프론트도 `GET /api/v0/breed-catalog`로 이전 | - | 잔존 참조가 없는지 확인 후 삭제. 기준 데이터는 `breed_catalog`로 단일화 |
-| MySQL | `bookmark` | 북마크 | bookmark | bookmark | `REDESIGN` | `진행중` | 신규 `bookmarks`(V14) — `user_code` + `kindergarten_id` 유니크, 사용자별 생성 시각 역순 조회 인덱스, 물리 삭제. [`KD3-470`](../work/KD3-470-kindergarten-bookmark.md) | bookmark 슬라이스 | 레거시 운영 데이터 이관은 범위 밖. 유치원 물리 삭제 시 고아 북마크를 목록에서 제외 |
-| MySQL | `comparison_history` | 비교 내역 | comparison | bookmark/comparison | `REDESIGN` | `진행중` | 신규 `comparison_histories`(V13)로 재설계 — `user_code` + 정렬된 두 유치원 ID, `updated_at`을 comparedAt으로, soft delete. 보존 무제한(레거시대로), 조회만 limit. [`KD3-496`](../work/KD3-496-comparison-history.md) | comparison 슬라이스 | 실데이터 이관은 범위 밖. soft-delete 물리 삭제 정책 미정 |
+| MySQL | `bookmark` | 북마크 | bookmark | bookmark | `REDESIGN` | `진행중` | 신규 `bookmarks`(V17) — `user_code` + `kindergarten_id` 유니크, 사용자별 생성 시각 역순 조회 인덱스, 물리 삭제. [`KD3-470`](../work/KD3-470-kindergarten-bookmark.md) | bookmark 슬라이스 | 레거시 운영 데이터 이관은 범위 밖. 유치원 물리 삭제 시 고아 북마크를 목록에서 제외 |
+| MySQL | `comparison_history` | 비교 내역 | comparison | bookmark/comparison | `REDESIGN` | `진행중` | 신규 `comparison_histories`(V16)로 재설계 — `user_code` + 정렬된 두 유치원 ID, `updated_at`을 comparedAt으로, soft delete. 보존 무제한(레거시대로), 조회만 limit. [`KD3-496`](../work/KD3-496-comparison-history.md) | comparison 슬라이스 | 실데이터 이관은 범위 밖. soft-delete 물리 삭제 정책 미정 |
 | MySQL | `tb_school` | 유치원 | school | school/owner | `REDESIGN` | `미착수` | 유치원 핵심 데이터 후보 | school/owner 슬라이스 | 원장 편집 오버라이드는 이 표 그대로 미착수. 크롤링 기반 읽기전용 대응은 신규 `kindergartens`(KD3-413, [`docs/domains/kindergarten.md`](../domains/kindergarten.md))로 별도 구축됨 — 이 테이블 자체를 이관한 게 아니다 |
 | MySQL | `tb_school_profile` | 유치원 프로필 | school/owner | school/owner | `REDESIGN` | `미착수` | 유치원 상세 프로필 후보 | owner-school-profile 슬라이스 | 영업시간, 주소, 좌표, 공개 상태. 크롤링 기반 영업시간은 신규 `kindergarten_business_hours`(KD3-413)로 별도 구축됨 |
 | MySQL | `tb_school_profile_image` | 유치원 프로필 이미지 | school/owner/media | school/owner/media | `REDESIGN` | `미착수` | 유치원 프로필 이미지 후보 | owner-school-profile 슬라이스 | S3 key 소유권, 정렬 순서 |
@@ -71,13 +72,13 @@
 | MySQL | `school_pet_membership` | 유치원 반려견 연결 내역 | owner/pet/school | owner-member | `REDESIGN` | `미착수` | 반려견-유치원 연결 후보 | owner-member 또는 pet-school 슬라이스 | 승인 상태, 보호자 관계, 초대 이력 |
 | MySQL | `attendance_record` | 알림장 | attendance | attendance | `REDESIGN` | `미착수` | 알림장/출석 기록 후보 | attendance 슬라이스 | 작성자 권한, 반려견/유치원 관계, 발송 상태 |
 | MySQL | `attendance_record_note_template` | 알림장 템플릿 | attendance | attendance | `REDESIGN` | `미착수` | 알림장 템플릿 후보 | attendance-template 슬라이스 | 유치원별 템플릿 소유권, 삭제 정책 |
-| MySQL | `free_memo` | 자유메모 | memo | memo | `REDESIGN` | `완료` | → 신규 `memos`(V10) | [`KD3-465`](../work/KD3-465-memo.md) | `(user_code, target_id)` 유니크 1행 upsert. `user_code`=토큰 subject. 레거시 "매 저장 새 row + 히스토리" 폐기 |
-| MySQL | `free_memo_photo` | 자유메모 사진 | memo/media | memo | `REDESIGN` | `완료` | → 신규 `memo_photos`(V11) | [`KD3-465`](../work/KD3-465-memo.md) | 메모 텍스트와 독립 기능 — `(user_code, target_id)` 직접 키(memo_id 없음), 개별 추가/삭제, 유치원당 ≤5. `object_key`=media commit 후 영구 key. 삭제 시 S3 object도 제거. 저장 실패로 참조 끊긴 orphan 정리 주체는 미결 |
+| MySQL | `free_memo` | 자유메모 | memo | memo | `REDESIGN` | `완료` | → 신규 `memos`(V13) | [`KD3-465`](../work/KD3-465-memo.md) | `(user_code, target_id)` 유니크 1행 upsert. `user_code`=토큰 subject. 레거시 "매 저장 새 row + 히스토리" 폐기 |
+| MySQL | `free_memo_photo` | 자유메모 사진 | memo/media | memo | `REDESIGN` | `완료` | → 신규 `memo_photos`(V14) | [`KD3-465`](../work/KD3-465-memo.md) | 메모 텍스트와 독립 기능 — `(user_code, target_id)` 직접 키(memo_id 없음), 개별 추가/삭제, 유치원당 ≤5. `object_key`=media commit 후 영구 key. 삭제 시 S3 object도 제거. 저장 실패로 참조 끊긴 orphan 정리 주체는 미결 |
 | MySQL | `checklist_template` | 체크리스트 템플릿 | memo | memo | `DROP` | `해당없음` | 미이관 — `resources/checklists/registration.ko-KR.json` 정적 리소스로 대체 | [`KD3-465`](../work/KD3-465-memo.md) | 관리자 편집·유치원별 템플릿 계획 없음(YAGNI) |
 | MySQL | `checklist_section` | 체크리스트 섹션 | memo | memo | `DROP` | `해당없음` | 미이관 — 정적 리소스로 대체 | [`KD3-465`](../work/KD3-465-memo.md) | - |
 | MySQL | `checklist_question` | 체크리스트 질문 | memo | memo | `DROP` | `해당없음` | 미이관 — 정적 리소스로 대체 | [`KD3-465`](../work/KD3-465-memo.md) | 실사용 타입은 TRI_STATE·INTEGER 2종뿐 |
 | MySQL | `question_option` | 체크리스트 질문 옵션 | memo | memo | `DROP` | `해당없음` | 미이관 — 미사용(옵션형 문항 없음) | [`KD3-465`](../work/KD3-465-memo.md) | - |
-| MySQL | `checklist_submission` | 체크리스트 제출 내역 | memo | memo | `REDESIGN` | `완료` | → 신규 `checklist_submissions`(V12) | [`KD3-465`](../work/KD3-465-memo.md) | `(user_code, target_id)` 1행 원자적 upsert(전체 교체). `template_version` 보존 |
+| MySQL | `checklist_submission` | 체크리스트 제출 내역 | memo | memo | `REDESIGN` | `완료` | → 신규 `checklist_submissions`(V15) | [`KD3-465`](../work/KD3-465-memo.md) | `(user_code, target_id)` 1행 원자적 upsert(전체 교체). `template_version` 보존 |
 | MySQL | `checklist_answer` | 체크리스트 답변 | memo | memo | `REDESIGN` | `완료` | → `checklist_submissions.answers` `TEXT` 컬럼에 통합 | [`KD3-465`](../work/KD3-465-memo.md) | 폴리모픽 4컬럼 → `{questionCode: value}` JSON 문자열. `value` 항상 문자열. 통째로만 읽고 써서 JSON 타입 대신 TEXT |
 | MySQL | `user_agreement` | (초안 없음) | auth/user | auth/user | `REDESIGN` | `완료` | **신규 서버에서 `user_agreements`로 확정**([`KD3-258`](../work/KD3-258-user-social-auth.md) V2). `(user_id, term_type)` unique, append-only라 `BaseEntity` 공통 컬럼 없이 `agreed_at`만 둔다 — 재제출해도 최초 동의 시각이 보존된다 | 확정됨 | 약관 버전 관리 필요 여부(현재 버전 개념 없음). 탈퇴 시 동의 이력 보존/삭제 정책 |
 | MySQL | `notification_preference` | (초안 없음) | notification | notification | `REDESIGN` | `미착수` | 사용자 알림 수신 설정 후보. `user_id` PK, `push_enabled` | notification 슬라이스 | `user_notification_setting`과 중복 개념인지 확정하고 하나로 통합 |
@@ -88,7 +89,7 @@
 | MySQL | `album_photo_favorite` | (초안 없음) | album | album/media | `REDESIGN` | `미착수` | 보호자 사진 즐겨찾기 후보. 사진·사용자 unique | album 슬라이스 | 연결 해제된 보호자의 즐겨찾기 보존 여부 |
 | MySQL | `attendance_checkinout` | (초안 없음) | attendance | attendance | `REDESIGN` | `미착수` | 등·하원 체크 상태 후보. pet/school/`school_pet_membership` FK, `attendance_date` 기준 unique | attendance 슬라이스 | `attendance_record`(알림장)와의 책임 분리, 취소 허용 범위 |
 | MySQL | `attendance_checkinout_event` | (초안 없음) | attendance | attendance | `REDESIGN` | `미착수` | 등·하원 이벤트 이력 후보. event_type과 occurred_at | attendance 슬라이스 | 이벤트 소싱 수준으로 유지할지, 보존 기간 |
-| MySQL | `breed_catalog` | (초안 없음) | pet/reference | pet | `REDESIGN` | `미착수` | 견종 기준 데이터 후보. CSV(385행) 시드, `display_order`는 제품이 정한 표시 순서 | pet 슬라이스 | 시드 갱신 주체와 주기. `tb_breed`를 대체하므로 둘을 함께 두지 않는다 |
+| MySQL | `breeds` | (초안 없음) | pet/reference | pet | `REDESIGN` | `진행중` | 신규 기준 테이블. v1 UTF-8 시드 385행을 Flyway로 적용하며, `display_order`는 제품이 정한 표시 순서 | pet 슬라이스 ([`KD3-418`](../work/KD3-418-breed-catalog-v1-api.md)) | 시드 갱신 주체와 주기. 레거시 `tb_breed`와 `breed_catalog`를 대체하며, 빈 MySQL DB 적용 검증 필요 |
 | MySQL | `idempotency_key` | (초안 없음) | global | global/infra | `DEFER` | `미착수` | 멱등 요청 응답 저장 후보. `(user_id, operation, idempotency_key)` unique, `expires_at` 만료 | 알림장 발송 등 재시도 위험 슬라이스 | 신규 서버에서 DB 기반으로 갈지 Redis로 갈지, 만료 청소 주체 |
 | MySQL | `kg_change_report` | (초안 없음) | kindergarten | kindergarten | `DEFER` | `미착수` | 유치원 정보 변경 제보 후보 | kindergarten 슬라이스 | 기능 유지 여부, 승인 운영 주체 |
 | MySQL | `kg_change_evidence` | (초안 없음) | kindergarten/media | kindergarten | `DEFER` | `미착수` | 변경 제보 증빙 이미지 후보. S3 key와 `sha256` unique로 중복 차단 | kindergarten 슬라이스 | 기능 유지 여부, S3 보존 정책 |

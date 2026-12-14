@@ -12,7 +12,7 @@
 
 | 저장소 | 이름 | 비고 |
 |---|---|---|
-| MySQL (JPA) | `bookmarks` (V14) | `(user_code, kindergarten_id)` 유니크 1행. `user_code`는 auth 토큰 subject(`UserCode`), `kindergarten_id`는 `kindergartens.naver_place_id`. `BaseEntity`를 상속하고 FK 제약은 없다. 해제는 물리 삭제이며 재저장하면 새 행의 생성 시각으로 최근순에 반영된다. |
+| MySQL (JPA) | `bookmarks` (V17) | `(user_code, kindergarten_id)` 유니크 1행. `user_code`는 auth 토큰 subject(`UserCode`), `kindergarten_id`는 `kindergartens.naver_place_id`. `BaseEntity`를 상속하고 FK 제약은 없다. 해제는 물리 삭제이며 재저장하면 새 행의 생성 시각으로 최근순에 반영된다. |
 
 ## 1. 불변식 · 제약
 
