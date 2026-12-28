@@ -6,6 +6,7 @@ import com.fasterxml.jackson.databind.PropertyNamingStrategies
 import com.fasterxml.jackson.module.kotlin.jacksonObjectMapper
 import com.fasterxml.jackson.module.kotlin.readValue
 import com.petcampus.knockdog.domain.kindergarten.application.port.output.SaveKindergartenPort
+import com.petcampus.knockdog.domain.kindergarten.domain.KindergartenRegion
 import org.slf4j.LoggerFactory
 import org.springframework.boot.ApplicationRunner
 import org.springframework.boot.context.properties.ConfigurationProperties
@@ -38,6 +39,7 @@ class KindergartenJsonSeeder(
         val kindergartens: List<CrawledKindergarten> = readResource("kindergarten/info_new.json")
         val menus: List<CrawledMenu> = readResource("kindergarten/price_and_product.json")
         val menusByKindergartenId = menus.groupBy { it.kindergartenId }
+        val regionsById = readResource<CrawledRegion>("kindergarten/kindergarten_regions.json").mapNotNull { it.toRegion() }.toMap()
 
         var seeded = 0
         var skipped = 0
@@ -47,11 +49,21 @@ class KindergartenJsonSeeder(
                 skipped++
                 continue
             }
-            val domain = KindergartenSeedConverter.toDomain(crawled, menusByKindergartenId[crawled.id] ?: emptyList())
+            val domain =
+                KindergartenSeedConverter.toDomain(
+                    crawled,
+                    menusByKindergartenId[crawled.id] ?: emptyList(),
+                    regionsById[naverPlaceId],
+                )
             saveKindergartenPort.save(domain)
             seeded++
         }
         log.info("유치원 시딩 완료 — 신규 {}건, 건너뜀(이미 존재) {}건", seeded, skipped)
+    }
+
+    private fun CrawledRegion.toRegion(): Pair<String, KindergartenRegion>? {
+        if (unresolved || sigungu == null || legalDong == null) return null
+        return id to KindergartenRegion(sigungu, legalDong, adminDong)
     }
 
     private inline fun <reified T> readResource(path: String): List<T> =

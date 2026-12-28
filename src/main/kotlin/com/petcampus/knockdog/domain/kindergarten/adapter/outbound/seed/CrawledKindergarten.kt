@@ -11,6 +11,7 @@ data class CrawledKindergarten(
     val thumbnailS3Key: String? = null,
     val menuImageS3Keys: List<String> = emptyList(),
     val roadAddress: String,
+    val address: String? = null,
     val lat: Double? = null,
     val lng: Double? = null,
     val links: List<CrawledLink> = emptyList(),
@@ -61,4 +62,14 @@ data class CrawledMenu(
     @JsonProperty("total_duration_str")
     val totalDurationLabel: String? = null,
     val totalDurationMinutes: Int? = null,
+)
+
+data class CrawledRegion(
+    val id: String,
+    val sigungu: String? = null,
+    @JsonProperty("legalDong")
+    val legalDong: String? = null,
+    @JsonProperty("adminDong")
+    val adminDong: String? = null,
+    val unresolved: Boolean = false,
 )

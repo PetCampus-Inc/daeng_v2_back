@@ -1,5 +1,6 @@
 package com.petcampus.knockdog.domain.kindergarten.adapter.outbound.seed
 
+import com.petcampus.knockdog.domain.kindergarten.domain.AdministrativeRegions
 import com.petcampus.knockdog.domain.kindergarten.domain.Kindergarten
 import com.petcampus.knockdog.domain.kindergarten.domain.KindergartenBusinessHour
 import com.petcampus.knockdog.domain.kindergarten.domain.KindergartenCategory
@@ -8,6 +9,7 @@ import com.petcampus.knockdog.domain.kindergarten.domain.KindergartenMenu
 import com.petcampus.knockdog.domain.kindergarten.domain.KindergartenOption
 import com.petcampus.knockdog.domain.kindergarten.domain.KindergartenOptionGroup
 import com.petcampus.knockdog.domain.kindergarten.domain.KindergartenPriceImage
+import com.petcampus.knockdog.domain.kindergarten.domain.KindergartenRegion
 import org.slf4j.LoggerFactory
 import java.time.DayOfWeek
 import java.time.LocalTime
@@ -15,6 +17,7 @@ import java.time.format.DateTimeFormatter
 
 object KindergartenSeedConverter {
     private val log = LoggerFactory.getLogger(KindergartenSeedConverter::class.java)
+    private val DISTRICT_SUFFIXES = listOf("시", "도", "군", "구")
     private val TIME_FMT = DateTimeFormatter.ofPattern("HH:mm")
     private val KOREAN_DAY_NAMES =
         mapOf(
@@ -30,25 +33,39 @@ object KindergartenSeedConverter {
     fun toDomain(
         crawled: CrawledKindergarten,
         menus: List<CrawledMenu>,
+        region: KindergartenRegion? = null,
     ): Kindergarten =
         Kindergarten.seedFromCrawl(
             naverPlaceId = crawled.id.toString(),
             name = crawled.name,
             phoneNumber = crawled.phoneNumber?.takeIf { it.isNotBlank() },
-            address = crawled.roadAddress,
+            address = fullRoadAddress(crawled),
             addressDetail = null,
             lat = crawled.lat,
             lng = crawled.lng,
             thumbnailS3Key = crawled.thumbnailS3Key,
             visitorReviewCount = crawled.reviewCount?.visitReviewCount ?: 0,
             blogReviewCount = crawled.reviewCount?.blogReviewCount ?: 0,
-            categories = crawled.categories.map { KindergartenCategory(it) },
-            businessHours = crawled.businessHours.map { it.toDomain() },
-            links = crawled.links.map { KindergartenLink(it.code, it.url) },
-            options = buildOptions(crawled),
-            priceImages = crawled.menuImageS3Keys.mapIndexed { index, s3Key -> KindergartenPriceImage(s3Key, index) },
+            categories = crawled.categories.distinct().map { KindergartenCategory(it) },
+            businessHours = crawled.businessHours.distinctBy { it.name }.map { it.toDomain() },
+            links = crawled.links.distinct().map { KindergartenLink(it.code, it.url) },
+            options = buildOptions(crawled).distinct(),
+            priceImages = crawled.menuImageS3Keys.distinct().mapIndexed { index, s3Key -> KindergartenPriceImage(s3Key, index) },
             menus = menus.mapIndexed { index, menu -> menu.toDomain(index) },
+            region = region,
         )
+
+    private fun fullRoadAddress(crawled: CrawledKindergarten): String {
+        val roadAddress = crawled.roadAddress.trim()
+        if (AdministrativeRegions.sidoCode(roadAddress) != AdministrativeRegions.UNKNOWN_SIDO_CODE) return roadAddress
+        val prefix =
+            crawled.address
+                .orEmpty()
+                .trim()
+                .split(" ")
+                .takeWhile { part -> DISTRICT_SUFFIXES.any { part.endsWith(it) } }
+        return (prefix + roadAddress).joinToString(" ")
+    }
 
     private fun buildOptions(crawled: CrawledKindergarten): List<KindergartenOption> =
         crawled.dogBreedsAccepted.map { KindergartenOption(KindergartenOptionGroup.DOG_BREED, it) } +

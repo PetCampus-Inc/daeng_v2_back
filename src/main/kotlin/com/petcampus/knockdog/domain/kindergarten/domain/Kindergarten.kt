@@ -20,6 +20,7 @@ class Kindergarten private constructor(
     val options: List<KindergartenOption>,
     val priceImages: List<KindergartenPriceImage>,
     val menus: List<KindergartenMenu>,
+    val region: KindergartenRegion?,
 ) {
     val reviewCount: Int
         get() = visitorReviewCount.coerceAtLeast(0) + blogReviewCount.coerceAtLeast(0)
@@ -50,6 +51,7 @@ class Kindergarten private constructor(
             options: List<KindergartenOption>,
             priceImages: List<KindergartenPriceImage>,
             menus: List<KindergartenMenu>,
+            region: KindergartenRegion? = null,
         ): Kindergarten =
             Kindergarten(
                 id = null,
@@ -71,6 +73,7 @@ class Kindergarten private constructor(
                 options = options,
                 priceImages = priceImages,
                 menus = menus,
+                region = region,
             )
 
         @Suppress("LongParameterList")
@@ -94,6 +97,7 @@ class Kindergarten private constructor(
             options: List<KindergartenOption>,
             priceImages: List<KindergartenPriceImage>,
             menus: List<KindergartenMenu>,
+            region: KindergartenRegion? = null,
         ): Kindergarten =
             Kindergarten(
                 id,
@@ -115,6 +119,7 @@ class Kindergarten private constructor(
                 options,
                 priceImages,
                 menus,
+                region,
             )
     }
 }

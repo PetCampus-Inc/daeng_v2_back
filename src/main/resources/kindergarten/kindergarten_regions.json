@@ -1,0 +1,7562 @@
+[
+  {
+    "id": "1002151699",
+    "source": {
+      "address": "서울특별시 마포구 희우정로1길 25 동해빌딩 B1층",
+      "roadAddress": "희우정로1길 25 동해빌딩 B1층",
+      "lat": "37.5490564",
+      "lng": "126.9069037"
+    },
+    "sido": "서울",
+    "sigungu": "마포구",
+    "legalDong": "합정동",
+    "adminDong": "합정동",
+    "bCode": "1144012200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1002300463",
+    "source": {
+      "address": "서울특별시 송파구 백제고분로32길 7 2층",
+      "roadAddress": "백제고분로32길 7 2층",
+      "lat": "37.5016789",
+      "lng": "127.0952768"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "삼전동",
+    "adminDong": "삼전동",
+    "bCode": "1171010600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1004659775",
+    "source": {
+      "address": "서울특별시 강동구 성내동 468-6 2층 201호",
+      "roadAddress": "서울특별시 강동구 강동대로 177 2층 201호",
+      "lat": 37.5252295,
+      "lng": 127.1264734
+    },
+    "sido": "서울",
+    "sigungu": "강동구",
+    "legalDong": "성내동",
+    "adminDong": "성내1동",
+    "bCode": "1174010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1007284746",
+    "source": {
+      "address": "서울특별시 중랑구 면목동 1502-2 6층 601호",
+      "roadAddress": "서울특별시 중랑구 용마산로 248 6층 601호",
+      "lat": 37.5752133,
+      "lng": 127.0884782
+    },
+    "sido": "서울",
+    "sigungu": "중랑구",
+    "legalDong": "면목동",
+    "adminDong": "면목4동",
+    "bCode": "1126010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1007911364",
+    "source": {
+      "address": "서울특별시 서대문구 홍제동 330-355 1층",
+      "roadAddress": "서울특별시 서대문구 통일로39길 22-38 1층",
+      "lat": 37.589412,
+      "lng": 126.9419289
+    },
+    "sido": "서울",
+    "sigungu": "서대문구",
+    "legalDong": "홍제동",
+    "adminDong": "홍제1동",
+    "bCode": "1141011100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1008390204",
+    "source": {
+      "address": "서울특별시 성동구 성수동1가 685-696 101동 105호~107호",
+      "roadAddress": "서울특별시 성동구 서울숲2길 32-14 101동 105호~107호",
+      "lat": 37.5457261,
+      "lng": 127.0423333
+    },
+    "sido": "서울",
+    "sigungu": "성동구",
+    "legalDong": "성수동1가",
+    "adminDong": "성수1가1동",
+    "bCode": "1120011400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1008528698",
+    "source": {
+      "address": "서울특별시 광진구 자양동 680-26 3층",
+      "roadAddress": "서울특별시 광진구 자양로 54 3층",
+      "lat": 37.5328442,
+      "lng": 127.0854334
+    },
+    "sido": "서울",
+    "sigungu": "광진구",
+    "legalDong": "자양동",
+    "adminDong": "자양2동",
+    "bCode": "1121510500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1009453533",
+    "source": {
+      "address": "서울특별시 도봉구 도봉동 470-3",
+      "roadAddress": "서울특별시 도봉구 도봉로169길 202",
+      "lat": 37.6779443,
+      "lng": 127.0353792
+    },
+    "sido": "서울",
+    "sigungu": "도봉구",
+    "legalDong": "도봉동",
+    "adminDong": "도봉1동",
+    "bCode": "1132010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1010041638",
+    "source": {
+      "address": "서울특별시 송파구 중대로16길 19-10 1층 멍찌네하우스",
+      "roadAddress": "중대로16길 19-10 1층 멍찌네하우스",
+      "lat": "37.4952227",
+      "lng": "127.1265035"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "가락동",
+    "adminDong": "가락2동",
+    "bCode": "1171010700",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1014030171",
+    "source": {
+      "address": "서울특별시 관악구 신림로64길 23 9층",
+      "roadAddress": "신림로64길 23 9층",
+      "lat": "37.4852337",
+      "lng": "126.9310345"
+    },
+    "sido": "서울",
+    "sigungu": "관악구",
+    "legalDong": "신림동",
+    "adminDong": "신림동",
+    "bCode": "1162010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1015114719",
+    "source": {
+      "address": "서울특별시 영등포구 양평동3가 23-4 3층 301호",
+      "roadAddress": "서울특별시 영등포구 선유서로 117 3층 301호",
+      "lat": 37.5261573,
+      "lng": 126.8861653
+    },
+    "sido": "서울",
+    "sigungu": "영등포구",
+    "legalDong": "양평동3가",
+    "adminDong": "양평1동",
+    "bCode": "1156012700",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1016528066",
+    "source": {
+      "address": "서울특별시 영등포구 당산동1가 459 B1F",
+      "roadAddress": "서울특별시 영등포구 영등포로 150 B1F",
+      "lat": 37.52052,
+      "lng": 126.8975476
+    },
+    "sido": "서울",
+    "sigungu": "영등포구",
+    "legalDong": "당산동1가",
+    "adminDong": "당산1동",
+    "bCode": "1156011100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1017127496",
+    "source": {
+      "address": "서울특별시 강남구 학동로46길 35 1층 해피퍼피강아지유치원, 호텔",
+      "roadAddress": "학동로46길 35 1층 해피퍼피강아지유치원, 호텔",
+      "lat": "37.5138565",
+      "lng": "127.0395471"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "논현동",
+    "adminDong": "논현2동",
+    "bCode": "1168010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1019612575",
+    "source": {
+      "address": "서울특별시 도봉구 쌍문동 103-81 2층",
+      "roadAddress": "서울특별시 도봉구 우이천로 284 2층",
+      "lat": 37.6436432,
+      "lng": 127.0305668
+    },
+    "sido": "서울",
+    "sigungu": "도봉구",
+    "legalDong": "쌍문동",
+    "adminDong": "쌍문3동",
+    "bCode": "1132010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1020982364",
+    "source": {
+      "address": "서울특별시 마포구 고산길 150 1",
+      "roadAddress": "고산길 150 1",
+      "lat": "37.5543222",
+      "lng": "126.9451781"
+    },
+    "sido": "서울",
+    "sigungu": "마포구",
+    "legalDong": "대흥동",
+    "adminDong": "대흥동",
+    "bCode": "1144010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1028607815",
+    "source": {
+      "address": "서울특별시 마포구 효창목길 16 2층",
+      "roadAddress": "효창목길 16 2층",
+      "lat": "37.5476575",
+      "lng": "126.9597156"
+    },
+    "sido": "서울",
+    "sigungu": "마포구",
+    "legalDong": "공덕동",
+    "adminDong": "공덕동",
+    "bCode": "1144010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1029389466",
+    "source": {
+      "address": "서울특별시 마포구 어울마당로 94-7 2층 캣케밍",
+      "roadAddress": "어울마당로 94-7 2층 캣케밍",
+      "lat": "37.5532435",
+      "lng": "126.9223871"
+    },
+    "sido": "서울",
+    "sigungu": "마포구",
+    "legalDong": "서교동",
+    "adminDong": "서교동",
+    "bCode": "1144012000",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1033294357",
+    "source": {
+      "address": "서울특별시 송파구 송파대로 450 펫웨이브 빌딩",
+      "roadAddress": "송파대로 450 펫웨이브 빌딩",
+      "lat": "37.5068523",
+      "lng": "127.1061672"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "송파동",
+    "adminDong": "송파1동",
+    "bCode": "1171010400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1034186148",
+    "source": {
+      "address": "서울특별시 노원구 공릉동 596-5 3층",
+      "roadAddress": "서울특별시 노원구 동일로 1014 3층",
+      "lat": 37.6205981,
+      "lng": 127.0749448
+    },
+    "sido": "서울",
+    "sigungu": "노원구",
+    "legalDong": "공릉동",
+    "adminDong": "공릉1동",
+    "bCode": "1135010300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1035989374",
+    "source": {
+      "address": "서울특별시 서초구 서초대로58길 36 1층, 3층, 4층",
+      "roadAddress": "서초대로58길 36 1층, 3층, 4층",
+      "lat": "37.4931912",
+      "lng": "127.0179381"
+    },
+    "sido": "서울",
+    "sigungu": "서초구",
+    "legalDong": "서초동",
+    "adminDong": "서초1동",
+    "bCode": "1165010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1036092080",
+    "source": {
+      "address": "서울특별시 강동구 암사동 503-21 2층 잘다녀오시개",
+      "roadAddress": "서울특별시 강동구 올림픽로 795 2층 잘다녀오시개",
+      "lat": 37.5521495,
+      "lng": 127.1279106
+    },
+    "sido": "서울",
+    "sigungu": "강동구",
+    "legalDong": "암사동",
+    "adminDong": "암사2동",
+    "bCode": "1174010700",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1038093968",
+    "source": {
+      "address": "서울특별시 동작구 사당동 324-4 2층 하이도기",
+      "roadAddress": "서울특별시 동작구 사당로 259 2층 하이도기",
+      "lat": 37.4837617,
+      "lng": 126.9763823
+    },
+    "sido": "서울",
+    "sigungu": "동작구",
+    "legalDong": "사당동",
+    "adminDong": "사당3동",
+    "bCode": "1159010700",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1039034357",
+    "source": {
+      "address": "서울특별시 도봉구 쌍문동 725-1 2층 203호 댕댕이네 애견샵",
+      "roadAddress": "서울특별시 도봉구 우이천로 330 2층 203호 쌍문동 댕댕이네 애견샵",
+      "lat": 37.6464754,
+      "lng": 127.0268237
+    },
+    "sido": "서울",
+    "sigungu": "도봉구",
+    "legalDong": "쌍문동",
+    "adminDong": "쌍문3동",
+    "bCode": "1132010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1041666890",
+    "source": {
+      "address": "서울특별시 양천구 신월로 266 2층, 3층",
+      "roadAddress": "신월로 266 2층, 3층",
+      "lat": "37.5219803",
+      "lng": "126.8507674"
+    },
+    "sido": "서울",
+    "sigungu": "양천구",
+    "legalDong": "신정동",
+    "adminDong": "신정3동",
+    "bCode": "1147010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1045409866",
+    "source": {
+      "address": "서울특별시 양천구 국회대로 180 3층, 4층, 루프탑운동장",
+      "roadAddress": "국회대로 180 3층, 4층, 루프탑운동장",
+      "lat": "37.5283220",
+      "lng": "126.8549027"
+    },
+    "sido": "서울",
+    "sigungu": "양천구",
+    "legalDong": "신정동",
+    "adminDong": "신정4동",
+    "bCode": "1147010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1049433144",
+    "source": {
+      "address": "서울특별시 관악구 남부순환로 1846 3층",
+      "roadAddress": "남부순환로 1846 3층",
+      "lat": "37.4801015",
+      "lng": "126.9548464"
+    },
+    "sido": "서울",
+    "sigungu": "관악구",
+    "legalDong": "봉천동",
+    "adminDong": "낙성대동",
+    "bCode": "1162010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1050198311",
+    "source": {
+      "address": "서울특별시 양천구 남부순환로64길 13 2층",
+      "roadAddress": "남부순환로64길 13 2층",
+      "lat": "37.5276837",
+      "lng": "126.8329034"
+    },
+    "sido": "서울",
+    "sigungu": "양천구",
+    "legalDong": "신월동",
+    "adminDong": "신월3동",
+    "bCode": "1147010300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1051612853",
+    "source": {
+      "address": "서울특별시 강남구 테헤란로77길 11-9 삼성타워 지하1층(삼성동)",
+      "roadAddress": "테헤란로77길 11-9 삼성타워 지하1층(삼성동)",
+      "lat": "37.5069331",
+      "lng": "127.0538616"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "삼성동",
+    "adminDong": "삼성2동",
+    "bCode": "1168010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1060273671",
+    "source": {
+      "address": "서울특별시 관악구 신림로 264 2층 돌봐줄개",
+      "roadAddress": "신림로 264 2층 돌봐줄개",
+      "lat": "37.4786594",
+      "lng": "126.9326403"
+    },
+    "sido": "서울",
+    "sigungu": "관악구",
+    "legalDong": "신림동",
+    "adminDong": "서원동",
+    "bCode": "1162010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1060448328",
+    "source": {
+      "address": "서울특별시 송파구 올림픽로 585",
+      "roadAddress": "올림픽로 585",
+      "lat": "37.5341234",
+      "lng": "127.1214405"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "풍납동",
+    "adminDong": "풍납1동",
+    "bCode": "1171010300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1060870294",
+    "source": {
+      "address": "서울특별시 도봉구 창동 700-9 3층, 마이 단독",
+      "roadAddress": "서울특별시 도봉구 노해로 273 3층, 마이 단독",
+      "lat": 37.6518395,
+      "lng": 127.0387598
+    },
+    "sido": "서울",
+    "sigungu": "도봉구",
+    "legalDong": "창동",
+    "adminDong": "창5동",
+    "bCode": "1132010700",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1061251093",
+    "source": {
+      "address": "서울특별시 용산구 문배동 3-3 상가동 1층 5호",
+      "roadAddress": "서울특별시 용산구 청파로 213 상가동 1층 5호",
+      "lat": 37.5386909,
+      "lng": 126.9703491
+    },
+    "sido": "서울",
+    "sigungu": "용산구",
+    "legalDong": "문배동",
+    "adminDong": "원효로1동",
+    "bCode": "1117012200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1061939746",
+    "source": {
+      "address": "서울특별시 구로구 구로동 516-14 1층 펫솔루션",
+      "roadAddress": "서울특별시 구로구 구로중앙로28길 1-1 1층 펫솔루션",
+      "lat": 37.4988398,
+      "lng": 126.8859813
+    },
+    "sido": "서울",
+    "sigungu": "구로구",
+    "legalDong": "구로동",
+    "adminDong": "구로5동",
+    "bCode": "1153010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1062189211",
+    "source": {
+      "address": "서울특별시 강서구 화곡동 779-2 4층",
+      "roadAddress": "서울특별시 강서구 곰달래로 268 4층",
+      "lat": 37.5321515,
+      "lng": 126.862906
+    },
+    "sido": "서울",
+    "sigungu": "강서구",
+    "legalDong": "화곡동",
+    "adminDong": "화곡4동",
+    "bCode": "1150010300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1062475266",
+    "source": {
+      "address": "서울특별시 양천구 목동중앙로 89 1층",
+      "roadAddress": "목동중앙로 89 1층",
+      "lat": "37.5372521",
+      "lng": "126.8719874"
+    },
+    "sido": "서울",
+    "sigungu": "양천구",
+    "legalDong": "목동",
+    "adminDong": "목4동",
+    "bCode": "1147010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1063494820",
+    "source": {
+      "address": "서울특별시 강동구 길동 413-46 3층",
+      "roadAddress": "서울특별시 강동구 양재대로 1453 3층",
+      "lat": 37.5357117,
+      "lng": 127.1388876
+    },
+    "sido": "서울",
+    "sigungu": "강동구",
+    "legalDong": "길동",
+    "adminDong": "길동",
+    "bCode": "1174010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1064650077",
+    "source": {
+      "address": "서울특별시 서초구 강남대로79길 32 1층",
+      "roadAddress": "강남대로79길 32 1층",
+      "lat": "37.5046705",
+      "lng": "127.0225664"
+    },
+    "sido": "서울",
+    "sigungu": "서초구",
+    "legalDong": "반포동",
+    "adminDong": "반포1동",
+    "bCode": "1165010700",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1064899664",
+    "source": {
+      "address": "서울특별시 강남구 언주로103길 32 지하1층 어야가자",
+      "roadAddress": "언주로103길 32 지하1층 어야가자",
+      "lat": "37.5062503",
+      "lng": "127.0375587"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "역삼동",
+    "adminDong": "역삼1동",
+    "bCode": "1168010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1065432237",
+    "source": {
+      "address": "서울특별시 마포구 광성로 17 신촌숲아이파크 상가전용주차장",
+      "roadAddress": "광성로 17 신촌숲아이파크 상가전용주차장",
+      "lat": "37.5516279",
+      "lng": "126.9332869"
+    },
+    "sido": "서울",
+    "sigungu": "마포구",
+    "legalDong": "신수동",
+    "adminDong": "신수동",
+    "bCode": "1144011100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1067395891",
+    "source": {
+      "address": "서울특별시 중구 신당동 372-434",
+      "roadAddress": "서울특별시 중구 동호로7길 45",
+      "lat": 37.551803,
+      "lng": 127.0108974
+    },
+    "sido": "서울",
+    "sigungu": "중구",
+    "legalDong": "신당동",
+    "adminDong": "약수동",
+    "bCode": "1114016200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1068785579",
+    "source": {
+      "address": "서울특별시 중랑구 신내동 656 1층",
+      "roadAddress": "서울특별시 중랑구 신내로17길 13 1층",
+      "lat": 37.6146291,
+      "lng": 127.0951562
+    },
+    "sido": "서울",
+    "sigungu": "중랑구",
+    "legalDong": "신내동",
+    "adminDong": "신내2동",
+    "bCode": "1126010600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1068897612",
+    "source": {
+      "address": "서울특별시 금천구 가산동 60-15 1301호",
+      "roadAddress": "서울특별시 금천구 벚꽃로 286 1301호",
+      "lat": 37.4803343,
+      "lng": 126.8841305
+    },
+    "sido": "서울",
+    "sigungu": "금천구",
+    "legalDong": "가산동",
+    "adminDong": "가산동",
+    "bCode": "1154510100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1069487399",
+    "source": {
+      "address": "서울특별시 도봉구 도봉동 631-17 101호",
+      "roadAddress": "서울특별시 도봉구 마들로 736 101호",
+      "lat": 37.675537,
+      "lng": 127.0479728
+    },
+    "sido": "서울",
+    "sigungu": "도봉구",
+    "legalDong": "도봉동",
+    "adminDong": "도봉2동",
+    "bCode": "1132010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1070751991",
+    "source": {
+      "address": "서울특별시 동작구 상도1동 261 4층",
+      "roadAddress": "서울특별시 동작구 상도로 315 4층",
+      "lat": 37.5000303,
+      "lng": 126.950753
+    },
+    "sido": "서울",
+    "sigungu": "동작구",
+    "legalDong": "상도1동",
+    "adminDong": "상도1동",
+    "bCode": "1159010300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1075807274",
+    "source": {
+      "address": "전라남도 목포시 옥암로 95 포르모 쇼핑몰 4층",
+      "roadAddress": "옥암로 95 포르모 쇼핑몰 4층",
+      "lat": 34.807228,
+      "lng": 126.4262747
+    },
+    "sido": "전남광주통합특별시",
+    "sigungu": "목포시",
+    "legalDong": "상동",
+    "adminDong": "하당동",
+    "bCode": "1211015800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1076392456",
+    "source": {
+      "address": "서울특별시 도봉구 쌍문동 346-2 7층",
+      "roadAddress": "서울특별시 도봉구 노해로 158 7층",
+      "lat": 37.6485429,
+      "lng": 127.0270374
+    },
+    "sido": "서울",
+    "sigungu": "도봉구",
+    "legalDong": "쌍문동",
+    "adminDong": "쌍문3동",
+    "bCode": "1132010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1076892321",
+    "source": {
+      "address": "서울특별시 금천구 가산동 60-9 3층 K동 350호",
+      "roadAddress": "서울특별시 금천구 디지털로10길 37 3층 K동 350호",
+      "lat": 37.4767415,
+      "lng": 126.8897724
+    },
+    "sido": "서울",
+    "sigungu": "금천구",
+    "legalDong": "가산동",
+    "adminDong": "가산동",
+    "bCode": "1154510100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1079215628",
+    "source": {
+      "address": "인천광역시 중구 운남동 170-89 A동",
+      "roadAddress": "인천광역시 중구 운중로48번길 102 A동",
+      "lat": 37.4861034,
+      "lng": 126.5402136
+    },
+    "sido": "인천",
+    "sigungu": "영종구",
+    "legalDong": "운남동",
+    "adminDong": "영종동",
+    "bCode": "2815510200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1080310579",
+    "source": {
+      "address": "서울특별시 송파구 송파대로22길 10 1층 101호",
+      "roadAddress": "송파대로22길 10 1층 101호",
+      "lat": "37.4876612",
+      "lng": "127.1230175"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "문정동",
+    "adminDong": "문정1동",
+    "bCode": "1171010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1080656008",
+    "source": {
+      "address": "서울특별시 성동구 성수동1가 660-14 4층",
+      "roadAddress": "서울특별시 성동구 왕십리로 92 4층",
+      "lat": 37.5457262,
+      "lng": 127.0449849
+    },
+    "sido": "서울",
+    "sigungu": "성동구",
+    "legalDong": "성수동1가",
+    "adminDong": "성수1가1동",
+    "bCode": "1120011400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1080816457",
+    "source": {
+      "address": "서울특별시 송파구 가락로 169 2층 202호(송파동)",
+      "roadAddress": "가락로 169 2층 202호(송파동)",
+      "lat": "37.5040305",
+      "lng": "127.1138835"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "송파동",
+    "adminDong": "송파1동",
+    "bCode": "1171010400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1083315357",
+    "source": {
+      "address": "전라남도 목포시 산정로 119 2층",
+      "roadAddress": "산정로 119 2층",
+      "lat": 34.7991386,
+      "lng": 126.3928018
+    },
+    "sido": "전남광주통합특별시",
+    "sigungu": "목포시",
+    "legalDong": "산정동",
+    "adminDong": "연동",
+    "bCode": "1211010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1083855630",
+    "source": {
+      "address": "서울특별시 마포구 월드컵북로 434 상암IT타워 2층 213호",
+      "roadAddress": "월드컵북로 434 상암IT타워 2층 213호",
+      "lat": "37.5816272",
+      "lng": "126.8860336"
+    },
+    "sido": "서울",
+    "sigungu": "마포구",
+    "legalDong": "상암동",
+    "adminDong": "상암동",
+    "bCode": "1144012700",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1085760606",
+    "source": {
+      "address": "서울특별시 광진구 자양동 550-1 2층",
+      "roadAddress": "서울특별시 광진구 능동로 49 2층",
+      "lat": 37.5358128,
+      "lng": 127.0684157
+    },
+    "sido": "서울",
+    "sigungu": "광진구",
+    "legalDong": "자양동",
+    "adminDong": "자양4동",
+    "bCode": "1121510500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1088776733",
+    "source": {
+      "address": "서울특별시 서초구 반포대로 38 와라빌딩 지하1층",
+      "roadAddress": "반포대로 38 와라빌딩 지하1층",
+      "lat": "37.4839020",
+      "lng": "127.0119350"
+    },
+    "sido": "서울",
+    "sigungu": "서초구",
+    "legalDong": "서초동",
+    "adminDong": "서초3동",
+    "bCode": "1165010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1091076316",
+    "source": {
+      "address": "인천광역시 중구 운남동 1601-3 2동 2층",
+      "roadAddress": "인천광역시 중구 흰바위로232번길 31 2동 2층",
+      "lat": 37.4787722,
+      "lng": 126.5025705
+    },
+    "sido": "인천",
+    "sigungu": "영종구",
+    "legalDong": "운남동",
+    "adminDong": "영종동",
+    "bCode": "2815510200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1091196712",
+    "source": {
+      "address": "서울특별시 동대문구 답십리동 52-3 일운빌딩 2층",
+      "roadAddress": "서울특별시 동대문구 전농로 80 일운빌딩 2층",
+      "lat": 37.5719668,
+      "lng": 127.057614
+    },
+    "sido": "서울",
+    "sigungu": "동대문구",
+    "legalDong": "답십리동",
+    "adminDong": "답십리2동",
+    "bCode": "1123010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1099970146",
+    "source": {
+      "address": "울산광역시 중구 태화동 489-6 1층",
+      "roadAddress": "울산광역시 중구 태화로 226 1층",
+      "lat": 35.5520504,
+      "lng": 129.3002758
+    },
+    "sido": "울산",
+    "sigungu": "중구",
+    "legalDong": "태화동",
+    "adminDong": "태화동",
+    "bCode": "3111011100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1102412967",
+    "source": {
+      "address": "서울특별시 서초구 양재천로31길 1 보위그 애견유치원",
+      "roadAddress": "양재천로31길 1 보위그 애견유치원",
+      "lat": "37.4801008",
+      "lng": "127.0432035"
+    },
+    "sido": "서울",
+    "sigungu": "서초구",
+    "legalDong": "양재동",
+    "adminDong": "양재1동",
+    "bCode": "1165010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1108808669",
+    "source": {
+      "address": "인천광역시 중구 중산동 1873-17 멍노리터",
+      "roadAddress": "인천광역시 중구 영종대로 893 멍노리터",
+      "lat": 37.4860503,
+      "lng": 126.5621673
+    },
+    "sido": "인천",
+    "sigungu": "영종구",
+    "legalDong": "중산동",
+    "adminDong": "영종1동",
+    "bCode": "2815510100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1110986815",
+    "source": {
+      "address": "서울특별시 강북구 수유동 312-18 1층",
+      "roadAddress": "서울특별시 강북구 삼양로117길 34 1층",
+      "lat": 37.6439548,
+      "lng": 127.0143715
+    },
+    "sido": "서울",
+    "sigungu": "강북구",
+    "legalDong": "수유동",
+    "adminDong": "인수동",
+    "bCode": "1130510300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1112703413",
+    "source": {
+      "address": "서울특별시 동작구 흑석동 339 B203호",
+      "roadAddress": "서울특별시 동작구 서달로 91 B203호",
+      "lat": 37.5021735,
+      "lng": 126.9600881
+    },
+    "sido": "서울",
+    "sigungu": "동작구",
+    "legalDong": "흑석동",
+    "adminDong": "흑석동",
+    "bCode": "1159010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1118367891",
+    "source": {
+      "address": "서울특별시 금천구 독산동 967-14 1F PLACED CAFE",
+      "roadAddress": "서울특별시 금천구 시흥대로 482 1F PLACED CAFE",
+      "lat": 37.4766261,
+      "lng": 126.8990489
+    },
+    "sido": "서울",
+    "sigungu": "금천구",
+    "legalDong": "독산동",
+    "adminDong": "독산3동",
+    "bCode": "1154510200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1126543266",
+    "source": {
+      "address": "서울특별시 강서구 화곡동 105-64 2층 전체",
+      "roadAddress": "서울특별시 강서구 까치산로 28 2층 전체",
+      "lat": 37.5421819,
+      "lng": 126.8435693
+    },
+    "sido": "서울",
+    "sigungu": "강서구",
+    "legalDong": "화곡동",
+    "adminDong": "화곡본동",
+    "bCode": "1150010300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1129985891",
+    "source": {
+      "address": "서울특별시 강남구 역삼로 134 1층 더왈츠",
+      "roadAddress": "역삼로 134 1층 더왈츠",
+      "lat": "37.4942140",
+      "lng": "127.0342844"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "역삼동",
+    "adminDong": "역삼1동",
+    "bCode": "1168010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1131877359",
+    "source": {
+      "address": "서울특별시 관악구 법원단지21길 1 1층 펫프렌즈",
+      "roadAddress": "법원단지21길 1 1층 펫프렌즈",
+      "lat": "37.4749330",
+      "lng": "126.9226605"
+    },
+    "sido": "서울",
+    "sigungu": "관악구",
+    "legalDong": "신림동",
+    "adminDong": "난곡동",
+    "bCode": "1162010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1134720846",
+    "source": {
+      "address": "서울특별시 영등포구 문래동3가 96 1층 105호 옐레드 문래역점",
+      "roadAddress": "서울특별시 영등포구 문래북로 108 1층 105호 옐레드 문래역점",
+      "lat": 37.5195573,
+      "lng": 126.8975045
+    },
+    "sido": "서울",
+    "sigungu": "영등포구",
+    "legalDong": "문래동3가",
+    "adminDong": "문래동",
+    "bCode": "1156012100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1135305997",
+    "source": {
+      "address": "서울특별시 용산구 이태원동 44-82 2층",
+      "roadAddress": "서울특별시 용산구 녹사평대로32길 28 2층",
+      "lat": 37.5334833,
+      "lng": 126.9902389
+    },
+    "sido": "서울",
+    "sigungu": "용산구",
+    "legalDong": "이태원동",
+    "adminDong": "이태원1동",
+    "bCode": "1117013000",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1136125305",
+    "source": {
+      "address": "서울특별시 강북구 수유동 2-28 1층왼쪽",
+      "roadAddress": "서울특별시 강북구 노해로7길 7-1 1층왼쪽",
+      "lat": 37.6377748,
+      "lng": 127.0224424
+    },
+    "sido": "서울",
+    "sigungu": "강북구",
+    "legalDong": "수유동",
+    "adminDong": "수유3동",
+    "bCode": "1130510300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1136868981",
+    "source": {
+      "address": "서울특별시 중랑구 면목동 89-32 명성빌딩 5층",
+      "roadAddress": "서울특별시 중랑구 상봉로 85 명성빌딩 5층",
+      "lat": 37.5934808,
+      "lng": 127.0930383
+    },
+    "sido": "서울",
+    "sigungu": "중랑구",
+    "legalDong": "면목동",
+    "adminDong": "면목본동",
+    "bCode": "1126010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1138338301",
+    "source": {
+      "address": "서울특별시 금천구 가산동 239-1 2층",
+      "roadAddress": "서울특별시 금천구 가산로9길 97-6 2층",
+      "lat": 37.4744126,
+      "lng": 126.8873785
+    },
+    "sido": "서울",
+    "sigungu": "금천구",
+    "legalDong": "가산동",
+    "adminDong": "가산동",
+    "bCode": "1154510100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1139853726",
+    "source": {
+      "address": "대전광역시 중구 문화동 117-2 도그하우스",
+      "roadAddress": "대전광역시 중구 보문산로 290 도그하우스",
+      "lat": 36.3096254,
+      "lng": 127.4106771
+    },
+    "sido": "대전",
+    "sigungu": "중구",
+    "legalDong": "문화동",
+    "adminDong": "문화1동",
+    "bCode": "3014011600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1142387231",
+    "source": {
+      "address": "서울특별시 강남구 헌릉로570길 30 4층 리츠펫 강남세곡점",
+      "roadAddress": "헌릉로570길 30 4층 리츠펫 강남세곡점",
+      "lat": "37.4631900",
+      "lng": "127.1029282"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "세곡동",
+    "adminDong": "세곡동",
+    "bCode": "1168011100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1150081648",
+    "source": {
+      "address": "서울특별시 강남구 언주로133길 23",
+      "roadAddress": "언주로133길 23",
+      "lat": "37.5159654",
+      "lng": "127.0333026"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "논현동",
+    "adminDong": "논현2동",
+    "bCode": "1168010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1154018317",
+    "source": {
+      "address": "서울특별시 관악구 난곡로 83 호정빌딩 5층, 6층",
+      "roadAddress": "난곡로 83 호정빌딩 5층, 6층",
+      "lat": "37.4628657",
+      "lng": "126.9187680"
+    },
+    "sido": "서울",
+    "sigungu": "관악구",
+    "legalDong": "신림동",
+    "adminDong": "난향동",
+    "bCode": "1162010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "11568198",
+    "source": {
+      "address": "서울특별시 성동구 행당동 298-13 1층 ShowDog(쇼독)",
+      "roadAddress": "서울특별시 성동구 무학봉16길 22 1층 ShowDog(쇼독)",
+      "lat": 37.5600153,
+      "lng": 127.0328379
+    },
+    "sido": "서울",
+    "sigungu": "성동구",
+    "legalDong": "행당동",
+    "adminDong": "행당1동",
+    "bCode": "1120010700",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1157535100",
+    "source": {
+      "address": "울산광역시 중구 서동 602-1 4층",
+      "roadAddress": "울산광역시 중구 종가17길 24-23 4층",
+      "lat": 35.5817957,
+      "lng": 129.3393759
+    },
+    "sido": "울산",
+    "sigungu": "중구",
+    "legalDong": "서동",
+    "adminDong": "병영2동",
+    "bCode": "3111011400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1157827322",
+    "source": {
+      "address": "서울특별시 강북구 수유동 169-2 2층 좌측 201호",
+      "roadAddress": "서울특별시 강북구 한천로140길 55 2층 좌측 201호",
+      "lat": 37.6420755,
+      "lng": 127.0287802
+    },
+    "sido": "서울",
+    "sigungu": "강북구",
+    "legalDong": "수유동",
+    "adminDong": "수유3동",
+    "bCode": "1130510300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1160353992",
+    "source": {
+      "address": "서울특별시 금천구 시흥동 863-48 1층",
+      "roadAddress": "서울특별시 금천구 독산로 165 1층",
+      "lat": 37.4619215,
+      "lng": 126.9043949
+    },
+    "sido": "서울",
+    "sigungu": "금천구",
+    "legalDong": "시흥동",
+    "adminDong": "시흥1동",
+    "bCode": "1154510300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1163072287",
+    "source": {
+      "address": "전라남도 목포시 영산로 812 도무스유치원",
+      "roadAddress": "영산로 812 도무스유치원",
+      "lat": 34.8357616,
+      "lng": 126.4206341
+    },
+    "sido": "전남광주통합특별시",
+    "sigungu": "목포시",
+    "legalDong": "대양동",
+    "adminDong": "삼향동",
+    "bCode": "1211016300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1165091562",
+    "source": {
+      "address": "서울특별시 영등포구 영등포동5가 2 성일빌딩 4층",
+      "roadAddress": "서울특별시 영등포구 영등포로 237-1 성일빌딩 4층",
+      "lat": 37.5196226,
+      "lng": 126.9078994
+    },
+    "sido": "서울",
+    "sigungu": "영등포구",
+    "legalDong": "영등포동5가",
+    "adminDong": "영등포동",
+    "bCode": "1156010600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "11675672",
+    "source": {
+      "address": "서울특별시 강서구 화곡3동 1041",
+      "roadAddress": "서울특별시 강서구 화곡로13길 52",
+      "lat": 37.5422129,
+      "lng": 126.833122
+    },
+    "sido": "서울",
+    "sigungu": "강서구",
+    "legalDong": "화곡동",
+    "adminDong": "화곡3동",
+    "bCode": "1150010300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1173678257",
+    "source": {
+      "address": "서울특별시 중랑구 망우동 563-14 1층, 2층, 옥상루프탑",
+      "roadAddress": "서울특별시 중랑구 망우로 378-2 1층, 2층, 옥상루프탑",
+      "lat": 37.5983317,
+      "lng": 127.0943862
+    },
+    "sido": "서울",
+    "sigungu": "중랑구",
+    "legalDong": "망우동",
+    "adminDong": "망우본동",
+    "bCode": "1126010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1175743168",
+    "source": {
+      "address": "서울특별시 서초구 서래로1길 18 엠제이빌딩 1층, 지하1층",
+      "roadAddress": "서래로1길 18 엠제이빌딩 1층, 지하1층",
+      "lat": "37.4962335",
+      "lng": "126.9971338"
+    },
+    "sido": "서울",
+    "sigungu": "서초구",
+    "legalDong": "반포동",
+    "adminDong": "반포4동",
+    "bCode": "1165010700",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1176118381",
+    "source": {
+      "address": "서울특별시 종로구 홍파동 199 경희궁자이 2단지 상가 2229호",
+      "roadAddress": "서울특별시 종로구 송월길 99 경희궁자이 2단지 상가 2229호",
+      "lat": 37.5692249,
+      "lng": 126.9637054
+    },
+    "sido": "서울",
+    "sigungu": "종로구",
+    "legalDong": "홍파동",
+    "adminDong": "교남동",
+    "bCode": "1111017900",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1177002175",
+    "source": {
+      "address": "서울특별시 마포구 서강로9길 59 3층, 핑크색 문",
+      "roadAddress": "서강로9길 59 3층, 핑크색 문",
+      "lat": "37.5544615",
+      "lng": "126.9304130"
+    },
+    "sido": "서울",
+    "sigungu": "마포구",
+    "legalDong": "창전동",
+    "adminDong": "서강동",
+    "bCode": "1144011400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1177243995",
+    "source": {
+      "address": "서울특별시 강서구 화곡동 1119-8 5층",
+      "roadAddress": "서울특별시 강서구 공항대로46길 81 5층",
+      "lat": 37.5524381,
+      "lng": 126.8512995
+    },
+    "sido": "서울",
+    "sigungu": "강서구",
+    "legalDong": "화곡동",
+    "adminDong": "화곡6동",
+    "bCode": "1150010300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1179070357",
+    "source": {
+      "address": "서울특별시 강북구 미아동 703-31 3층",
+      "roadAddress": "서울특별시 강북구 삼양로 181 3층",
+      "lat": 37.6199845,
+      "lng": 127.0206835
+    },
+    "sido": "서울",
+    "sigungu": "강북구",
+    "legalDong": "미아동",
+    "adminDong": "삼양동",
+    "bCode": "1130510100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1181520901",
+    "source": {
+      "address": "서울특별시 도봉구 쌍문동 44-1 5층 502호",
+      "roadAddress": "서울특별시 도봉구 도봉로133길 41 5층 502호",
+      "lat": 37.6578104,
+      "lng": 127.0373742
+    },
+    "sido": "서울",
+    "sigungu": "도봉구",
+    "legalDong": "쌍문동",
+    "adminDong": "쌍문2동",
+    "bCode": "1132010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1182078103",
+    "source": {
+      "address": "서울특별시 동대문구 이문동 305-94 2층, 3층",
+      "roadAddress": "서울특별시 동대문구 휘경로2가길 21 2층, 3층",
+      "lat": 37.5952884,
+      "lng": 127.061987
+    },
+    "sido": "서울",
+    "sigungu": "동대문구",
+    "legalDong": "이문동",
+    "adminDong": "이문1동",
+    "bCode": "1123011000",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1187239914",
+    "source": {
+      "address": "인천광역시 중구 을왕동 773 더위크앤리조트 1층 더우프앤 펫호텔",
+      "roadAddress": "인천광역시 중구 용유서로 379 더위크앤리조트 1층 더우프앤 펫호텔",
+      "lat": 37.4511294,
+      "lng": 126.3711612
+    },
+    "sido": "인천",
+    "sigungu": "영종구",
+    "legalDong": "을왕동",
+    "adminDong": "용유동",
+    "bCode": "2815510500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1192036868",
+    "source": {
+      "address": "서울특별시 강동구 성내동 428-5 옥상",
+      "roadAddress": "서울특별시 강동구 양재대로 1355 옥상",
+      "lat": 37.5274192,
+      "lng": 127.1356279
+    },
+    "sido": "서울",
+    "sigungu": "강동구",
+    "legalDong": "성내동",
+    "adminDong": "성내3동",
+    "bCode": "1174010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1193636305",
+    "source": {
+      "address": "서울특별시 강동구 고덕동 256 1층",
+      "roadAddress": "서울특별시 강동구 동남로82길 97 1층",
+      "lat": 37.5605031,
+      "lng": 127.1624248
+    },
+    "sido": "서울",
+    "sigungu": "강동구",
+    "legalDong": "고덕동",
+    "adminDong": "고덕2동",
+    "bCode": "1174010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1193714427",
+    "source": {
+      "address": "서울특별시 강남구 논현로 534 지하1층 두젠틀",
+      "roadAddress": "논현로 534 지하1층 두젠틀",
+      "lat": "37.5040339",
+      "lng": "127.0357019"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "역삼동",
+    "adminDong": "역삼1동",
+    "bCode": "1168010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1195609737",
+    "source": {
+      "address": "서울특별시 성북구 정릉동 192-263 1층",
+      "roadAddress": "서울특별시 성북구 서경로 55 1층",
+      "lat": 37.6082204,
+      "lng": 127.0152961
+    },
+    "sido": "서울",
+    "sigungu": "성북구",
+    "legalDong": "정릉동",
+    "adminDong": "정릉2동",
+    "bCode": "1129013300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1195879872",
+    "source": {
+      "address": "서울특별시 강남구 삼성로133길 7 지하 1층 놀로스퀘어",
+      "roadAddress": "삼성로133길 7 지하 1층 놀로스퀘어",
+      "lat": "37.5195695",
+      "lng": "127.0490088"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "청담동",
+    "adminDong": "청담동",
+    "bCode": "1168010400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1197224553",
+    "source": {
+      "address": "인천광역시 중구 운남동 1602-11 402호",
+      "roadAddress": "인천광역시 중구 흰바위로 274 402호",
+      "lat": 37.4776792,
+      "lng": 126.5055186
+    },
+    "sido": "인천",
+    "sigungu": "영종구",
+    "legalDong": "운남동",
+    "adminDong": "영종동",
+    "bCode": "2815510200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1198277244",
+    "source": {
+      "address": "서울특별시 성동구 성수동1가 718 트리마제 상가 103호",
+      "roadAddress": "서울특별시 성동구 왕십리로 16 트리마제 상가 103호",
+      "lat": 37.5393126,
+      "lng": 127.0455174
+    },
+    "sido": "서울",
+    "sigungu": "성동구",
+    "legalDong": "성수동1가",
+    "adminDong": "성수1가1동",
+    "bCode": "1120011400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1198358249",
+    "source": {
+      "address": "서울특별시 강서구 마곡동 794-1 우성SB타워 10층 커멍커멍",
+      "roadAddress": "서울특별시 강서구 강서로 385 우성SB타워 10층 커멍커멍",
+      "lat": 37.5601067,
+      "lng": 126.838266
+    },
+    "sido": "서울",
+    "sigungu": "강서구",
+    "legalDong": "마곡동",
+    "adminDong": "가양1동",
+    "bCode": "1150010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1198639383",
+    "source": {
+      "address": "서울특별시 서초구 반포대로9길 56",
+      "roadAddress": "반포대로9길 56",
+      "lat": "37.4829763",
+      "lng": "127.0085680"
+    },
+    "sido": "서울",
+    "sigungu": "서초구",
+    "legalDong": "서초동",
+    "adminDong": "서초3동",
+    "bCode": "1165010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1198874314",
+    "source": {
+      "address": "부산광역시 강서구 명지동 3237-11 6층",
+      "roadAddress": "부산광역시 강서구 명지오션시티4로 96 6층",
+      "lat": 35.0804465,
+      "lng": 128.9032639
+    },
+    "sido": "부산",
+    "sigungu": "강서구",
+    "legalDong": "명지동",
+    "adminDong": "명지2동",
+    "bCode": "2644010400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1201415581",
+    "source": {
+      "address": "서울특별시 도봉구 창동 582-19 도그포레",
+      "roadAddress": "서울특별시 도봉구 덕릉로59자길 15 도그포레",
+      "lat": 37.6408438,
+      "lng": 127.0363482
+    },
+    "sido": "서울",
+    "sigungu": "도봉구",
+    "legalDong": "창동",
+    "adminDong": "창2동",
+    "bCode": "1132010700",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1203628030",
+    "source": {
+      "address": "울산광역시 중구 반구동 388-2 3층",
+      "roadAddress": "울산광역시 중구 내황13길 41 3층",
+      "lat": 35.5525469,
+      "lng": 129.3486494
+    },
+    "sido": "울산",
+    "sigungu": "중구",
+    "legalDong": "반구동",
+    "adminDong": "반구1동",
+    "bCode": "3111011800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1204225875",
+    "source": {
+      "address": "서울특별시 은평구 불광동 426-4 2층",
+      "roadAddress": "서울특별시 은평구 연서로 298 2층",
+      "lat": 37.6221024,
+      "lng": 126.9271183
+    },
+    "sido": "서울",
+    "sigungu": "은평구",
+    "legalDong": "불광동",
+    "adminDong": "불광2동",
+    "bCode": "1138010300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1206734909",
+    "source": {
+      "address": "서울특별시 강서구 마곡동 796-6 지투프라자 3층 304호",
+      "roadAddress": "서울특별시 강서구 마곡중앙6로 65 지투프라자 3층 304호",
+      "lat": 37.5604253,
+      "lng": 126.8347194
+    },
+    "sido": "서울",
+    "sigungu": "강서구",
+    "legalDong": "마곡동",
+    "adminDong": "가양1동",
+    "bCode": "1150010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1209231145",
+    "source": {
+      "address": "서울특별시 노원구 중계동 157-47 2층 201호",
+      "roadAddress": "서울특별시 노원구 덕릉로82길 19 2층 201호",
+      "lat": 37.6584231,
+      "lng": 127.0763614
+    },
+    "sido": "서울",
+    "sigungu": "노원구",
+    "legalDong": "중계동",
+    "adminDong": "중계4동",
+    "bCode": "1135010600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1209894653",
+    "source": {
+      "address": "서울특별시 송파구 동남로 326 개러리아 송파점",
+      "roadAddress": "동남로 326 개러리아 송파점",
+      "lat": "37.5043432",
+      "lng": "127.1389988"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "오금동",
+    "adminDong": "오금동",
+    "bCode": "1171011200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1215641427",
+    "source": {
+      "address": "울산광역시 중구 성안동 851-4 2층",
+      "roadAddress": "울산광역시 중구 백양로 44 2층",
+      "lat": 35.5743431,
+      "lng": 129.3109643
+    },
+    "sido": "울산",
+    "sigungu": "중구",
+    "legalDong": "성안동",
+    "adminDong": "성안동",
+    "bCode": "3111010900",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1219452530",
+    "source": {
+      "address": "서울특별시 노원구 중계동 107-56",
+      "roadAddress": "서울특별시 노원구 중계로16길 46-1",
+      "lat": 37.650891,
+      "lng": 127.0828279
+    },
+    "sido": "서울",
+    "sigungu": "노원구",
+    "legalDong": "중계동",
+    "adminDong": "중계본동",
+    "bCode": "1135010600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1223352690",
+    "source": {
+      "address": "서울특별시 강서구 화곡동 98-207 2층",
+      "roadAddress": "서울특별시 강서구 까치산로 33 2층",
+      "lat": 37.5427439,
+      "lng": 126.8439521
+    },
+    "sido": "서울",
+    "sigungu": "강서구",
+    "legalDong": "화곡동",
+    "adminDong": "화곡본동",
+    "bCode": "1150010300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1228266385",
+    "source": {
+      "address": "서울특별시 강남구 언주로125길 11 2층 편안하개",
+      "roadAddress": "언주로125길 11 2층 편안하개",
+      "lat": "37.5128733",
+      "lng": "127.0344243"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "논현동",
+    "adminDong": "논현2동",
+    "bCode": "1168010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1230195118",
+    "source": {
+      "address": "서울특별시 성북구 장위동 50-26 3층,4층",
+      "roadAddress": "서울특별시 성북구 돌곶이로28길 70 3층,4층",
+      "lat": 37.6124771,
+      "lng": 127.0591602
+    },
+    "sido": "서울",
+    "sigungu": "성북구",
+    "legalDong": "장위동",
+    "adminDong": "장위2동",
+    "bCode": "1129013800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1232846673",
+    "source": {
+      "address": "경기도 용인시 처인구 명지로 216 1층~4층",
+      "roadAddress": "명지로 216 1층~4층",
+      "lat": 37.2258681,
+      "lng": 127.1988013
+    },
+    "sido": "경기",
+    "sigungu": "용인시 처인구",
+    "legalDong": "남동",
+    "adminDong": "중앙동",
+    "bCode": "4146110400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1233022207",
+    "source": {
+      "address": "서울특별시 관악구 관악로 196-1 3층 서울댕입구",
+      "roadAddress": "관악로 196-1 3층 서울댕입구",
+      "lat": "37.4824744",
+      "lng": "126.9538704"
+    },
+    "sido": "서울",
+    "sigungu": "관악구",
+    "legalDong": "봉천동",
+    "adminDong": "행운동",
+    "bCode": "1162010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1235559099",
+    "source": {
+      "address": "서울특별시 서대문구 연희동 93-16 1층",
+      "roadAddress": "서울특별시 서대문구 연희로22길 15-3 1층",
+      "lat": 37.5706406,
+      "lng": 126.9349447
+    },
+    "sido": "서울",
+    "sigungu": "서대문구",
+    "legalDong": "연희동",
+    "adminDong": "연희동",
+    "bCode": "1141011700",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1239206128",
+    "source": {
+      "address": "서울특별시 양천구 지양로 85 202호",
+      "roadAddress": "지양로 85 202호",
+      "lat": "37.5226917",
+      "lng": "126.8325923"
+    },
+    "sido": "서울",
+    "sigungu": "양천구",
+    "legalDong": "신월동",
+    "adminDong": "신월7동",
+    "bCode": "1147010300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1242712040",
+    "source": {
+      "address": "서울특별시 강동구 고덕동 210-1 지하1층 106,112호",
+      "roadAddress": "서울특별시 강동구 고덕로 399 지하1층 106,112호",
+      "lat": 37.5577308,
+      "lng": 127.1701748
+    },
+    "sido": "서울",
+    "sigungu": "강동구",
+    "legalDong": "고덕동",
+    "adminDong": "고덕2동",
+    "bCode": "1174010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1242967650",
+    "source": {
+      "address": "서울특별시 동작구 노량진동 16-1 C동 2층 205, 206, 207호",
+      "roadAddress": "서울특별시 동작구 노들로2길 7 C동 2층 205, 206, 207호",
+      "lat": 37.5141331,
+      "lng": 126.9380328
+    },
+    "sido": "서울",
+    "sigungu": "동작구",
+    "legalDong": "노량진동",
+    "adminDong": "노량진2동",
+    "bCode": "1159010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1244972203",
+    "source": {
+      "address": "서울특별시 양천구 은행정로 94 2층",
+      "roadAddress": "은행정로 94 2층",
+      "lat": "37.5281353",
+      "lng": "126.8587998"
+    },
+    "sido": "서울",
+    "sigungu": "양천구",
+    "legalDong": "신정동",
+    "adminDong": "신정4동",
+    "bCode": "1147010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1251392849",
+    "source": {
+      "address": "서울특별시 강북구 수유동 718-7 2층",
+      "roadAddress": "서울특별시 강북구 노해로35길 19-4 2층",
+      "lat": 37.647335,
+      "lng": 127.0241664
+    },
+    "sido": "서울",
+    "sigungu": "강북구",
+    "legalDong": "수유동",
+    "adminDong": "수유2동",
+    "bCode": "1130510300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1253111667",
+    "source": {
+      "address": "서울특별시 중구 신당동 338-3 1층, 2층",
+      "roadAddress": "서울특별시 중구 동호로12길 88 1층, 2층",
+      "lat": 37.5590505,
+      "lng": 127.0121809
+    },
+    "sido": "서울",
+    "sigungu": "중구",
+    "legalDong": "신당동",
+    "adminDong": "다산동",
+    "bCode": "1114016200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1254053911",
+    "source": {
+      "address": "서울특별시 성북구 장위동 218-3 302호",
+      "roadAddress": "서울특별시 성북구 월계로32길 24 302호",
+      "lat": 37.618729,
+      "lng": 127.0450515
+    },
+    "sido": "서울",
+    "sigungu": "성북구",
+    "legalDong": "장위동",
+    "adminDong": "장위1동",
+    "bCode": "1129013800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1254378601",
+    "source": {
+      "address": "서울특별시 종로구 필운동 290 101호",
+      "roadAddress": "서울특별시 종로구 사직로8길 5-2 101호",
+      "lat": 37.5753261,
+      "lng": 126.9695999
+    },
+    "sido": "서울",
+    "sigungu": "종로구",
+    "legalDong": "필운동",
+    "adminDong": "사직동",
+    "bCode": "1111011300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1255946533",
+    "source": {
+      "address": "서울특별시 금천구 시흥동 985-6 1층",
+      "roadAddress": "서울특별시 금천구 시흥대로41길 3 1층",
+      "lat": 37.4476024,
+      "lng": 126.9026876
+    },
+    "sido": "서울",
+    "sigungu": "금천구",
+    "legalDong": "시흥동",
+    "adminDong": "시흥1동",
+    "bCode": "1154510300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1258057707",
+    "source": {
+      "address": "서울특별시 중구 신당동 282-33 동심빌딩 1층 102호",
+      "roadAddress": "서울특별시 중구 다산로42나길 57 동심빌딩 1층 102호",
+      "lat": 37.5618769,
+      "lng": 127.017436
+    },
+    "sido": "서울",
+    "sigungu": "중구",
+    "legalDong": "신당동",
+    "adminDong": "동화동",
+    "bCode": "1114016200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1258865591",
+    "source": {
+      "address": "서울특별시 송파구 백제고분로 264 4층",
+      "roadAddress": "백제고분로 264 4층",
+      "lat": "37.5022544",
+      "lng": "127.0956760"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "삼전동",
+    "adminDong": "삼전동",
+    "bCode": "1171010600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1259037628",
+    "source": {
+      "address": "서울특별시 강남구 논현로 338 지하1층(역삼동)",
+      "roadAddress": "논현로 338 지하1층(역삼동)",
+      "lat": "37.4954679",
+      "lng": "127.0398263"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "역삼동",
+    "adminDong": "역삼2동",
+    "bCode": "1168010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1259701481",
+    "source": {
+      "address": "서울특별시 강남구 학동로77길 48 지하1층~3층",
+      "roadAddress": "학동로77길 48 지하1층~3층",
+      "lat": "37.5218340",
+      "lng": "127.0480257"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "청담동",
+    "adminDong": "청담동",
+    "bCode": "1168010400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1260621341",
+    "source": {
+      "address": "서울특별시 서대문구 연희동 81-19 연희도그",
+      "roadAddress": "서울특별시 서대문구 연희로 153-4 연희도그",
+      "lat": 37.5712701,
+      "lng": 126.9340247
+    },
+    "sido": "서울",
+    "sigungu": "서대문구",
+    "legalDong": "연희동",
+    "adminDong": "연희동",
+    "bCode": "1141011700",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1262403131",
+    "source": {
+      "address": "서울특별시 서대문구 남가좌동 330-40 지하1층",
+      "roadAddress": "서울특별시 서대문구 모래내로 231 지하1층",
+      "lat": 37.5748829,
+      "lng": 126.9245266
+    },
+    "sido": "서울",
+    "sigungu": "서대문구",
+    "legalDong": "남가좌동",
+    "adminDong": "남가좌2동",
+    "bCode": "1141012000",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1263651698",
+    "source": {
+      "address": "서울특별시 송파구 백제고분로 506 3층 놀러오개",
+      "roadAddress": "백제고분로 506 3층 놀러오개",
+      "lat": "37.5152094",
+      "lng": "127.1155401"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "방이동",
+    "adminDong": "방이2동",
+    "bCode": "1171011100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1265010868",
+    "source": {
+      "address": "서울특별시 강서구 화곡동 1112-6 3층",
+      "roadAddress": "서울특별시 강서구 공항대로46길 47 3층",
+      "lat": 37.5539064,
+      "lng": 126.8521691
+    },
+    "sido": "서울",
+    "sigungu": "강서구",
+    "legalDong": "화곡동",
+    "adminDong": "화곡6동",
+    "bCode": "1150010300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1265280476",
+    "source": {
+      "address": "서울특별시 광진구 자양동 553-320 지하1층",
+      "roadAddress": "서울특별시 광진구 능동로5길 41 지하1층",
+      "lat": 37.5370688,
+      "lng": 127.0656435
+    },
+    "sido": "서울",
+    "sigungu": "광진구",
+    "legalDong": "자양동",
+    "adminDong": "자양4동",
+    "bCode": "1121510500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1273025099",
+    "source": {
+      "address": "서울특별시 영등포구 신길동 4937 1층 121호",
+      "roadAddress": "서울특별시 영등포구 신길로 119 1층 121호",
+      "lat": 37.5031555,
+      "lng": 126.9100268
+    },
+    "sido": "서울",
+    "sigungu": "영등포구",
+    "legalDong": "신길동",
+    "adminDong": "신길5동",
+    "bCode": "1156013200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1273796739",
+    "source": {
+      "address": "서울특별시 광진구 자양동 17-1 MH동 3층",
+      "roadAddress": "서울특별시 광진구 아차산로 200 MH동 3층",
+      "lat": 37.5413385,
+      "lng": 127.0654136
+    },
+    "sido": "서울",
+    "sigungu": "광진구",
+    "legalDong": "자양동",
+    "adminDong": "자양4동",
+    "bCode": "1121510500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1274573622",
+    "source": {
+      "address": "서울특별시 금천구 독산동 495-5 4층 체크인독",
+      "roadAddress": "서울특별시 금천구 벚꽃로6길 21 4층 체크인독",
+      "lat": 37.4608863,
+      "lng": 126.8933638
+    },
+    "sido": "서울",
+    "sigungu": "금천구",
+    "legalDong": "독산동",
+    "adminDong": "독산1동",
+    "bCode": "1154510200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1275681718",
+    "source": {
+      "address": "서울특별시 성북구 종암동 10-12 101,201호",
+      "roadAddress": "서울특별시 성북구 종암로14길 12-16 101,201호",
+      "lat": 37.5965283,
+      "lng": 127.0363079
+    },
+    "sido": "서울",
+    "sigungu": "성북구",
+    "legalDong": "종암동",
+    "adminDong": "종암동",
+    "bCode": "1129013500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1277022424",
+    "source": {
+      "address": "서울특별시 강남구 일원로5길 19 B1",
+      "roadAddress": "일원로5길 19 B1",
+      "lat": "37.4913209",
+      "lng": "127.0823245"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "일원동",
+    "adminDong": "일원1동",
+    "bCode": "1168011400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1280970420",
+    "source": {
+      "address": "서울특별시 강동구 천호동 469-1 2층 201호",
+      "roadAddress": "서울특별시 강동구 구천면로 140 2층 201호",
+      "lat": 37.5422758,
+      "lng": 127.1204648
+    },
+    "sido": "서울",
+    "sigungu": "강동구",
+    "legalDong": "천호동",
+    "adminDong": "천호2동",
+    "bCode": "1174010900",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1289632906",
+    "source": {
+      "address": "서울특별시 용산구 한남동 4-7 2~4F 하울팟 케어클럽",
+      "roadAddress": "서울특별시 용산구 독서당로 113 2~4F 하울팟 케어클럽",
+      "lat": 37.536588,
+      "lng": 127.0116242
+    },
+    "sido": "서울",
+    "sigungu": "용산구",
+    "legalDong": "한남동",
+    "adminDong": "한남동",
+    "bCode": "1117013100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1292599872",
+    "source": {
+      "address": "서울특별시 서초구 강남대로45길 24",
+      "roadAddress": "강남대로45길 24",
+      "lat": "37.4880682",
+      "lng": "127.0305069"
+    },
+    "sido": "서울",
+    "sigungu": "서초구",
+    "legalDong": "서초동",
+    "adminDong": "서초2동",
+    "bCode": "1165010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1293070633",
+    "source": {
+      "address": "전라남도 목포시 용당로 267 1층",
+      "roadAddress": "용당로 267 1층",
+      "lat": 34.8106815,
+      "lng": 126.3989609
+    },
+    "sido": "전남광주통합특별시",
+    "sigungu": "목포시",
+    "legalDong": "용해동",
+    "adminDong": "용해동",
+    "bCode": "1211015900",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1293134229",
+    "source": {
+      "address": "서울특별시 은평구 응암동 745-15 3층",
+      "roadAddress": "서울특별시 은평구 응암로12길 31 3층",
+      "lat": 37.587108,
+      "lng": 126.9199824
+    },
+    "sido": "서울",
+    "sigungu": "은평구",
+    "legalDong": "응암동",
+    "adminDong": "응암3동",
+    "bCode": "1138010700",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1293580364",
+    "source": {
+      "address": "서울특별시 성북구 장위동 218-35 5,6층 머뭄애견유치원",
+      "roadAddress": "서울특별시 성북구 돌곶이로 223-1 장위동 5,6층 머뭄애견유치원",
+      "lat": 37.6191363,
+      "lng": 127.0451617
+    },
+    "sido": "서울",
+    "sigungu": "성북구",
+    "legalDong": "장위동",
+    "adminDong": "장위1동",
+    "bCode": "1129013800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1295536034",
+    "source": {
+      "address": "서울특별시 종로구 평창동 93-15 3층",
+      "roadAddress": "서울특별시 종로구 평창26길 19-3 3층",
+      "lat": 37.6117569,
+      "lng": 126.974152
+    },
+    "sido": "서울",
+    "sigungu": "종로구",
+    "legalDong": "평창동",
+    "adminDong": "평창동",
+    "bCode": "1111018300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1296004081",
+    "source": {
+      "address": "서울특별시 서대문구 연희동 123-6 지층",
+      "roadAddress": "서울특별시 서대문구 연희로15길 46 지층",
+      "lat": 37.5694009,
+      "lng": 126.9301903
+    },
+    "sido": "서울",
+    "sigungu": "서대문구",
+    "legalDong": "연희동",
+    "adminDong": "연희동",
+    "bCode": "1141011700",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1301354997",
+    "source": {
+      "address": "서울특별시 성동구 성수동1가 656-1748 1층",
+      "roadAddress": "서울특별시 성동구 상원1길 22 1층",
+      "lat": 37.5456642,
+      "lng": 127.048446
+    },
+    "sido": "서울",
+    "sigungu": "성동구",
+    "legalDong": "성수동1가",
+    "adminDong": "성수1가2동",
+    "bCode": "1120011400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1304963530",
+    "source": {
+      "address": "서울특별시 송파구 삼전로 53 뜨레피움 지하1층",
+      "roadAddress": "삼전로 53 뜨레피움 지하1층",
+      "lat": "37.5038916",
+      "lng": "127.0873158"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "잠실동",
+    "adminDong": "잠실본동",
+    "bCode": "1171010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1305790151",
+    "source": {
+      "address": "경기도 용인시 처인구 고진로 61-2 1층 1호",
+      "roadAddress": "고진로 61-2 1층 1호",
+      "lat": 37.2362924,
+      "lng": 127.2168722
+    },
+    "sido": "경기",
+    "sigungu": "용인시 처인구",
+    "legalDong": "고림동",
+    "adminDong": "유림2동",
+    "bCode": "4146110600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1308085956",
+    "source": {
+      "address": "서울특별시 강남구 역삼로 156 태광빌딩 102호",
+      "roadAddress": "역삼로 156 태광빌딩 102호",
+      "lat": "37.4948085",
+      "lng": "127.0361933"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "역삼동",
+    "adminDong": "역삼1동",
+    "bCode": "1168010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "13118859",
+    "source": {
+      "address": "서울특별시 서초구 잠원로 213-10 한강상가 103, 201호",
+      "roadAddress": "잠원로 213-10 한강상가 103, 201호",
+      "lat": "37.5209540",
+      "lng": "127.0156030"
+    },
+    "sido": "서울",
+    "sigungu": "서초구",
+    "legalDong": "잠원동",
+    "adminDong": "잠원동",
+    "bCode": "1165010600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1315199474",
+    "source": {
+      "address": "서울특별시 송파구 가락로2길 3 1층",
+      "roadAddress": "가락로2길 3 1층",
+      "lat": "37.4981409",
+      "lng": "127.0989349"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "석촌동",
+    "adminDong": "석촌동",
+    "bCode": "1171010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "13152998",
+    "source": {
+      "address": "서울특별시 광진구 자양동 553-437 1층 중앙애견",
+      "roadAddress": "서울특별시 광진구 뚝섬로 517 1층 중앙애견",
+      "lat": 37.535616,
+      "lng": 127.067745
+    },
+    "sido": "서울",
+    "sigungu": "광진구",
+    "legalDong": "자양동",
+    "adminDong": "자양4동",
+    "bCode": "1121510500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "13158250",
+    "source": {
+      "address": "서울특별시 송파구 가락로 162",
+      "roadAddress": "가락로 162",
+      "lat": "37.5032786",
+      "lng": "127.1134467"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "송파동",
+    "adminDong": "송파2동",
+    "bCode": "1171010400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1319145785",
+    "source": {
+      "address": "서울특별시 용산구 원효로1가 41 용산더프라임 103동 109호",
+      "roadAddress": "서울특별시 용산구 원효로90길 11 용산더프라임 103동 109호",
+      "lat": 37.5405515,
+      "lng": 126.9705651
+    },
+    "sido": "서울",
+    "sigungu": "용산구",
+    "legalDong": "원효로1가",
+    "adminDong": "원효로1동",
+    "bCode": "1117011200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1319359899",
+    "source": {
+      "address": "서울특별시 은평구 응암동 752-5 댕스럽개",
+      "roadAddress": "서울특별시 은평구 응암로12길 32-1 댕스럽개",
+      "lat": 37.5868364,
+      "lng": 126.9199855
+    },
+    "sido": "서울",
+    "sigungu": "은평구",
+    "legalDong": "응암동",
+    "adminDong": "응암3동",
+    "bCode": "1138010700",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1320620069",
+    "source": {
+      "address": "서울특별시 마포구 굴레방로1길 25 B1층 101호",
+      "roadAddress": "굴레방로1길 25 B1층 101호",
+      "lat": "37.5538415",
+      "lng": "126.9559847"
+    },
+    "sido": "서울",
+    "sigungu": "마포구",
+    "legalDong": "아현동",
+    "adminDong": "아현동",
+    "bCode": "1144010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1322077356",
+    "source": {
+      "address": "서울특별시 은평구 구산동 200-7 1층, 이룸독트레이닝[IRUMDogTraining]",
+      "roadAddress": "서울특별시 은평구 갈현로 170-1 1층, 이룸독트레이닝[IRUMDogTraining]",
+      "lat": 37.6131541,
+      "lng": 126.9119718
+    },
+    "sido": "서울",
+    "sigungu": "은평구",
+    "legalDong": "구산동",
+    "adminDong": "구산동",
+    "bCode": "1138010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1322803728",
+    "source": {
+      "address": "서울특별시 영등포구 신길동 318-5 1층 댕파민",
+      "roadAddress": "서울특별시 영등포구 가마산로65길 12 1층 댕파민",
+      "lat": 37.5068701,
+      "lng": 126.9067698
+    },
+    "sido": "서울",
+    "sigungu": "영등포구",
+    "legalDong": "신길동",
+    "adminDong": "신길3동",
+    "bCode": "1156013200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1324272071",
+    "source": {
+      "address": "서울특별시 도봉구 쌍문동 306-20 1층 댕댕이이쁘개",
+      "roadAddress": "서울특별시 도봉구 우이천로32길 62 1층 댕댕이이쁘개",
+      "lat": 37.6503886,
+      "lng": 127.0252765
+    },
+    "sido": "서울",
+    "sigungu": "도봉구",
+    "legalDong": "쌍문동",
+    "adminDong": "쌍문1동",
+    "bCode": "1132010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1324819849",
+    "source": {
+      "address": "서울특별시 강남구 봉은사로20길 52 지하1층",
+      "roadAddress": "봉은사로20길 52 지하1층",
+      "lat": "37.5039150",
+      "lng": "127.0333770"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "역삼동",
+    "adminDong": "역삼1동",
+    "bCode": "1168010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "13288005",
+    "source": {
+      "address": "서울특별시 중랑구 중화동 312-121",
+      "roadAddress": "서울특별시 중랑구 봉화산로 28",
+      "lat": 37.601444,
+      "lng": 127.0773537
+    },
+    "sido": "서울",
+    "sigungu": "중랑구",
+    "legalDong": "중화동",
+    "adminDong": "중화2동",
+    "bCode": "1126010300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "13316313",
+    "source": {
+      "address": "서울특별시 강남구 논현로 70 동성빌딩 2층",
+      "roadAddress": "논현로 70 동성빌딩 2층",
+      "lat": "37.4764453",
+      "lng": "127.0463230"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "개포동",
+    "adminDong": "개포4동",
+    "bCode": "1168010300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1331956434",
+    "source": {
+      "address": "서울특별시 성북구 삼선동4가 343 4층 퍼피펍",
+      "roadAddress": "서울특별시 성북구 보문로 189 4층 퍼피펍",
+      "lat": 37.5906042,
+      "lng": 127.0142679
+    },
+    "sido": "서울",
+    "sigungu": "성북구",
+    "legalDong": "삼선동4가",
+    "adminDong": "삼선동",
+    "bCode": "1129011400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1331972267",
+    "source": {
+      "address": "서울특별시 강서구 화곡동 918-21 3층",
+      "roadAddress": "서울특별시 강서구 곰달래로 104 3층",
+      "lat": 37.5303017,
+      "lng": 126.8443345
+    },
+    "sido": "서울",
+    "sigungu": "강서구",
+    "legalDong": "화곡동",
+    "adminDong": "화곡1동",
+    "bCode": "1150010300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1332153903",
+    "source": {
+      "address": "경기도 용인시 처인구 중부대로1262번길 64 하얀 대문",
+      "roadAddress": "중부대로1262번길 64 하얀 대문",
+      "lat": 37.2323451,
+      "lng": 127.1812412
+    },
+    "sido": "경기",
+    "sigungu": "용인시 처인구",
+    "legalDong": "역북동",
+    "adminDong": "역북동",
+    "bCode": "4146110200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1333177799",
+    "source": {
+      "address": "서울특별시 송파구 가락로 76 4층 옐레드 송파헬리오시티점",
+      "roadAddress": "가락로 76 4층 옐레드 송파헬리오시티점",
+      "lat": "37.5000741",
+      "lng": "127.1046220"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "석촌동",
+    "adminDong": "석촌동",
+    "bCode": "1171010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1334403161",
+    "source": {
+      "address": "경기도 용인시 처인구 백암면 근곡로107번길 29",
+      "roadAddress": "근곡로107번길 29",
+      "lat": 37.1790264,
+      "lng": 127.3509198
+    },
+    "sido": "경기",
+    "sigungu": "용인시 처인구",
+    "legalDong": "백암면",
+    "adminDong": "백암면",
+    "bCode": "4146135033",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1336101215",
+    "source": {
+      "address": "서울특별시 중랑구 묵동 237-48 2층",
+      "roadAddress": "서울특별시 중랑구 중랑역로 207 2층(묵동)",
+      "lat": 37.6119775,
+      "lng": 127.0756224
+    },
+    "sido": "서울",
+    "sigungu": "중랑구",
+    "legalDong": "묵동",
+    "adminDong": "묵2동",
+    "bCode": "1126010400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1342477098",
+    "source": {
+      "address": "서울특별시 강남구 테헤란로87길 58 코엑스오크우드호텔몰 B1층 1A14호",
+      "roadAddress": "테헤란로87길 58 코엑스오크우드호텔몰 B1층 1A14호",
+      "lat": "37.5112833",
+      "lng": "127.0577705"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "삼성동",
+    "adminDong": "삼성1동",
+    "bCode": "1168010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1347031276",
+    "source": {
+      "address": "서울특별시 강남구 언주로 118 우성캐릭터199오피스텔원형상가128호",
+      "roadAddress": "언주로 118 우성캐릭터199오피스텔원형상가128호",
+      "lat": "37.4870222",
+      "lng": "127.0515450"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "도곡동",
+    "adminDong": "도곡2동",
+    "bCode": "1168011800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1348017120",
+    "source": {
+      "address": "서울특별시 강서구 내발산동 686 동현빌딩 4층",
+      "roadAddress": "서울특별시 강서구 강서로47길 86 동현빌딩 4층",
+      "lat": 37.5532191,
+      "lng": 126.8313989
+    },
+    "sido": "서울",
+    "sigungu": "강서구",
+    "legalDong": "내발산동",
+    "adminDong": "발산1동",
+    "bCode": "1150010600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "13484246",
+    "source": {
+      "address": "서울특별시 중랑구 면목2동 182-130 1층 큐티펫",
+      "roadAddress": "서울특별시 중랑구 동일로109길 61 1층 큐티펫",
+      "lat": 37.5912595,
+      "lng": 127.0768176
+    },
+    "sido": "서울",
+    "sigungu": "중랑구",
+    "legalDong": "면목동",
+    "adminDong": "면목2동",
+    "bCode": "1126010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1348522395",
+    "source": {
+      "address": "서울특별시 마포구 성지5길 19 4층",
+      "roadAddress": "성지5길 19 4층",
+      "lat": "37.5462456",
+      "lng": "126.9139775"
+    },
+    "sido": "서울",
+    "sigungu": "마포구",
+    "legalDong": "합정동",
+    "adminDong": "합정동",
+    "bCode": "1144012200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "13561634",
+    "source": {
+      "address": "서울특별시 노원구 월계동 911 2층",
+      "roadAddress": "서울특별시 노원구 덕릉로60길 182 2층",
+      "lat": 37.6327124,
+      "lng": 127.0437278
+    },
+    "sido": "서울",
+    "sigungu": "노원구",
+    "legalDong": "월계동",
+    "adminDong": "월계2동",
+    "bCode": "1135010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1359872173",
+    "source": {
+      "address": "서울특별시 강서구 내발산동 718-19 지하01호",
+      "roadAddress": "서울특별시 강서구 강서로 279-55 지하01호",
+      "lat": 37.5495577,
+      "lng": 126.8353408
+    },
+    "sido": "서울",
+    "sigungu": "강서구",
+    "legalDong": "내발산동",
+    "adminDong": "발산1동",
+    "bCode": "1150010600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1361824219",
+    "source": {
+      "address": "서울특별시 광진구 화양동 467-1 2층 202호",
+      "roadAddress": "서울특별시 광진구 광나루로 442 2층 202호",
+      "lat": 37.54543,
+      "lng": 127.0784749
+    },
+    "sido": "서울",
+    "sigungu": "광진구",
+    "legalDong": "화양동",
+    "adminDong": "화양동",
+    "bCode": "1121510700",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1362182870",
+    "source": {
+      "address": "서울특별시 강서구 화곡동 372-6 3층",
+      "roadAddress": "서울특별시 강서구 가로공원로76길 10 3층",
+      "lat": 37.536523,
+      "lng": 126.836993
+    },
+    "sido": "서울",
+    "sigungu": "강서구",
+    "legalDong": "화곡동",
+    "adminDong": "화곡1동",
+    "bCode": "1150010300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1363153780",
+    "source": {
+      "address": "서울특별시 강서구 화곡동 1120-1 3층",
+      "roadAddress": "서울특별시 강서구 화곡로58길 30 3층",
+      "lat": 37.5527119,
+      "lng": 126.8524008
+    },
+    "sido": "서울",
+    "sigungu": "강서구",
+    "legalDong": "화곡동",
+    "adminDong": "화곡6동",
+    "bCode": "1150010300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1366320283",
+    "source": {
+      "address": "서울특별시 강서구 화곡동 348-21 101호",
+      "roadAddress": "서울특별시 강서구 강서로17길 25 101호",
+      "lat": 37.5326815,
+      "lng": 126.8443948
+    },
+    "sido": "서울",
+    "sigungu": "강서구",
+    "legalDong": "화곡동",
+    "adminDong": "화곡1동",
+    "bCode": "1150010300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1368772985",
+    "source": {
+      "address": "서울특별시 강남구 언주로 627 펫코도니아 펫 토탈케어센터",
+      "roadAddress": "언주로 627 펫코도니아 펫 토탈케어센터",
+      "lat": "37.5125246",
+      "lng": "127.0351372"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "논현동",
+    "adminDong": "논현2동",
+    "bCode": "1168010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1385875136",
+    "source": {
+      "address": "서울특별시 영등포구 영등포동8가 76-1 106동 상가동 2층 201호 우측끝",
+      "roadAddress": "서울특별시 영등포구 영중로 145 106동 상가동 2층 201호 우측끝",
+      "lat": 37.5290132,
+      "lng": 126.9054929
+    },
+    "sido": "서울",
+    "sigungu": "영등포구",
+    "legalDong": "영등포동8가",
+    "adminDong": "영등포동",
+    "bCode": "1156010900",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1386828966",
+    "source": {
+      "address": "서울특별시 송파구 위례서로 260 B동",
+      "roadAddress": "위례서로 260 B동",
+      "lat": "37.4879483",
+      "lng": "127.1427975"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "거여동",
+    "adminDong": "위례동",
+    "bCode": "1171011300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1386951715",
+    "source": {
+      "address": "서울특별시 강남구 삼성로 550 코베가든 3층",
+      "roadAddress": "삼성로 550 코베가든 3층",
+      "lat": "37.5108522",
+      "lng": "127.0548135"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "삼성동",
+    "adminDong": "삼성1동",
+    "bCode": "1168010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1391939931",
+    "source": {
+      "address": "서울특별시 서초구 서래로 31 제일빌딩 3층",
+      "roadAddress": "서래로 31 제일빌딩 3층",
+      "lat": "37.4980174",
+      "lng": "126.9980799"
+    },
+    "sido": "서울",
+    "sigungu": "서초구",
+    "legalDong": "반포동",
+    "adminDong": "반포4동",
+    "bCode": "1165010700",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1393318269",
+    "source": {
+      "address": "서울특별시 성동구 송정동 72-3 3층 301호",
+      "roadAddress": "서울특별시 성동구 동일로 241 3층 301호",
+      "lat": 37.5531942,
+      "lng": 127.0699306
+    },
+    "sido": "서울",
+    "sigungu": "성동구",
+    "legalDong": "송정동",
+    "adminDong": "송정동",
+    "bCode": "1120011800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1395591530",
+    "source": {
+      "address": "서울특별시 종로구 평창동 483-1 1층",
+      "roadAddress": "서울특별시 종로구 평창30길 60 1층",
+      "lat": 37.6129719,
+      "lng": 126.972982
+    },
+    "sido": "서울",
+    "sigungu": "종로구",
+    "legalDong": "평창동",
+    "adminDong": "평창동",
+    "bCode": "1111018300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1396230687",
+    "source": {
+      "address": "서울특별시 서초구 헌릉로8길 9-8 내곡플라자 1층 퍼피캣",
+      "roadAddress": "헌릉로8길 9-8 내곡플라자 1층 퍼피캣",
+      "lat": "37.4567697",
+      "lng": "127.0599525"
+    },
+    "sido": "서울",
+    "sigungu": "서초구",
+    "legalDong": "내곡동",
+    "adminDong": "내곡동",
+    "bCode": "1165010900",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1396481639",
+    "source": {
+      "address": "서울특별시 강남구 논현로98길 34 지하1층 킹독",
+      "roadAddress": "논현로98길 34 지하1층 킹독",
+      "lat": "37.5044993",
+      "lng": "127.0383408"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "역삼동",
+    "adminDong": "역삼1동",
+    "bCode": "1168010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1400023923",
+    "source": {
+      "address": "서울특별시 강남구 논현로106길 40 페티나 트립",
+      "roadAddress": "논현로106길 40 페티나 트립",
+      "lat": "37.5068404",
+      "lng": "127.0376334"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "역삼동",
+    "adminDong": "역삼1동",
+    "bCode": "1168010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1402631201",
+    "source": {
+      "address": "서울특별시 강북구 수유동 273-77 2층",
+      "roadAddress": "서울특별시 강북구 한천로 1163 2층",
+      "lat": 37.6475843,
+      "lng": 127.0159212
+    },
+    "sido": "서울",
+    "sigungu": "강북구",
+    "legalDong": "수유동",
+    "adminDong": "수유2동",
+    "bCode": "1130510300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1403363217",
+    "source": {
+      "address": "서울특별시 서대문구 연희동 133-30 2층",
+      "roadAddress": "서울특별시 서대문구 증가로 13-9 2층",
+      "lat": 37.5691305,
+      "lng": 126.9311745
+    },
+    "sido": "서울",
+    "sigungu": "서대문구",
+    "legalDong": "연희동",
+    "adminDong": "연희동",
+    "bCode": "1141011700",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1406169097",
+    "source": {
+      "address": "서울특별시 강남구 논현로 534 지하층",
+      "roadAddress": "논현로 534 지하층",
+      "lat": "37.5041297",
+      "lng": "127.0358471"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "역삼동",
+    "adminDong": "역삼1동",
+    "bCode": "1168010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1408367676",
+    "source": {
+      "address": "서울특별시 마포구 백범로15길 11 1층",
+      "roadAddress": "백범로15길 11 1층",
+      "lat": "37.5479706",
+      "lng": "126.9430450"
+    },
+    "sido": "서울",
+    "sigungu": "마포구",
+    "legalDong": "대흥동",
+    "adminDong": "대흥동",
+    "bCode": "1144010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1408411630",
+    "source": {
+      "address": "서울특별시 양천구 중앙로 222 3층",
+      "roadAddress": "중앙로 222 3층",
+      "lat": "37.5164538",
+      "lng": "126.8548184"
+    },
+    "sido": "서울",
+    "sigungu": "양천구",
+    "legalDong": "신정동",
+    "adminDong": "신정1동",
+    "bCode": "1147010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1419404519",
+    "source": {
+      "address": "서울특별시 강남구 삼성로134길 8 2층",
+      "roadAddress": "삼성로134길 8 2층",
+      "lat": "37.5200767",
+      "lng": "127.0503474"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "청담동",
+    "adminDong": "청담동",
+    "bCode": "1168010400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1420135894",
+    "source": {
+      "address": "서울특별시 강서구 화곡동 811-11 2층",
+      "roadAddress": "서울특별시 강서구 곰달래로53길 38 2층",
+      "lat": 37.5334607,
+      "lng": 126.859149
+    },
+    "sido": "서울",
+    "sigungu": "강서구",
+    "legalDong": "화곡동",
+    "adminDong": "화곡4동",
+    "bCode": "1150010300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1423038266",
+    "source": {
+      "address": "서울특별시 강남구 언주로 615 103동 지1층 비130호",
+      "roadAddress": "언주로 615 103동 지1층 비130호",
+      "lat": "37.5104370",
+      "lng": "127.0360974"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "논현동",
+    "adminDong": "논현2동",
+    "bCode": "1168010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1424511014",
+    "source": {
+      "address": "서울특별시 마포구 동교로12안길 11 독투독 합정센터",
+      "roadAddress": "동교로12안길 11 독투독 합정센터",
+      "lat": "37.5540335",
+      "lng": "126.9130410"
+    },
+    "sido": "서울",
+    "sigungu": "마포구",
+    "legalDong": "서교동",
+    "adminDong": "서교동",
+    "bCode": "1144012000",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1425887446",
+    "source": {
+      "address": "서울특별시 동작구 상도동 22-1 대화빌딩 1층 102호 다정다감, 봄",
+      "roadAddress": "서울특별시 동작구 만양로 11 대화빌딩 1층 102호 다정다감, 봄",
+      "lat": 37.5057892,
+      "lng": 126.9469096
+    },
+    "sido": "서울",
+    "sigungu": "동작구",
+    "legalDong": "상도동",
+    "adminDong": "상도2동",
+    "bCode": "1159010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1430099319",
+    "source": {
+      "address": "서울특별시 송파구 중대로9길 53-31 2층",
+      "roadAddress": "중대로9길 53-31 2층",
+      "lat": "37.4987319",
+      "lng": "127.1186908"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "가락동",
+    "adminDong": "가락본동",
+    "bCode": "1171010700",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1437261154",
+    "source": {
+      "address": "서울특별시 서대문구 연희동 192-17 3층",
+      "roadAddress": "서울특별시 서대문구 성산로 333 3층",
+      "lat": 37.5661863,
+      "lng": 126.9273758
+    },
+    "sido": "서울",
+    "sigungu": "서대문구",
+    "legalDong": "연희동",
+    "adminDong": "연희동",
+    "bCode": "1141011700",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1438299165",
+    "source": {
+      "address": "경기도 용인시 처인구 양지읍 양지로 197 모모펫살롱",
+      "roadAddress": "양지로 197 모모펫살롱",
+      "lat": 37.2342534,
+      "lng": 127.2902098
+    },
+    "sido": "경기",
+    "sigungu": "용인시 처인구",
+    "legalDong": "양지읍",
+    "adminDong": "양지읍",
+    "bCode": "4146126221",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1438677728",
+    "source": {
+      "address": "서울특별시 성북구 돈암동 46-3 3층",
+      "roadAddress": "서울특별시 성북구 북악산로 866 3층",
+      "lat": 37.5984887,
+      "lng": 127.020246
+    },
+    "sido": "서울",
+    "sigungu": "성북구",
+    "legalDong": "돈암동",
+    "adminDong": "돈암1동",
+    "bCode": "1129010300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1441601986",
+    "source": {
+      "address": "서울특별시 노원구 공릉동 576-24 5층",
+      "roadAddress": "서울특별시 노원구 동일로 1027 5층",
+      "lat": 37.6218511,
+      "lng": 127.0739145
+    },
+    "sido": "서울",
+    "sigungu": "노원구",
+    "legalDong": "공릉동",
+    "adminDong": "공릉1동",
+    "bCode": "1135010300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1447762743",
+    "source": {
+      "address": "서울특별시 동대문구 장안동 382-16 1층",
+      "roadAddress": "서울특별시 동대문구 장한로21길 23 1층",
+      "lat": 37.5703039,
+      "lng": 127.0687154
+    },
+    "sido": "서울",
+    "sigungu": "동대문구",
+    "legalDong": "장안동",
+    "adminDong": "장안1동",
+    "bCode": "1123010600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1451592383",
+    "source": {
+      "address": "서울특별시 양천구 남부순환로 431 3층",
+      "roadAddress": "남부순환로 431 3층",
+      "lat": "37.5294920",
+      "lng": "126.8330295"
+    },
+    "sido": "서울",
+    "sigungu": "양천구",
+    "legalDong": "신월동",
+    "adminDong": "신월1동",
+    "bCode": "1147010300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1453483661",
+    "source": {
+      "address": "서울특별시 용산구 한남동 113-2 102동 102호",
+      "roadAddress": "서울특별시 용산구 독서당로 27 102동 102호",
+      "lat": 37.5309395,
+      "lng": 127.0073429
+    },
+    "sido": "서울",
+    "sigungu": "용산구",
+    "legalDong": "한남동",
+    "adminDong": "한남동",
+    "bCode": "1117013100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1464018272",
+    "source": {
+      "address": "서울특별시 강남구 선릉로66길 5 1층",
+      "roadAddress": "선릉로66길 5 1층",
+      "lat": "37.4985420",
+      "lng": "127.0523400"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "대치동",
+    "adminDong": "대치4동",
+    "bCode": "1168010600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1467658100",
+    "source": {
+      "address": "서울특별시 광진구 중곡동 46-18 2층",
+      "roadAddress": "서울특별시 광진구 긴고랑로 80 2층",
+      "lat": 37.5608821,
+      "lng": 127.0845097
+    },
+    "sido": "서울",
+    "sigungu": "광진구",
+    "legalDong": "중곡동",
+    "adminDong": "중곡2동",
+    "bCode": "1121510100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1471143290",
+    "source": {
+      "address": "서울특별시 송파구 법원로4길 10 214호",
+      "roadAddress": "법원로4길 10 214호",
+      "lat": "37.4825928",
+      "lng": "127.1228222"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "문정동",
+    "adminDong": "문정2동",
+    "bCode": "1171010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1472637409",
+    "source": {
+      "address": "전라남도 목포시 고하대로 644 1층 퍼피 그라운드",
+      "roadAddress": "고하대로 644 1층 퍼피 그라운드",
+      "lat": 34.8055455,
+      "lng": 126.3694184
+    },
+    "sido": "전남광주통합특별시",
+    "sigungu": "목포시",
+    "legalDong": "산정동",
+    "adminDong": "북항동",
+    "bCode": "1211010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1483854751",
+    "source": {
+      "address": "서울특별시 강동구 고덕동 645-2 에듀펫",
+      "roadAddress": "서울특별시 강동구 동남로81길 92 에듀펫",
+      "lat": 37.558946,
+      "lng": 127.152156
+    },
+    "sido": "서울",
+    "sigungu": "강동구",
+    "legalDong": "고덕동",
+    "adminDong": "고덕1동",
+    "bCode": "1174010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1486987151",
+    "source": {
+      "address": "서울특별시 강남구 밤고개로 219 강남블루지움 상가 106호",
+      "roadAddress": "밤고개로 219 강남블루지움 상가 106호",
+      "lat": "37.4746371",
+      "lng": "127.1068604"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "자곡동",
+    "adminDong": "세곡동",
+    "bCode": "1168011200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1494510418",
+    "source": {
+      "address": "서울특별시 중랑구 신내동 410-8 2층 독블레스유",
+      "roadAddress": "서울특별시 중랑구 봉화산로56길 46 2층 독블레스유",
+      "lat": 37.6063545,
+      "lng": 127.0982865
+    },
+    "sido": "서울",
+    "sigungu": "중랑구",
+    "legalDong": "신내동",
+    "adminDong": "신내1동",
+    "bCode": "1126010600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1494590885",
+    "source": {
+      "address": "서울특별시 서초구 나루터로10길 17 윤앤퍼피 강남본점",
+      "roadAddress": "나루터로10길 17 윤앤퍼피 강남본점",
+      "lat": "37.5142440",
+      "lng": "127.0163234"
+    },
+    "sido": "서울",
+    "sigungu": "서초구",
+    "legalDong": "잠원동",
+    "adminDong": "잠원동",
+    "bCode": "1165010600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1506128188",
+    "source": {
+      "address": "서울특별시 송파구 가락로 98 4층 루프탑",
+      "roadAddress": "가락로 98 4층 루프탑",
+      "lat": "37.5008229",
+      "lng": "127.1070114"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "석촌동",
+    "adminDong": "석촌동",
+    "bCode": "1171010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1513100166",
+    "source": {
+      "address": "서울특별시 강서구 화곡동 837-7 2층.3층 하울유치원",
+      "roadAddress": "서울특별시 강서구 곰달래로 227 2층.3층 하울유치원",
+      "lat": 37.5318657,
+      "lng": 126.8584137
+    },
+    "sido": "서울",
+    "sigungu": "강서구",
+    "legalDong": "화곡동",
+    "adminDong": "화곡4동",
+    "bCode": "1150010300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1513201264",
+    "source": {
+      "address": "전라남도 목포시 신흥로83번길 1 1층",
+      "roadAddress": "신흥로83번길 1 1층",
+      "lat": 34.8049535,
+      "lng": 126.4289808
+    },
+    "sido": "전남광주통합특별시",
+    "sigungu": "목포시",
+    "legalDong": "옥암동",
+    "adminDong": "옥암동",
+    "bCode": "1211016400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1518786081",
+    "source": {
+      "address": "서울특별시 성동구 하왕십리동 1070 센트라스j동133호",
+      "roadAddress": "서울특별시 성동구 왕십리로 410 센트라스j동133호",
+      "lat": 37.5654197,
+      "lng": 127.0250936
+    },
+    "sido": "서울",
+    "sigungu": "성동구",
+    "legalDong": "하왕십리동",
+    "adminDong": "왕십리도선동",
+    "bCode": "1120010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1520873155",
+    "source": {
+      "address": "서울특별시 강동구 길동 425-1 고운빌딩 2층",
+      "roadAddress": "서울특별시 강동구 천호대로 1153 고운빌딩 2층",
+      "lat": 37.534089,
+      "lng": 127.139657
+    },
+    "sido": "서울",
+    "sigungu": "강동구",
+    "legalDong": "길동",
+    "adminDong": "길동",
+    "bCode": "1174010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1530853447",
+    "source": {
+      "address": "인천광역시 중구 남북동 800-2 독독",
+      "roadAddress": "인천광역시 중구 공항서로 517 독독",
+      "lat": 37.4589872,
+      "lng": 126.4014778
+    },
+    "sido": "인천",
+    "sigungu": "영종구",
+    "legalDong": "남북동",
+    "adminDong": "용유동",
+    "bCode": "2815510600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1531534817",
+    "source": {
+      "address": "서울특별시 강서구 내발산동 655-9 2층 퍼피스프링",
+      "roadAddress": "서울특별시 강서구 강서로 337 2층 퍼피스프링",
+      "lat": 37.5557512,
+      "lng": 126.8370373
+    },
+    "sido": "서울",
+    "sigungu": "강서구",
+    "legalDong": "내발산동",
+    "adminDong": "발산1동",
+    "bCode": "1150010600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1532183779",
+    "source": {
+      "address": "서울특별시 동대문구 답십리동 21-8 답십리포레스트스퀘어 501호",
+      "roadAddress": "서울특별시 동대문구 전농로 36 답십리포레스트스퀘어 501호",
+      "lat": 37.5680706,
+      "lng": 127.0575207
+    },
+    "sido": "서울",
+    "sigungu": "동대문구",
+    "legalDong": "답십리동",
+    "adminDong": "답십리2동",
+    "bCode": "1123010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1540087898",
+    "source": {
+      "address": "서울특별시 강서구 마곡동 1253 용빌딩 3층",
+      "roadAddress": "서울특별시 강서구 양천로26길 26 용빌딩 3층",
+      "lat": 37.5727239,
+      "lng": 126.818479
+    },
+    "sido": "서울",
+    "sigungu": "강서구",
+    "legalDong": "마곡동",
+    "adminDong": "방화1동",
+    "bCode": "1150010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1547862682",
+    "source": {
+      "address": "서울특별시 서초구 사평대로53길 18 4층",
+      "roadAddress": "사평대로53길 18 4층",
+      "lat": "37.5051811",
+      "lng": "127.0217775"
+    },
+    "sido": "서울",
+    "sigungu": "서초구",
+    "legalDong": "반포동",
+    "adminDong": "반포1동",
+    "bCode": "1165010700",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1548563778",
+    "source": {
+      "address": "서울특별시 송파구 위례광장로 188 위례 아이온 스퀘어 218호",
+      "roadAddress": "위례광장로 188 위례 아이온 스퀘어 218호",
+      "lat": "37.4810773",
+      "lng": "127.1424444"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "장지동",
+    "adminDong": "위례동",
+    "bCode": "1171010900",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1549175817",
+    "source": {
+      "address": "서울특별시 마포구 동교로 268 4층",
+      "roadAddress": "동교로 268 4층",
+      "lat": "37.5632981",
+      "lng": "126.9256637"
+    },
+    "sido": "서울",
+    "sigungu": "마포구",
+    "legalDong": "연남동",
+    "adminDong": "연남동",
+    "bCode": "1144012400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1551860184",
+    "source": {
+      "address": "서울특별시 마포구 망원로11길 29 2층 202호",
+      "roadAddress": "망원로11길 29 2층 202호",
+      "lat": "37.5589619",
+      "lng": "126.9063144"
+    },
+    "sido": "서울",
+    "sigungu": "마포구",
+    "legalDong": "망원동",
+    "adminDong": "망원2동",
+    "bCode": "1144012300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1555637988",
+    "source": {
+      "address": "서울특별시 관악구 봉천로 250 2층 및 옥탑",
+      "roadAddress": "봉천로 250 2층 및 옥탑",
+      "lat": "37.4885951",
+      "lng": "126.9289931"
+    },
+    "sido": "서울",
+    "sigungu": "관악구",
+    "legalDong": "신림동",
+    "adminDong": "신림동",
+    "bCode": "1162010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1560934415",
+    "source": {
+      "address": "서울특별시 강남구 압구정로79길 77 1층, 2층",
+      "roadAddress": "압구정로79길 77 1층, 2층",
+      "lat": "37.5259673",
+      "lng": "127.0534751"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "청담동",
+    "adminDong": "청담동",
+    "bCode": "1168010400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1561580051",
+    "source": {
+      "address": "경기도 용인시 처인구 이동읍 백옥대로730번길 82 울루라떼",
+      "roadAddress": "백옥대로730번길 82 울루라떼",
+      "lat": 37.2017847,
+      "lng": 127.2175321
+    },
+    "sido": "경기",
+    "sigungu": "용인시 처인구",
+    "legalDong": "이동읍",
+    "adminDong": "이동읍",
+    "bCode": "4146125628",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1564353297",
+    "source": {
+      "address": "서울특별시 광진구 중곡동 613-3 3층",
+      "roadAddress": "서울특별시 광진구 동일로 334 3층",
+      "lat": 37.5605789,
+      "lng": 127.0748059
+    },
+    "sido": "서울",
+    "sigungu": "광진구",
+    "legalDong": "중곡동",
+    "adminDong": "중곡1동",
+    "bCode": "1121510100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1571147730",
+    "source": {
+      "address": "인천광역시 중구 중산동 1097-230 훈트가르텐",
+      "roadAddress": "인천광역시 중구 하늘대로 683 훈트가르텐",
+      "lat": 37.5030606,
+      "lng": 126.5633501
+    },
+    "sido": "인천",
+    "sigungu": "영종구",
+    "legalDong": "중산동",
+    "adminDong": "영종동",
+    "bCode": "2815510100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1573143437",
+    "source": {
+      "address": "서울특별시 노원구 상계동 1132-23 삼천리빌딩 102호",
+      "roadAddress": "서울특별시 노원구 동일로241길 36 삼천리빌딩 102호",
+      "lat": 37.6778368,
+      "lng": 127.054529
+    },
+    "sido": "서울",
+    "sigungu": "노원구",
+    "legalDong": "상계동",
+    "adminDong": "상계1동",
+    "bCode": "1135010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1579698072",
+    "source": {
+      "address": "서울특별시 은평구 진관동 167 B1",
+      "roadAddress": "서울특별시 은평구 연서로48길 33 B1",
+      "lat": 37.6381734,
+      "lng": 126.9384839
+    },
+    "sido": "서울",
+    "sigungu": "은평구",
+    "legalDong": "진관동",
+    "adminDong": "진관동",
+    "bCode": "1138011400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1579934090",
+    "source": {
+      "address": "서울특별시 서대문구 남가좌동 382-6 8층",
+      "roadAddress": "서울특별시 서대문구 가재울미래로 17 8층",
+      "lat": 37.5707175,
+      "lng": 126.9169296
+    },
+    "sido": "서울",
+    "sigungu": "서대문구",
+    "legalDong": "남가좌동",
+    "adminDong": "남가좌1동",
+    "bCode": "1141012000",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1580761766",
+    "source": {
+      "address": "서울특별시 강북구 미아동 1354-5 1층 120호 쓰다드멍 본점",
+      "roadAddress": "서울특별시 강북구 솔샘로 167 1층 120호 쓰다드멍 본점",
+      "lat": 37.6201794,
+      "lng": 127.0112361
+    },
+    "sido": "서울",
+    "sigungu": "강북구",
+    "legalDong": "미아동",
+    "adminDong": "삼양동",
+    "bCode": "1130510100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1581013132",
+    "source": {
+      "address": "전라남도 목포시 교육로 59 1층",
+      "roadAddress": "교육로 59 1층",
+      "lat": 34.8021693,
+      "lng": 126.4203365
+    },
+    "sido": "전남광주통합특별시",
+    "sigungu": "목포시",
+    "legalDong": "상동",
+    "adminDong": "신흥동",
+    "bCode": "1211015800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1581895046",
+    "source": {
+      "address": "서울특별시 강북구 미아동 214-31 1층 중간상가",
+      "roadAddress": "서울특별시 강북구 도봉로53길 24 1층 중간상가",
+      "lat": 37.6267479,
+      "lng": 127.0244486
+    },
+    "sido": "서울",
+    "sigungu": "강북구",
+    "legalDong": "미아동",
+    "adminDong": "미아동",
+    "bCode": "1130510100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1582581329",
+    "source": {
+      "address": "서울특별시 강남구 논현로 18 B1F, 1F, 2F, 3F, Roof Top",
+      "roadAddress": "논현로 18 B1F, 1F, 2F, 3F, Roof Top",
+      "lat": "37.4729622",
+      "lng": "127.0498706"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "개포동",
+    "adminDong": "개포4동",
+    "bCode": "1168010300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1584997306",
+    "source": {
+      "address": "서울특별시 송파구 백제고분로33길 4 2층",
+      "roadAddress": "백제고분로33길 4 2층",
+      "lat": "37.5030788",
+      "lng": "127.0989234"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "석촌동",
+    "adminDong": "석촌동",
+    "bCode": "1171010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1586697140",
+    "source": {
+      "address": "서울특별시 강남구 테헤란로77길 11-9 삼성타워 지하1층",
+      "roadAddress": "테헤란로77길 11-9 삼성타워 지하1층",
+      "lat": "37.5069331",
+      "lng": "127.0538616"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "삼성동",
+    "adminDong": "삼성2동",
+    "bCode": "1168010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1587186277",
+    "source": {
+      "address": "서울특별시 강북구 수유동 248-7",
+      "roadAddress": "서울특별시 강북구 한천로 1106",
+      "lat": 37.6442326,
+      "lng": 127.0212019
+    },
+    "sido": "서울",
+    "sigungu": "강북구",
+    "legalDong": "수유동",
+    "adminDong": "수유2동",
+    "bCode": "1130510300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1587603327",
+    "source": {
+      "address": "서울특별시 영등포구 문래동6가 11-1 상가동 1층 101호",
+      "roadAddress": "서울특별시 영등포구 문래북로 24 상가동 1층 101호",
+      "lat": 37.5211925,
+      "lng": 126.8879263
+    },
+    "sido": "서울",
+    "sigungu": "영등포구",
+    "legalDong": "문래동6가",
+    "adminDong": "문래동",
+    "bCode": "1156012400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1587891696",
+    "source": {
+      "address": "서울특별시 용산구 이태원동 4-4 독클래스",
+      "roadAddress": "서울특별시 용산구 회나무로42길 4 독클래스",
+      "lat": 37.5407575,
+      "lng": 126.9958439
+    },
+    "sido": "서울",
+    "sigungu": "용산구",
+    "legalDong": "이태원동",
+    "adminDong": "이태원2동",
+    "bCode": "1117013000",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1592617929",
+    "source": {
+      "address": "서울특별시 영등포구 신길동 1164 에어스포렉스 1층",
+      "roadAddress": "서울특별시 영등포구 여의대방로 249 에어스포렉스 1층",
+      "lat": 37.5088117,
+      "lng": 126.9230237
+    },
+    "sido": "서울",
+    "sigungu": "영등포구",
+    "legalDong": "신길동",
+    "adminDong": "신길7동",
+    "bCode": "1156013200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1595857243",
+    "source": {
+      "address": "서울특별시 송파구 가락로37길 3 블루워크",
+      "roadAddress": "가락로37길 3 블루워크",
+      "lat": "37.5112794",
+      "lng": "127.1184280"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "방이동",
+    "adminDong": "방이2동",
+    "bCode": "1171011100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "159775295",
+    "source": {
+      "address": "서울특별시 중랑구 묵동 233-100 1층",
+      "roadAddress": "서울특별시 중랑구 중랑천로 364 1층",
+      "lat": 37.6162823,
+      "lng": 127.075469
+    },
+    "sido": "서울",
+    "sigungu": "중랑구",
+    "legalDong": "묵동",
+    "adminDong": "묵2동",
+    "bCode": "1126010400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1599086996",
+    "source": {
+      "address": "서울특별시 서초구 반포대로12길 33",
+      "roadAddress": "반포대로12길 33",
+      "lat": "37.4853225",
+      "lng": "127.0131111"
+    },
+    "sido": "서울",
+    "sigungu": "서초구",
+    "legalDong": "서초동",
+    "adminDong": "서초3동",
+    "bCode": "1165010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1601338106",
+    "source": {
+      "address": "서울특별시 성북구 안암동2가 81 2층, 3층",
+      "roadAddress": "서울특별시 성북구 고려대로11길 24 2층, 3층",
+      "lat": 37.5873899,
+      "lng": 127.02182
+    },
+    "sido": "서울",
+    "sigungu": "성북구",
+    "legalDong": "안암동2가",
+    "adminDong": "안암동",
+    "bCode": "1129012200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1602720219",
+    "source": {
+      "address": "서울특별시 마포구 마포대로11길 35",
+      "roadAddress": "마포대로11길 35",
+      "lat": "37.5489365",
+      "lng": "126.9521613"
+    },
+    "sido": "서울",
+    "sigungu": "마포구",
+    "legalDong": "공덕동",
+    "adminDong": "아현동",
+    "bCode": "1144010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1603727866",
+    "source": {
+      "address": "서울특별시 노원구 상계동 399-2 3층 늘봄반려견유치원",
+      "roadAddress": "서울특별시 노원구 노원로 475 3층 늘봄반려견유치원",
+      "lat": 37.6586471,
+      "lng": 127.0649365
+    },
+    "sido": "서울",
+    "sigungu": "노원구",
+    "legalDong": "상계동",
+    "adminDong": "상계2동",
+    "bCode": "1135010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1605210084",
+    "source": {
+      "address": "서울특별시 서초구 헌릉로8길 9-8 1층 104호",
+      "roadAddress": "헌릉로8길 9-8 1층 104호",
+      "lat": "37.4567363",
+      "lng": "127.0600169"
+    },
+    "sido": "서울",
+    "sigungu": "서초구",
+    "legalDong": "내곡동",
+    "adminDong": "내곡동",
+    "bCode": "1165010900",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1609514239",
+    "source": {
+      "address": "서울특별시 광진구 중곡동 238-5 지하1층",
+      "roadAddress": "서울특별시 광진구 긴고랑로 1 지하1층",
+      "lat": 37.5643008,
+      "lng": 127.0768114
+    },
+    "sido": "서울",
+    "sigungu": "광진구",
+    "legalDong": "중곡동",
+    "adminDong": "중곡1동",
+    "bCode": "1121510100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1611911324",
+    "source": {
+      "address": "서울특별시 강북구 수유동 408-2 2층 로엘유치원",
+      "roadAddress": "서울특별시 강북구 삼양로93길 1 2층(수유동) 로엘유치원",
+      "lat": 37.6372872,
+      "lng": 127.0170042
+    },
+    "sido": "서울",
+    "sigungu": "강북구",
+    "legalDong": "수유동",
+    "adminDong": "인수동",
+    "bCode": "1130510300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1617483902",
+    "source": {
+      "address": "서울특별시 도봉구 방학동 484-2 4층",
+      "roadAddress": "서울특별시 도봉구 시루봉로 104 4층",
+      "lat": 37.6599771,
+      "lng": 127.0278895
+    },
+    "sido": "서울",
+    "sigungu": "도봉구",
+    "legalDong": "방학동",
+    "adminDong": "방학3동",
+    "bCode": "1132010600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1625750483",
+    "source": {
+      "address": "서울특별시 광진구 자양동 662-13 2층 201호",
+      "roadAddress": "서울특별시 광진구 뚝섬로 670 2층 201호",
+      "lat": 37.5316368,
+      "lng": 127.08397
+    },
+    "sido": "서울",
+    "sigungu": "광진구",
+    "legalDong": "자양동",
+    "adminDong": "자양2동",
+    "bCode": "1121510500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1631059890",
+    "source": {
+      "address": "서울특별시 관악구 봉천로17가길 3 B1층 가치있개 (봉천동, 더 빌리지 화촌)",
+      "roadAddress": "봉천로17가길 3 B1층 가치있개 (봉천동, 더 빌리지 화촌)",
+      "lat": "37.4883219",
+      "lng": "126.9321094"
+    },
+    "sido": "서울",
+    "sigungu": "관악구",
+    "legalDong": "봉천동",
+    "adminDong": "보라매동",
+    "bCode": "1162010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1634409136",
+    "source": {
+      "address": "경기도 용인시 처인구 남사읍 처인성로 973 2층",
+      "roadAddress": "처인성로 973 2층",
+      "lat": 37.1731094,
+      "lng": 127.1804137
+    },
+    "sido": "경기",
+    "sigungu": "용인시 처인구",
+    "legalDong": "남사읍",
+    "adminDong": "남사읍",
+    "bCode": "4146125931",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1642140267",
+    "source": {
+      "address": "서울특별시 동대문구 답십리동 243-3 2층",
+      "roadAddress": "서울특별시 동대문구 전농로 97 2층",
+      "lat": 37.5735501,
+      "lng": 127.0572807
+    },
+    "sido": "서울",
+    "sigungu": "동대문구",
+    "legalDong": "답십리동",
+    "adminDong": "답십리1동",
+    "bCode": "1123010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1642376115",
+    "source": {
+      "address": "서울특별시 성북구 정릉동 120-8 2층, 3층",
+      "roadAddress": "서울특별시 성북구 북악산로 829 2층, 3층",
+      "lat": 37.6000476,
+      "lng": 127.0168142
+    },
+    "sido": "서울",
+    "sigungu": "성북구",
+    "legalDong": "정릉동",
+    "adminDong": "정릉1동",
+    "bCode": "1129013300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1644593047",
+    "source": {
+      "address": "서울특별시 강서구 등촌동 524-4 2층",
+      "roadAddress": "서울특별시 강서구 등촌로39길 14 2층",
+      "lat": 37.5457066,
+      "lng": 126.861537
+    },
+    "sido": "서울",
+    "sigungu": "강서구",
+    "legalDong": "등촌동",
+    "adminDong": "등촌2동",
+    "bCode": "1150010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1645079706",
+    "source": {
+      "address": "서울특별시 양천구 은행정로 94 5층",
+      "roadAddress": "은행정로 94 5층",
+      "lat": "37.5281657",
+      "lng": "126.8587998"
+    },
+    "sido": "서울",
+    "sigungu": "양천구",
+    "legalDong": "신정동",
+    "adminDong": "신정4동",
+    "bCode": "1147010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1645696813",
+    "source": {
+      "address": "서울특별시 관악구 남부순환로 1540 2층",
+      "roadAddress": "남부순환로 1540 2층",
+      "lat": "37.4828958",
+      "lng": "126.9218663"
+    },
+    "sido": "서울",
+    "sigungu": "관악구",
+    "legalDong": "신림동",
+    "adminDong": "신원동",
+    "bCode": "1162010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1646376886",
+    "source": {
+      "address": "대구광역시 중구 남성로 17-8 2층",
+      "roadAddress": "대구광역시 중구 중앙대로81길 95-2 2층",
+      "lat": 35.8691521,
+      "lng": 128.5885459
+    },
+    "sido": "대구",
+    "sigungu": "중구",
+    "legalDong": "남성로",
+    "adminDong": "성내2동",
+    "bCode": "2711013700",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1652587492",
+    "source": {
+      "address": "서울특별시 서대문구 연희동 187-57",
+      "roadAddress": "서울특별시 서대문구 연희로 94",
+      "lat": 37.5663607,
+      "lng": 126.9308127
+    },
+    "sido": "서울",
+    "sigungu": "서대문구",
+    "legalDong": "연희동",
+    "adminDong": "연희동",
+    "bCode": "1141011700",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1654491934",
+    "source": {
+      "address": "서울특별시 구로구 오류동 218-3 2층",
+      "roadAddress": "서울특별시 구로구 오리로 1181 2층",
+      "lat": 37.4883952,
+      "lng": 126.8360639
+    },
+    "sido": "서울",
+    "sigungu": "구로구",
+    "legalDong": "오류동",
+    "adminDong": "오류2동",
+    "bCode": "1153010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1655542286",
+    "source": {
+      "address": "서울특별시 구로구 오류동 160-2 4층 2호",
+      "roadAddress": "서울특별시 구로구 서해안로 2295 4층 2호",
+      "lat": 37.4917032,
+      "lng": 126.8401437
+    },
+    "sido": "서울",
+    "sigungu": "구로구",
+    "legalDong": "오류동",
+    "adminDong": "오류2동",
+    "bCode": "1153010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1657280333",
+    "source": {
+      "address": "서울특별시 마포구 동교로12안길 29 지하1층",
+      "roadAddress": "동교로12안길 29 지하1층",
+      "lat": "37.5541934",
+      "lng": "126.9139854"
+    },
+    "sido": "서울",
+    "sigungu": "마포구",
+    "legalDong": "서교동",
+    "adminDong": "서교동",
+    "bCode": "1144012000",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1658313006",
+    "source": {
+      "address": "서울특별시 중랑구 면목동 1527 상가동 106호",
+      "roadAddress": "서울특별시 중랑구 용마산로86길 9-27 상가동 106호",
+      "lat": 37.5872782,
+      "lng": 127.0959423
+    },
+    "sido": "서울",
+    "sigungu": "중랑구",
+    "legalDong": "면목동",
+    "adminDong": "면목3.8동",
+    "bCode": "1126010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1659889823",
+    "source": {
+      "address": "경기도 용인시 처인구 남사읍 한숲로58번길 15 한숲스퀘어레드 3층 306호",
+      "roadAddress": "한숲로58번길 15 한숲스퀘어레드 3층 306호",
+      "lat": 37.1529605,
+      "lng": 127.1724456
+    },
+    "sido": "경기",
+    "sigungu": "용인시 처인구",
+    "legalDong": "남사읍",
+    "adminDong": "남사읍",
+    "bCode": "4146125930",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1664227035",
+    "source": {
+      "address": "서울특별시 강남구 테헤란로43길 26 3층",
+      "roadAddress": "테헤란로43길 26 3층",
+      "lat": "37.5048529",
+      "lng": "127.0441731"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "역삼동",
+    "adminDong": "역삼1동",
+    "bCode": "1168010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1669072014",
+    "source": {
+      "address": "서울특별시 서초구 동산로12길 3",
+      "roadAddress": "동산로12길 3",
+      "lat": "37.4716454",
+      "lng": "127.0452788"
+    },
+    "sido": "서울",
+    "sigungu": "서초구",
+    "legalDong": "양재동",
+    "adminDong": "양재2동",
+    "bCode": "1165010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1670511888",
+    "source": {
+      "address": "서울특별시 강북구 수유동 472-241 5층",
+      "roadAddress": "서울특별시 강북구 삼양로 309 5층",
+      "lat": 37.6309978,
+      "lng": 127.0175749
+    },
+    "sido": "서울",
+    "sigungu": "강북구",
+    "legalDong": "수유동",
+    "adminDong": "수유1동",
+    "bCode": "1130510300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1673302300",
+    "source": {
+      "address": "서울특별시 도봉구 도봉동 609-32 1층",
+      "roadAddress": "서울특별시 도봉구 시루봉로 286 1층",
+      "lat": 37.6710428,
+      "lng": 127.0408725
+    },
+    "sido": "서울",
+    "sigungu": "도봉구",
+    "legalDong": "도봉동",
+    "adminDong": "도봉1동",
+    "bCode": "1132010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1674939842",
+    "source": {
+      "address": "서울특별시 금천구 시흥동 1026 남서울힐스테이트 1단지상가 108호",
+      "roadAddress": "서울특별시 금천구 시흥대로 165 남서울힐스테이트 1단지상가 108호",
+      "lat": 37.4470719,
+      "lng": 126.9021314
+    },
+    "sido": "서울",
+    "sigungu": "금천구",
+    "legalDong": "시흥동",
+    "adminDong": "시흥1동",
+    "bCode": "1154510300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1677432904",
+    "source": {
+      "address": "서울특별시 양천구 중앙로36길 24 1층 몽몽바블펫",
+      "roadAddress": "중앙로36길 24 1층 몽몽바블펫",
+      "lat": "37.5195746",
+      "lng": "126.8565466"
+    },
+    "sido": "서울",
+    "sigungu": "양천구",
+    "legalDong": "신정동",
+    "adminDong": "신정1동",
+    "bCode": "1147010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1684685795",
+    "source": {
+      "address": "서울특별시 은평구 대조동 38-10 2층",
+      "roadAddress": "서울특별시 은평구 진흥로 137 2층",
+      "lat": 37.6082769,
+      "lng": 126.9251043
+    },
+    "sido": "서울",
+    "sigungu": "은평구",
+    "legalDong": "대조동",
+    "adminDong": "대조동",
+    "bCode": "1138010600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1685836092",
+    "source": {
+      "address": "서울특별시 서초구 사평대로6길 7 예림빌딩 4층",
+      "roadAddress": "사평대로6길 7 예림빌딩 4층",
+      "lat": "37.4977429",
+      "lng": "126.9909433"
+    },
+    "sido": "서울",
+    "sigungu": "서초구",
+    "legalDong": "방배동",
+    "adminDong": "방배본동",
+    "bCode": "1165010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1686939210",
+    "source": {
+      "address": "서울특별시 강남구 역삼로14길 14 명진빌딩 3층",
+      "roadAddress": "역삼로14길 14 명진빌딩 3층",
+      "lat": "37.4936135",
+      "lng": "127.0355390"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "역삼동",
+    "adminDong": "역삼1동",
+    "bCode": "1168010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1691952931",
+    "source": {
+      "address": "서울특별시 동대문구 휘경동 319-3 3층",
+      "roadAddress": "서울특별시 동대문구 회기로 190 3층",
+      "lat": 37.589825,
+      "lng": 127.0569681
+    },
+    "sido": "서울",
+    "sigungu": "동대문구",
+    "legalDong": "휘경동",
+    "adminDong": "휘경1동",
+    "bCode": "1123010900",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1692950208",
+    "source": {
+      "address": "서울특별시 영등포구 대림동 990-88 3층",
+      "roadAddress": "서울특별시 영등포구 시흥대로 621-1 3층",
+      "lat": 37.4879575,
+      "lng": 126.9052111
+    },
+    "sido": "서울",
+    "sigungu": "영등포구",
+    "legalDong": "대림동",
+    "adminDong": "대림2동",
+    "bCode": "1156013300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1696454689",
+    "source": {
+      "address": "서울특별시 동대문구 장안동 335-4 지하1층 B01호",
+      "roadAddress": "서울특별시 동대문구 답십리로 300 지하1층 B01호",
+      "lat": 37.5719426,
+      "lng": 127.0737358
+    },
+    "sido": "서울",
+    "sigungu": "동대문구",
+    "legalDong": "장안동",
+    "adminDong": "장안2동",
+    "bCode": "1123010600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1700940275",
+    "source": {
+      "address": "서울특별시 강북구 수유동 684-3 2층",
+      "roadAddress": "서울특별시 강북구 노해로 116 2층",
+      "lat": 37.6454966,
+      "lng": 127.0245577
+    },
+    "sido": "서울",
+    "sigungu": "강북구",
+    "legalDong": "수유동",
+    "adminDong": "수유3동",
+    "bCode": "1130510300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1701701264",
+    "source": {
+      "address": "대전광역시 중구 문화동 466-17 201호",
+      "roadAddress": "대전광역시 중구 천근로 21-1 201호",
+      "lat": 36.3098397,
+      "lng": 127.402709
+    },
+    "sido": "대전",
+    "sigungu": "중구",
+    "legalDong": "문화동",
+    "adminDong": "문화2동",
+    "bCode": "3014011600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1702346310",
+    "source": {
+      "address": "서울특별시 양천구 남부순환로58길 29 102호(주차장 안쪽 샵)",
+      "roadAddress": "남부순환로58길 29 102호(주차장 안쪽 샵)",
+      "lat": "37.5294415",
+      "lng": "126.8312674"
+    },
+    "sido": "서울",
+    "sigungu": "양천구",
+    "legalDong": "신월동",
+    "adminDong": "신월3동",
+    "bCode": "1147010300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1706000862",
+    "source": {
+      "address": "서울특별시 광진구 중곡동 191-79 2층",
+      "roadAddress": "서울특별시 광진구 긴고랑로7길 65 2층",
+      "lat": 37.5662069,
+      "lng": 127.0804782
+    },
+    "sido": "서울",
+    "sigungu": "광진구",
+    "legalDong": "중곡동",
+    "adminDong": "중곡3동",
+    "bCode": "1121510100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1707153536",
+    "source": {
+      "address": "서울특별시 양천구 남부순환로 340 일성빌딩 3층 301호",
+      "roadAddress": "남부순환로 340 일성빌딩 3층 301호",
+      "lat": "37.5364780",
+      "lng": "126.8275203"
+    },
+    "sido": "서울",
+    "sigungu": "양천구",
+    "legalDong": "신월동",
+    "adminDong": "신월3동",
+    "bCode": "1147010300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1707343648",
+    "source": {
+      "address": "서울특별시 중구 황학동 1780 5층",
+      "roadAddress": "서울특별시 중구 난계로17길 62 5층",
+      "lat": 37.5698765,
+      "lng": 127.0199123
+    },
+    "sido": "서울",
+    "sigungu": "중구",
+    "legalDong": "황학동",
+    "adminDong": "황학동",
+    "bCode": "1114016500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1708531188",
+    "source": {
+      "address": "서울특별시 노원구 상계동 595 2층",
+      "roadAddress": "서울특별시 노원구 상계로 71-1 2층",
+      "lat": 37.6566322,
+      "lng": 127.062998
+    },
+    "sido": "서울",
+    "sigungu": "노원구",
+    "legalDong": "상계동",
+    "adminDong": "상계2동",
+    "bCode": "1135010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1708760512",
+    "source": {
+      "address": "서울특별시 강남구 도산대로30길 29-5 2층",
+      "roadAddress": "도산대로30길 29-5 2층",
+      "lat": "37.5181044",
+      "lng": "127.0306187"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "논현동",
+    "adminDong": "논현2동",
+    "bCode": "1168010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1709162755",
+    "source": {
+      "address": "서울특별시 강서구 방화동 606-112 2층",
+      "roadAddress": "서울특별시 강서구 방화동로 59 2층",
+      "lat": 37.5658517,
+      "lng": 126.8121053
+    },
+    "sido": "서울",
+    "sigungu": "강서구",
+    "legalDong": "방화동",
+    "adminDong": "방화2동",
+    "bCode": "1150010900",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1713167597",
+    "source": {
+      "address": "서울특별시 성북구 길음동 1163 한림빌딩 4F",
+      "roadAddress": "서울특별시 성북구 삼양로4길 3 한림빌딩 4F",
+      "lat": 37.6058039,
+      "lng": 127.0243958
+    },
+    "sido": "서울",
+    "sigungu": "성북구",
+    "legalDong": "길음동",
+    "adminDong": "길음2동",
+    "bCode": "1129013400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1716619654",
+    "source": {
+      "address": "서울특별시 강북구 번동 156-2 2층",
+      "roadAddress": "서울특별시 강북구 오현로32길 30-25 2층",
+      "lat": 37.6271933,
+      "lng": 127.0398271
+    },
+    "sido": "서울",
+    "sigungu": "강북구",
+    "legalDong": "번동",
+    "adminDong": "번3동",
+    "bCode": "1130510200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1720422497",
+    "source": {
+      "address": "전라남도 목포시 자유로 88 2층",
+      "roadAddress": "자유로 88 2층",
+      "lat": 34.7932263,
+      "lng": 126.3992836
+    },
+    "sido": "전남광주통합특별시",
+    "sigungu": "목포시",
+    "legalDong": "산정동",
+    "adminDong": "삼학동",
+    "bCode": "1211010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1723467940",
+    "source": {
+      "address": "서울특별시 노원구 상계동 48-20 3층",
+      "roadAddress": "서울특별시 노원구 덕릉로126길 44 3층",
+      "lat": 37.6717088,
+      "lng": 127.0830404
+    },
+    "sido": "서울",
+    "sigungu": "노원구",
+    "legalDong": "상계동",
+    "adminDong": "상계3.4동",
+    "bCode": "1135010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1728147858",
+    "source": {
+      "address": "서울특별시 서대문구 북아현동 251-40",
+      "roadAddress": "서울특별시 서대문구 신촌로 209",
+      "lat": 37.5571976,
+      "lng": 126.9492868
+    },
+    "sido": "서울",
+    "sigungu": "서대문구",
+    "legalDong": "북아현동",
+    "adminDong": "북아현동",
+    "bCode": "1141011000",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1733540587",
+    "source": {
+      "address": "서울특별시 용산구 효창동 287 롯데캐슬상가 B2층 203,204호 도기캠프",
+      "roadAddress": "서울특별시 용산구 백범로 313 롯데캐슬상가 B2층 203,204호 도기캠프",
+      "lat": 37.5389397,
+      "lng": 126.9636172
+    },
+    "sido": "서울",
+    "sigungu": "용산구",
+    "legalDong": "효창동",
+    "adminDong": "효창동",
+    "bCode": "1117011900",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1733953714",
+    "source": {
+      "address": "서울특별시 중랑구 상봉동 268-2 1층 폴링인독",
+      "roadAddress": "서울특별시 중랑구 상봉중앙로1길 74 1층 폴링인독",
+      "lat": 37.5996942,
+      "lng": 127.0878471
+    },
+    "sido": "서울",
+    "sigungu": "중랑구",
+    "legalDong": "상봉동",
+    "adminDong": "상봉1동",
+    "bCode": "1126010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1740042455",
+    "source": {
+      "address": "인천광역시 중구 중산동 1876-13 스카이에비뉴1 10층 1001호",
+      "roadAddress": "인천광역시 중구 하늘달빛로 90-7 스카이에비뉴1 10층 1001호",
+      "lat": 37.4871269,
+      "lng": 126.5584327
+    },
+    "sido": "인천",
+    "sigungu": "영종구",
+    "legalDong": "중산동",
+    "adminDong": "영종1동",
+    "bCode": "2815510100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1742913381",
+    "source": {
+      "address": "서울특별시 강남구 논현로164길 17",
+      "roadAddress": "논현로164길 17",
+      "lat": "37.5235144",
+      "lng": "127.0297841"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "신사동",
+    "adminDong": "압구정동",
+    "bCode": "1168010700",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1744988108",
+    "source": {
+      "address": "서울특별시 강서구 내발산동 750-2 203호 두두핏",
+      "roadAddress": "서울특별시 강서구 수명로 78 203호 두두핏",
+      "lat": 37.5530272,
+      "lng": 126.8263359
+    },
+    "sido": "서울",
+    "sigungu": "강서구",
+    "legalDong": "내발산동",
+    "adminDong": "발산1동",
+    "bCode": "1150010600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1745873255",
+    "source": {
+      "address": "서울특별시 영등포구 영등포동8가 14-6 2층",
+      "roadAddress": "서울특별시 영등포구 국회대로 651 2층",
+      "lat": 37.5256529,
+      "lng": 126.9064689
+    },
+    "sido": "서울",
+    "sigungu": "영등포구",
+    "legalDong": "영등포동8가",
+    "adminDong": "영등포동",
+    "bCode": "1156010900",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1745897774",
+    "source": {
+      "address": "서울특별시 서초구 서초대로73길 12 세계빌딩 B1층",
+      "roadAddress": "서초대로73길 12 세계빌딩 B1층",
+      "lat": "37.4985580",
+      "lng": "127.0257556"
+    },
+    "sido": "서울",
+    "sigungu": "서초구",
+    "legalDong": "서초동",
+    "adminDong": "서초4동",
+    "bCode": "1165010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1748508562",
+    "source": {
+      "address": "경기도 용인시 처인구 포곡읍 한금로 131",
+      "roadAddress": "한금로 131",
+      "lat": 37.2658381,
+      "lng": 127.2335906
+    },
+    "sido": "경기",
+    "sigungu": "용인시 처인구",
+    "legalDong": "포곡읍",
+    "adminDong": "포곡읍",
+    "bCode": "4146125022",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1748938247",
+    "source": {
+      "address": "서울특별시 양천구 신월로 355 101호",
+      "roadAddress": "신월로 355 101호",
+      "lat": "37.5222525",
+      "lng": "126.8604862"
+    },
+    "sido": "서울",
+    "sigungu": "양천구",
+    "legalDong": "신정동",
+    "adminDong": "신정4동",
+    "bCode": "1147010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1749203110",
+    "source": {
+      "address": "서울특별시 강남구 선릉로115길 22",
+      "roadAddress": "선릉로115길 22",
+      "lat": "37.5119475",
+      "lng": "127.0412370"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "논현동",
+    "adminDong": "논현2동",
+    "bCode": "1168010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1754982698",
+    "source": {
+      "address": "서울특별시 강동구 둔촌동 67-1 6층",
+      "roadAddress": "서울특별시 강동구 진황도로 147 6층",
+      "lat": 37.5328969,
+      "lng": 127.1414727
+    },
+    "sido": "서울",
+    "sigungu": "강동구",
+    "legalDong": "둔촌동",
+    "adminDong": "둔촌2동",
+    "bCode": "1174010600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1758771323",
+    "source": {
+      "address": "서울특별시 용산구 한남동 4-7 4층",
+      "roadAddress": "서울특별시 용산구 독서당로 113 4층",
+      "lat": 37.5366322,
+      "lng": 127.0115948
+    },
+    "sido": "서울",
+    "sigungu": "용산구",
+    "legalDong": "한남동",
+    "adminDong": "한남동",
+    "bCode": "1117013100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1761702270",
+    "source": {
+      "address": "서울특별시 송파구 문정로1길 26 1층",
+      "roadAddress": "문정로1길 26 1층",
+      "lat": "37.4885959",
+      "lng": "127.1241462"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "문정동",
+    "adminDong": "문정1동",
+    "bCode": "1171010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1766282743",
+    "source": {
+      "address": "서울특별시 송파구 새말로8길 28 3층(문정동, 매크로 빌딩)",
+      "roadAddress": "새말로8길 28 3층(문정동, 매크로 빌딩)",
+      "lat": "37.4802649",
+      "lng": "127.1266465"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "문정동",
+    "adminDong": "장지동",
+    "bCode": "1171010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1767869197",
+    "source": {
+      "address": "서울특별시 금천구 독산동 876-2 4층 놀면뭐하개",
+      "roadAddress": "서울특별시 금천구 남부순환로 1390 4층 놀면뭐하개",
+      "lat": 37.4798411,
+      "lng": 126.9052183
+    },
+    "sido": "서울",
+    "sigungu": "금천구",
+    "legalDong": "독산동",
+    "adminDong": "독산3동",
+    "bCode": "1154510200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1770314545",
+    "source": {
+      "address": "서울특별시 은평구 갈현동 110-5 6층",
+      "roadAddress": "서울특별시 은평구 연서로27길 19 6층",
+      "lat": 37.6182089,
+      "lng": 126.9172619
+    },
+    "sido": "서울",
+    "sigungu": "은평구",
+    "legalDong": "갈현동",
+    "adminDong": "갈현2동",
+    "bCode": "1138010400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1770643662",
+    "source": {
+      "address": "경기도 용인시 처인구 모현읍 오포로 87 4층, 놀러오개",
+      "roadAddress": "오포로 87 4층, 놀러오개",
+      "lat": 37.3425761,
+      "lng": 127.1762442
+    },
+    "sido": "경기",
+    "sigungu": "용인시 처인구",
+    "legalDong": "모현읍",
+    "adminDong": "모현읍",
+    "bCode": "4146125327",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1772737509",
+    "source": {
+      "address": "서울특별시 관악구 남부순환로 1391 2층",
+      "roadAddress": "남부순환로 1391 2층",
+      "lat": "37.4803675",
+      "lng": "126.9052772"
+    },
+    "sido": "서울",
+    "sigungu": "관악구",
+    "legalDong": "신림동",
+    "adminDong": "조원동",
+    "bCode": "1162010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1776371579",
+    "source": {
+      "address": "서울특별시 송파구 가락로2길 3 2층",
+      "roadAddress": "가락로2길 3 2층",
+      "lat": "37.4981409",
+      "lng": "127.0989349"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "석촌동",
+    "adminDong": "석촌동",
+    "bCode": "1171010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1777602086",
+    "source": {
+      "address": "서울특별시 종로구 동숭동 1-139 지하1층",
+      "roadAddress": "서울특별시 종로구 대학로12길 92 지하1층",
+      "lat": 37.5800995,
+      "lng": 127.0037015
+    },
+    "sido": "서울",
+    "sigungu": "종로구",
+    "legalDong": "동숭동",
+    "adminDong": "이화동",
+    "bCode": "1111016800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1781146211",
+    "source": {
+      "address": "부산광역시 강서구 명지동 3432-1 2동 3층 313호",
+      "roadAddress": "부산광역시 강서구 명지국제2로28번길 23 2동 3층 313호",
+      "lat": 35.0934355,
+      "lng": 128.909913
+    },
+    "sido": "부산",
+    "sigungu": "강서구",
+    "legalDong": "명지동",
+    "adminDong": "명지1동",
+    "bCode": "2644010400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1786707024",
+    "source": {
+      "address": "서울특별시 양천구 신월로 164 208호",
+      "roadAddress": "신월로 164 208호",
+      "lat": "37.5177576",
+      "lng": "126.8420198"
+    },
+    "sido": "서울",
+    "sigungu": "양천구",
+    "legalDong": "신월동",
+    "adminDong": "신월6동",
+    "bCode": "1147010300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1787711656",
+    "source": {
+      "address": "대구광역시 중구 삼덕동2가 250-2 3층 콩콩 강아지 유치원 호텔 놀이방",
+      "roadAddress": "대구광역시 중구 달구벌대로 2201-29 3층 콩콩 강아지 유치원 호텔 놀이방",
+      "lat": 35.8644058,
+      "lng": 128.6044724
+    },
+    "sido": "대구",
+    "sigungu": "중구",
+    "legalDong": "삼덕동2가",
+    "adminDong": "삼덕동",
+    "bCode": "2711010600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1792152649",
+    "source": {
+      "address": "서울특별시 송파구 백제고분로7길 6-5 지하1층",
+      "roadAddress": "백제고분로7길 6-5 지하1층",
+      "lat": "37.5100323",
+      "lng": "127.0795541"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "잠실동",
+    "adminDong": "잠실본동",
+    "bCode": "1171010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1796095575",
+    "source": {
+      "address": "서울특별시 강서구 염창동 250-8 2층",
+      "roadAddress": "서울특별시 강서구 양천로 709 2층",
+      "lat": 37.5498772,
+      "lng": 126.8747946
+    },
+    "sido": "서울",
+    "sigungu": "강서구",
+    "legalDong": "염창동",
+    "adminDong": "염창동",
+    "bCode": "1150010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1796298003",
+    "source": {
+      "address": "서울특별시 강남구 강남대로120길 47 2층 멍돌핀",
+      "roadAddress": "강남대로120길 47 2층 멍돌핀",
+      "lat": "37.5079664",
+      "lng": "127.0272114"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "논현동",
+    "adminDong": "논현1동",
+    "bCode": "1168010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1801606462",
+    "source": {
+      "address": "서울특별시 강남구 논현로132길 37 바우라움 메인캠퍼스",
+      "roadAddress": "논현로132길 37 바우라움 메인캠퍼스",
+      "lat": "37.5157084",
+      "lng": "127.0334493"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "논현동",
+    "adminDong": "논현2동",
+    "bCode": "1168010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1802164844",
+    "source": {
+      "address": "서울특별시 용산구 용산동5가 24-1 105동 1층 14호,106동 21호, 106동",
+      "roadAddress": "서울특별시 용산구 서빙고로 69 105동 1층 14호,106동 21호, 106동",
+      "lat": 37.5236453,
+      "lng": 126.9723268
+    },
+    "sido": "서울",
+    "sigungu": "용산구",
+    "legalDong": "용산동5가",
+    "adminDong": "한강로동",
+    "bCode": "1117012700",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1802662714",
+    "source": {
+      "address": "서울특별시 영등포구 대림동 879-1 3층 2호",
+      "roadAddress": "서울특별시 영등포구 디지털로 413 3층 2호",
+      "lat": 37.4934561,
+      "lng": 126.9041636
+    },
+    "sido": "서울",
+    "sigungu": "영등포구",
+    "legalDong": "대림동",
+    "adminDong": "대림1동",
+    "bCode": "1156013300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1802921968",
+    "source": {
+      "address": "서울특별시 강남구 선릉로76길 40 1층",
+      "roadAddress": "선릉로76길 40 1층",
+      "lat": "37.5021513",
+      "lng": "127.0538267"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "대치동",
+    "adminDong": "대치4동",
+    "bCode": "1168010600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1808184579",
+    "source": {
+      "address": "서울특별시 용산구 원효로2가 29-3 2층",
+      "roadAddress": "서울특별시 용산구 원효로 189-3 2층",
+      "lat": 37.5366037,
+      "lng": 126.9634064
+    },
+    "sido": "서울",
+    "sigungu": "용산구",
+    "legalDong": "원효로2가",
+    "adminDong": "원효로1동",
+    "bCode": "1117011300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1811540706",
+    "source": {
+      "address": "서울특별시 강동구 성내동 455-1 3층",
+      "roadAddress": "서울특별시 강동구 올림픽로48길 22 3층",
+      "lat": 37.5289594,
+      "lng": 127.1213264
+    },
+    "sido": "서울",
+    "sigungu": "강동구",
+    "legalDong": "성내동",
+    "adminDong": "성내1동",
+    "bCode": "1174010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1814783891",
+    "source": {
+      "address": "서울특별시 강남구 영동대로141길 24",
+      "roadAddress": "영동대로141길 24",
+      "lat": "37.5228640",
+      "lng": "127.0529131"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "청담동",
+    "adminDong": "청담동",
+    "bCode": "1168010400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1822151729",
+    "source": {
+      "address": "서울특별시 강남구 봉은사로5길 10 지하1층",
+      "roadAddress": "봉은사로5길 10 지하1층",
+      "lat": "37.5057922",
+      "lng": "127.0262030"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "논현동",
+    "adminDong": "논현1동",
+    "bCode": "1168010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1823696969",
+    "source": {
+      "address": "서울특별시 강서구 등촌동 633-6 2층",
+      "roadAddress": "서울특별시 강서구 양천로 624 2층",
+      "lat": 37.5541573,
+      "lng": 126.8668362
+    },
+    "sido": "서울",
+    "sigungu": "강서구",
+    "legalDong": "등촌동",
+    "adminDong": "등촌1동",
+    "bCode": "1150010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1826305600",
+    "source": {
+      "address": "서울특별시 구로구 구로동 551-90 101호",
+      "roadAddress": "서울특별시 구로구 구로중앙로32가길 50 101호",
+      "lat": 37.501359,
+      "lng": 126.8849357
+    },
+    "sido": "서울",
+    "sigungu": "구로구",
+    "legalDong": "구로동",
+    "adminDong": "구로5동",
+    "bCode": "1153010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1827953335",
+    "source": {
+      "address": "서울특별시 양천구 신목로14길 9 1층",
+      "roadAddress": "신목로14길 9 1층",
+      "lat": "37.5216853",
+      "lng": "126.8753031"
+    },
+    "sido": "서울",
+    "sigungu": "양천구",
+    "legalDong": "신정동",
+    "adminDong": "신정2동",
+    "bCode": "1147010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1836100943",
+    "source": {
+      "address": "서울특별시 중구 신당동 47-11 1.2층",
+      "roadAddress": "서울특별시 중구 다산로36길 67 1.2층",
+      "lat": 37.5610563,
+      "lng": 127.0184264
+    },
+    "sido": "서울",
+    "sigungu": "중구",
+    "legalDong": "신당동",
+    "adminDong": "동화동",
+    "bCode": "1114016200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1836354719",
+    "source": {
+      "address": "서울특별시 광진구 중곡동 41-1 2층 뚜뚜미엘",
+      "roadAddress": "서울특별시 광진구 긴고랑로 60 2층 뚜뚜미엘",
+      "lat": 37.5619305,
+      "lng": 127.0825799
+    },
+    "sido": "서울",
+    "sigungu": "광진구",
+    "legalDong": "중곡동",
+    "adminDong": "중곡2동",
+    "bCode": "1121510100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1840478756",
+    "source": {
+      "address": "서울특별시 광진구 중곡동 39-51 2층",
+      "roadAddress": "서울특별시 광진구 긴고랑로 63 2층",
+      "lat": 37.5619538,
+      "lng": 127.0834412
+    },
+    "sido": "서울",
+    "sigungu": "광진구",
+    "legalDong": "중곡동",
+    "adminDong": "중곡2동",
+    "bCode": "1121510100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1841790612",
+    "source": {
+      "address": "서울특별시 관악구 인헌길 100 2층",
+      "roadAddress": "인헌길 100 2층",
+      "lat": "37.4711533",
+      "lng": "126.9672599"
+    },
+    "sido": "서울",
+    "sigungu": "관악구",
+    "legalDong": "봉천동",
+    "adminDong": "인헌동",
+    "bCode": "1162010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1844957546",
+    "source": {
+      "address": "경기도 용인시 처인구 명지로16번길 9-11 YB테라스 202호 플레이멍",
+      "roadAddress": "명지로16번길 9-11 YB테라스 202호 플레이멍",
+      "lat": 37.2332914,
+      "lng": 127.1871361
+    },
+    "sido": "경기",
+    "sigungu": "용인시 처인구",
+    "legalDong": "역북동",
+    "adminDong": "역북동",
+    "bCode": "4146110200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1847131438",
+    "source": {
+      "address": "서울특별시 강북구 미아동 131-20 2층",
+      "roadAddress": "서울특별시 강북구 도봉로20가길 71 2층",
+      "lat": 37.6216063,
+      "lng": 127.0286483
+    },
+    "sido": "서울",
+    "sigungu": "강북구",
+    "legalDong": "미아동",
+    "adminDong": "송중동",
+    "bCode": "1130510100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1847745003",
+    "source": {
+      "address": "인천광역시 중구 운남동 1602-11 4층 402호",
+      "roadAddress": "인천광역시 중구 흰바위로 274 4층 402호",
+      "lat": 37.4776792,
+      "lng": 126.5055186
+    },
+    "sido": "인천",
+    "sigungu": "영종구",
+    "legalDong": "운남동",
+    "adminDong": "영종동",
+    "bCode": "2815510200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1849868600",
+    "source": {
+      "address": "서울특별시 양천구 중앙로36길 26 1층 몽몽",
+      "roadAddress": "중앙로36길 26 1층 몽몽",
+      "lat": "37.5196095",
+      "lng": "126.8568445"
+    },
+    "sido": "서울",
+    "sigungu": "양천구",
+    "legalDong": "신정동",
+    "adminDong": "신정1동",
+    "bCode": "1147010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1850236726",
+    "source": {
+      "address": "경기도 용인시 처인구 모현읍 백옥대로 1997 포지티브 도그 트레이닝 센터",
+      "roadAddress": "백옥대로 1997 포지티브 도그 트레이닝 센터",
+      "lat": 37.3043302,
+      "lng": 127.2348979
+    },
+    "sido": "경기",
+    "sigungu": "용인시 처인구",
+    "legalDong": "모현읍",
+    "adminDong": "모현읍",
+    "bCode": "4146125323",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1853012771",
+    "source": {
+      "address": "서울특별시 강남구 테헤란로53길 57-17 B1호",
+      "roadAddress": "테헤란로53길 57-17 B1호",
+      "lat": "37.5059847",
+      "lng": "127.0437331"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "역삼동",
+    "adminDong": "역삼1동",
+    "bCode": "1168010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1856633197",
+    "source": {
+      "address": "서울특별시 도봉구 방학동 677 4층",
+      "roadAddress": "서울특별시 도봉구 방학로 101 4층",
+      "lat": 37.6626266,
+      "lng": 127.0410676
+    },
+    "sido": "서울",
+    "sigungu": "도봉구",
+    "legalDong": "방학동",
+    "adminDong": "방학1동",
+    "bCode": "1132010600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1860805261",
+    "source": {
+      "address": "서울특별시 송파구 위례순환로 478 4층 401호",
+      "roadAddress": "위례순환로 478 4층 401호",
+      "lat": "37.4775714",
+      "lng": "127.1340858"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "장지동",
+    "adminDong": "위례동",
+    "bCode": "1171010900",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1864872546",
+    "source": {
+      "address": "대구광역시 중구 남산동 2098-10 3층",
+      "roadAddress": "대구광역시 중구 중앙대로58길 49 3층",
+      "lat": 35.8572998,
+      "lng": 128.5939022
+    },
+    "sido": "대구",
+    "sigungu": "중구",
+    "legalDong": "남산동",
+    "adminDong": "남산1동",
+    "bCode": "2711015600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "18662526",
+    "source": {
+      "address": "서울특별시 은평구 역촌동 35-24",
+      "roadAddress": "서울특별시 은평구 연서로 46",
+      "lat": 37.6032094,
+      "lng": 126.916049
+    },
+    "sido": "서울",
+    "sigungu": "은평구",
+    "legalDong": "역촌동",
+    "adminDong": "역촌동",
+    "bCode": "1138010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1867244628",
+    "source": {
+      "address": "서울특별시 용산구 한강로2가 420 상가동 3층 306호",
+      "roadAddress": "서울특별시 용산구 한강대로 69 상가동 3층 306호",
+      "lat": 37.5273235,
+      "lng": 126.9651744
+    },
+    "sido": "서울",
+    "sigungu": "용산구",
+    "legalDong": "한강로2가",
+    "adminDong": "한강로동",
+    "bCode": "1117012500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1873030072",
+    "source": {
+      "address": "서울특별시 성북구 길음동 938-8 3층",
+      "roadAddress": "서울특별시 성북구 동소문로 301 3층",
+      "lat": 37.607103,
+      "lng": 127.0281818
+    },
+    "sido": "서울",
+    "sigungu": "성북구",
+    "legalDong": "길음동",
+    "adminDong": "길음2동",
+    "bCode": "1129013400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1873069734",
+    "source": {
+      "address": "서울특별시 강서구 화곡동 24-149 호왕빌딩 7층 마이댕댕스쿨",
+      "roadAddress": "서울특별시 강서구 까치산로 75 호왕빌딩 7층 마이댕댕스쿨",
+      "lat": 37.5453921,
+      "lng": 126.8470553
+    },
+    "sido": "서울",
+    "sigungu": "강서구",
+    "legalDong": "화곡동",
+    "adminDong": "화곡본동",
+    "bCode": "1150010300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1874569392",
+    "source": {
+      "address": "서울특별시 관악구 남부순환로 1509 5층",
+      "roadAddress": "남부순환로 1509 5층",
+      "lat": "37.4827658",
+      "lng": "126.9181621"
+    },
+    "sido": "서울",
+    "sigungu": "관악구",
+    "legalDong": "신림동",
+    "adminDong": "신사동",
+    "bCode": "1162010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1876823540",
+    "source": {
+      "address": "서울특별시 송파구 위례성대로12길 5 지하1층",
+      "roadAddress": "위례성대로12길 5 지하1층",
+      "lat": "37.5131596",
+      "lng": "127.1228681"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "방이동",
+    "adminDong": "방이1동",
+    "bCode": "1171011100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1878043326",
+    "source": {
+      "address": "서울특별시 강남구 도산대로78길 48 윤연빌딩 2층",
+      "roadAddress": "도산대로78길 48 윤연빌딩 2층",
+      "lat": "37.5212559",
+      "lng": "127.0461602"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "청담동",
+    "adminDong": "청담동",
+    "bCode": "1168010400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1879309564",
+    "source": {
+      "address": "서울특별시 성동구 마장동 821 마장금호어울림상가 2층",
+      "roadAddress": "서울특별시 성동구 마조로 55 마장금호어울림상가 2층",
+      "lat": 37.5627133,
+      "lng": 127.0415191
+    },
+    "sido": "서울",
+    "sigungu": "성동구",
+    "legalDong": "마장동",
+    "adminDong": "마장동",
+    "bCode": "1120010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1884829224",
+    "source": {
+      "address": "서울특별시 영등포구 영등포동4가 114 5층",
+      "roadAddress": "서울특별시 영등포구 영등포로36길 16 5층",
+      "lat": 37.518836,
+      "lng": 126.9033531
+    },
+    "sido": "서울",
+    "sigungu": "영등포구",
+    "legalDong": "영등포동4가",
+    "adminDong": "영등포동",
+    "bCode": "1156010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1887782735",
+    "source": {
+      "address": "서울특별시 강동구 천호동 337-50 노승빌딩 5층 너와함께",
+      "roadAddress": "서울특별시 강동구 천중로2길 57 노승빌딩 5층 너와함께",
+      "lat": 37.5440534,
+      "lng": 127.1213562
+    },
+    "sido": "서울",
+    "sigungu": "강동구",
+    "legalDong": "천호동",
+    "adminDong": "천호2동",
+    "bCode": "1174010900",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1888617397",
+    "source": {
+      "address": "경기도 용인시 처인구 낙은로 60 역북우남1단지 상가 3층",
+      "roadAddress": "낙은로 60 역북우남1단지 상가 3층",
+      "lat": 37.2420878,
+      "lng": 127.1971789
+    },
+    "sido": "경기",
+    "sigungu": "용인시 처인구",
+    "legalDong": "역북동",
+    "adminDong": "역북동",
+    "bCode": "4146110200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1890964386",
+    "source": {
+      "address": "서울특별시 관악구 난곡로63길 6 1층",
+      "roadAddress": "난곡로63길 6 1층",
+      "lat": "37.4811810",
+      "lng": "126.9142215"
+    },
+    "sido": "서울",
+    "sigungu": "관악구",
+    "legalDong": "신림동",
+    "adminDong": "미성동",
+    "bCode": "1162010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1891758402",
+    "source": {
+      "address": "서울특별시 강동구 길동 91-8 3층",
+      "roadAddress": "서울특별시 강동구 천중로 235 3층",
+      "lat": 37.540843,
+      "lng": 127.1464611
+    },
+    "sido": "서울",
+    "sigungu": "강동구",
+    "legalDong": "길동",
+    "adminDong": "길동",
+    "bCode": "1174010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1893021929",
+    "source": {
+      "address": "전라남도 목포시 고하대로 740 1층 똥꾸댕댕",
+      "roadAddress": "고하대로 740 1층 똥꾸댕댕",
+      "lat": 34.811489,
+      "lng": 126.377052
+    },
+    "sido": "전남광주통합특별시",
+    "sigungu": "목포시",
+    "legalDong": "산정동",
+    "adminDong": "원산동",
+    "bCode": "1211010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1897604782",
+    "source": {
+      "address": "서울특별시 중랑구 면목동 446-7",
+      "roadAddress": "서울특별시 중랑구 면목로44바길 26",
+      "lat": 37.5821246,
+      "lng": 127.0929096
+    },
+    "sido": "서울",
+    "sigungu": "중랑구",
+    "legalDong": "면목동",
+    "adminDong": "면목3.8동",
+    "bCode": "1126010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1909250312",
+    "source": {
+      "address": "서울특별시 강북구 수유동 648 벽산아파트상가 101호 멍아지트",
+      "roadAddress": "서울특별시 강북구 삼양로116길 20 벽산아파트상가 101호 멍아지트",
+      "lat": 37.6434773,
+      "lng": 127.0172905
+    },
+    "sido": "서울",
+    "sigungu": "강북구",
+    "legalDong": "수유동",
+    "adminDong": "수유2동",
+    "bCode": "1130510300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1913772585",
+    "source": {
+      "address": "서울특별시 강남구 논현로 168 1층",
+      "roadAddress": "논현로 168 1층",
+      "lat": "37.4846324",
+      "lng": "127.0419974"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "도곡동",
+    "adminDong": "도곡2동",
+    "bCode": "1168011800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1914627858",
+    "source": {
+      "address": "부산광역시 강서구 명지동 3440-3 삼융프라자 5층",
+      "roadAddress": "부산광역시 강서구 명지국제8로 284 삼융프라자 5층",
+      "lat": 35.0973544,
+      "lng": 128.9237783
+    },
+    "sido": "부산",
+    "sigungu": "강서구",
+    "legalDong": "명지동",
+    "adminDong": "명지1동",
+    "bCode": "2644010400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1915855280",
+    "source": {
+      "address": "서울특별시 강남구 영동대로 725 6층",
+      "roadAddress": "영동대로 725 6층",
+      "lat": "37.5224834",
+      "lng": "127.0551810"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "청담동",
+    "adminDong": "청담동",
+    "bCode": "1168010400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1916899419",
+    "source": {
+      "address": "서울특별시 금천구 독산동 969-28 1층 101호",
+      "roadAddress": "서울특별시 금천구 시흥대로148길 37-17 1층 101호",
+      "lat": 37.4758213,
+      "lng": 126.9008681
+    },
+    "sido": "서울",
+    "sigungu": "금천구",
+    "legalDong": "독산동",
+    "adminDong": "독산3동",
+    "bCode": "1154510200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1918200441",
+    "source": {
+      "address": "서울특별시 송파구 중대로 314 독시티",
+      "roadAddress": "중대로 314 독시티",
+      "lat": "37.5081474",
+      "lng": "127.1336154"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "오금동",
+    "adminDong": "오금동",
+    "bCode": "1171011200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1918434017",
+    "source": {
+      "address": "인천광역시 중구 중산동 1884-7 효정프라자 401호",
+      "roadAddress": "인천광역시 중구 하늘중앙로195번길 18 효정프라자 401호",
+      "lat": 37.4888394,
+      "lng": 126.5612092
+    },
+    "sido": "인천",
+    "sigungu": "영종구",
+    "legalDong": "중산동",
+    "adminDong": "영종2동",
+    "bCode": "2815510100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1926832162",
+    "source": {
+      "address": "서울특별시 용산구 남영동 46-2",
+      "roadAddress": "서울특별시 용산구 한강대로84길 20",
+      "lat": 37.5436052,
+      "lng": 126.9736453
+    },
+    "sido": "서울",
+    "sigungu": "용산구",
+    "legalDong": "남영동",
+    "adminDong": "남영동",
+    "bCode": "1117010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1929422378",
+    "source": {
+      "address": "서울특별시 강동구 강일동 75-10 골드프라자 2층 201호",
+      "roadAddress": "서울특별시 강동구 아리수로93나길 60 골드프라자 2층 201호",
+      "lat": 37.5722862,
+      "lng": 127.1751791
+    },
+    "sido": "서울",
+    "sigungu": "강동구",
+    "legalDong": "강일동",
+    "adminDong": "강일동",
+    "bCode": "1174011000",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1932542952",
+    "source": {
+      "address": "대전광역시 중구 문화동 668-2 2층",
+      "roadAddress": "대전광역시 중구 문화로 130 2층",
+      "lat": 36.3128051,
+      "lng": 127.4000756
+    },
+    "sido": "대전",
+    "sigungu": "중구",
+    "legalDong": "문화동",
+    "adminDong": "문화2동",
+    "bCode": "3014011600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1935476499",
+    "source": {
+      "address": "부산광역시 강서구 명지동 3440-3 삼융프라자 501호",
+      "roadAddress": "부산광역시 강서구 명지국제8로 284 삼융프라자 501호",
+      "lat": 35.0973544,
+      "lng": 128.9237783
+    },
+    "sido": "부산",
+    "sigungu": "강서구",
+    "legalDong": "명지동",
+    "adminDong": "명지1동",
+    "bCode": "2644010400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1937866649",
+    "source": {
+      "address": "서울특별시 강동구 고덕동 188-3 1, 2층",
+      "roadAddress": "서울특별시 강동구 상일로19길 31 1, 2층",
+      "lat": 37.5591322,
+      "lng": 127.16909
+    },
+    "sido": "서울",
+    "sigungu": "강동구",
+    "legalDong": "고덕동",
+    "adminDong": "고덕2동",
+    "bCode": "1174010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1941426630",
+    "source": {
+      "address": "서울특별시 송파구 송파대로49길 50 잠실석촌호수나인파크 B동 204호",
+      "roadAddress": "송파대로49길 50 잠실석촌호수나인파크 B동 204호",
+      "lat": "37.5062774",
+      "lng": "127.0993879"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "석촌동",
+    "adminDong": "석촌동",
+    "bCode": "1171010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1948847660",
+    "source": {
+      "address": "서울특별시 중랑구 면목동 114-4 2층",
+      "roadAddress": "서울특별시 중랑구 면목로 386 2층(면목동)",
+      "lat": 37.5863795,
+      "lng": 127.0883871
+    },
+    "sido": "서울",
+    "sigungu": "중랑구",
+    "legalDong": "면목동",
+    "adminDong": "면목본동",
+    "bCode": "1126010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1950691336",
+    "source": {
+      "address": "서울특별시 노원구 상계동 746-4 명지프라자 2층",
+      "roadAddress": "서울특별시 노원구 동일로 1363 명지프라자 2층",
+      "lat": 37.6503822,
+      "lng": 127.0613322
+    },
+    "sido": "서울",
+    "sigungu": "노원구",
+    "legalDong": "상계동",
+    "adminDong": "상계6.7동",
+    "bCode": "1135010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1951010546",
+    "source": {
+      "address": "서울특별시 강서구 마곡동 800-4 발산W타워II 4층 403호",
+      "roadAddress": "서울특별시 강서구 공항대로 222 발산W타워II 4층 403호",
+      "lat": 37.5586964,
+      "lng": 126.8320694
+    },
+    "sido": "서울",
+    "sigungu": "강서구",
+    "legalDong": "마곡동",
+    "adminDong": "발산1동",
+    "bCode": "1150010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1952378465",
+    "source": {
+      "address": "대구광역시 중구 동인동3가 271-127 꿈틀 반려견 센터",
+      "roadAddress": "대구광역시 중구 태평로 271-1 꿈틀 반려견 센터",
+      "lat": 35.8728483,
+      "lng": 128.6070754
+    },
+    "sido": "대구",
+    "sigungu": "중구",
+    "legalDong": "동인동3가",
+    "adminDong": "동인동",
+    "bCode": "2711010300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1953000130",
+    "source": {
+      "address": "서울특별시 강남구 압구정로46길 6 리디아동물병원",
+      "roadAddress": "압구정로46길 6 리디아동물병원",
+      "lat": "37.5282752",
+      "lng": "127.0365900"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "신사동",
+    "adminDong": "압구정동",
+    "bCode": "1168010700",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1953772158",
+    "source": {
+      "address": "서울특별시 관악구 신림로58길 24 1층 뽀송캣",
+      "roadAddress": "신림로58길 24 1층 뽀송캣",
+      "lat": "37.4823332",
+      "lng": "126.9312050"
+    },
+    "sido": "서울",
+    "sigungu": "관악구",
+    "legalDong": "신림동",
+    "adminDong": "서원동",
+    "bCode": "1162010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1960983655",
+    "source": {
+      "address": "서울특별시 노원구 중계동 506-1 건영백화점 5층",
+      "roadAddress": "서울특별시 노원구 섬밭로 258 건영백화점 5층",
+      "lat": 37.6388763,
+      "lng": 127.0648461
+    },
+    "sido": "서울",
+    "sigungu": "노원구",
+    "legalDong": "중계동",
+    "adminDong": "중계2.3동",
+    "bCode": "1135010600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1969195042",
+    "source": {
+      "address": "울산광역시 중구 성남동 94-15",
+      "roadAddress": "울산광역시 중구 학성로 81-1",
+      "lat": 35.5552549,
+      "lng": 129.3199419
+    },
+    "sido": "울산",
+    "sigungu": "중구",
+    "legalDong": "성남동",
+    "adminDong": "중앙동",
+    "bCode": "3111010600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1970225531",
+    "source": {
+      "address": "서울특별시 동대문구 회기동 16-56 3층",
+      "roadAddress": "서울특별시 동대문구 경희대로 2 3층",
+      "lat": 37.5918226,
+      "lng": 127.0525551
+    },
+    "sido": "서울",
+    "sigungu": "동대문구",
+    "legalDong": "회기동",
+    "adminDong": "회기동",
+    "bCode": "1123010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1979457834",
+    "source": {
+      "address": "서울특별시 마포구 월드컵북로 501 915동",
+      "roadAddress": "월드컵북로 501 915동",
+      "lat": "37.5847295",
+      "lng": "126.8782537"
+    },
+    "sido": "서울",
+    "sigungu": "마포구",
+    "legalDong": "상암동",
+    "adminDong": "상암동",
+    "bCode": "1144012700",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1985063627",
+    "source": {
+      "address": "서울특별시 마포구 토정로 256 4/5층",
+      "roadAddress": "토정로 256 4/5층",
+      "lat": "37.5431535",
+      "lng": "126.9386344"
+    },
+    "sido": "서울",
+    "sigungu": "마포구",
+    "legalDong": "용강동",
+    "adminDong": "용강동",
+    "bCode": "1144010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "1996097096",
+    "source": {
+      "address": "서울특별시 강남구 역삼로 168 2층",
+      "roadAddress": "역삼로 168 2층",
+      "lat": "37.4949986",
+      "lng": "127.0375688"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "역삼동",
+    "adminDong": "역삼1동",
+    "bCode": "1168010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "2002364520",
+    "source": {
+      "address": "경기도 용인시 처인구 백옥대로 1311 가동",
+      "roadAddress": "백옥대로 1311 가동",
+      "lat": 37.2522824,
+      "lng": 127.2094379
+    },
+    "sido": "경기",
+    "sigungu": "용인시 처인구",
+    "legalDong": "유방동",
+    "adminDong": "유림1동",
+    "bCode": "4146110500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "2002454355",
+    "source": {
+      "address": "서울특별시 서초구 동광로 65 1층",
+      "roadAddress": "동광로 65 1층",
+      "lat": "37.4926859",
+      "lng": "126.9896314"
+    },
+    "sido": "서울",
+    "sigungu": "서초구",
+    "legalDong": "방배동",
+    "adminDong": "방배본동",
+    "bCode": "1165010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "2008963733",
+    "source": {
+      "address": "전라남도 목포시 삼학로 323 1층",
+      "roadAddress": "삼학로 323 1층",
+      "lat": 34.7995724,
+      "lng": 126.4085128
+    },
+    "sido": "전남광주통합특별시",
+    "sigungu": "목포시",
+    "legalDong": "용해동",
+    "adminDong": "이로동",
+    "bCode": "1211015900",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "2010777149",
+    "source": {
+      "address": "서울특별시 강남구 봉은사로44길 61 3층",
+      "roadAddress": "봉은사로44길 61 3층",
+      "lat": "37.5057640",
+      "lng": "127.0423999"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "역삼동",
+    "adminDong": "역삼1동",
+    "bCode": "1168010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "2014644318",
+    "source": {
+      "address": "서울특별시 송파구 석촌호수로 272 지하1층",
+      "roadAddress": "석촌호수로 272 지하1층",
+      "lat": "37.5099879",
+      "lng": "127.1059434"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "송파동",
+    "adminDong": "송파1동",
+    "bCode": "1171010400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "2018928158",
+    "source": {
+      "address": "서울특별시 관악구 봉천로27길 62 6층",
+      "roadAddress": "봉천로27길 62 6층",
+      "lat": "37.4858728",
+      "lng": "126.9418577"
+    },
+    "sido": "서울",
+    "sigungu": "관악구",
+    "legalDong": "봉천동",
+    "adminDong": "은천동",
+    "bCode": "1162010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "2031143221",
+    "source": {
+      "address": "서울특별시 관악구 난곡로 276 4층 402호",
+      "roadAddress": "난곡로 276 4층 402호",
+      "lat": "37.4786619",
+      "lng": "126.9154002"
+    },
+    "sido": "서울",
+    "sigungu": "관악구",
+    "legalDong": "신림동",
+    "adminDong": "미성동",
+    "bCode": "1162010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "2034669064",
+    "source": {
+      "address": "서울특별시 강동구 천호동 293-10 강동아트타워 3층",
+      "roadAddress": "서울특별시 강동구 구천면로 297 강동아트타워 3층",
+      "lat": 37.5464136,
+      "lng": 127.1339154
+    },
+    "sido": "서울",
+    "sigungu": "강동구",
+    "legalDong": "천호동",
+    "adminDong": "천호2동",
+    "bCode": "1174010900",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "2035503913",
+    "source": {
+      "address": "서울특별시 송파구 올림픽로 360 두양빌딩 3층 포울린 애견 유치원",
+      "roadAddress": "올림픽로 360 두양빌딩 3층 포울린 애견 유치원",
+      "lat": "37.5163345",
+      "lng": "127.1102166"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "방이동",
+    "adminDong": "방이2동",
+    "bCode": "1171011100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "2036336893",
+    "source": {
+      "address": "서울특별시 강남구 강남대로120길 75 지하1 ~ 1층 도그어스플래닛 논현",
+      "roadAddress": "강남대로120길 75 지하1 ~ 1층 도그어스플래닛 논현",
+      "lat": "37.5075014",
+      "lng": "127.0295708"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "논현동",
+    "adminDong": "논현1동",
+    "bCode": "1168010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "2039141744",
+    "source": {
+      "address": "경기도 용인시 처인구 모현읍 오포로 87 3층",
+      "roadAddress": "오포로 87 3층",
+      "lat": 37.3425613,
+      "lng": 127.1763336
+    },
+    "sido": "경기",
+    "sigungu": "용인시 처인구",
+    "legalDong": "모현읍",
+    "adminDong": "모현읍",
+    "bCode": "4146125327",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "2040129459",
+    "source": {
+      "address": "울산광역시 중구 우정동 285-8 3층",
+      "roadAddress": "울산광역시 중구 당산4길 3 3층",
+      "lat": 35.5540928,
+      "lng": 129.309492
+    },
+    "sido": "울산",
+    "sigungu": "중구",
+    "legalDong": "우정동",
+    "adminDong": "우정동",
+    "bCode": "3111010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "2041849894",
+    "source": {
+      "address": "서울특별시 송파구 백제고분로7길 16-16 3층",
+      "roadAddress": "백제고분로7길 16-16 3층",
+      "lat": "37.5097858",
+      "lng": "127.0807314"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "잠실동",
+    "adminDong": "잠실본동",
+    "bCode": "1171010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "2042036502",
+    "source": {
+      "address": "서울특별시 강남구 언주로65길 13 2층",
+      "roadAddress": "언주로65길 13 2층",
+      "lat": "37.4950995",
+      "lng": "127.0449082"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "역삼동",
+    "adminDong": "역삼2동",
+    "bCode": "1168010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "2043382041",
+    "source": {
+      "address": "서울특별시 강남구 헌릉로569길 25 4층 402호 / 센터문의 02-445-9390",
+      "roadAddress": "헌릉로569길 25 4층 402호 / 센터문의 02-445-9390",
+      "lat": "37.4667955",
+      "lng": "127.0990696"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "세곡동",
+    "adminDong": "세곡동",
+    "bCode": "1168011100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "2044764478",
+    "source": {
+      "address": "서울특별시 강남구 논현로127길 13-3 태림빌딩 4층",
+      "roadAddress": "논현로127길 13-3 태림빌딩 4층",
+      "lat": "37.5126567",
+      "lng": "127.0301418"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "논현동",
+    "adminDong": "논현1동",
+    "bCode": "1168010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "2049261416",
+    "source": {
+      "address": "서울특별시 서초구 신반포로47길 56 B101호",
+      "roadAddress": "신반포로47길 56 B101호",
+      "lat": "37.5128691",
+      "lng": "127.0183738"
+    },
+    "sido": "서울",
+    "sigungu": "서초구",
+    "legalDong": "잠원동",
+    "adminDong": "잠원동",
+    "bCode": "1165010600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "2050452562",
+    "source": {
+      "address": "서울특별시 마포구 양화로6길 57-24 3층",
+      "roadAddress": "양화로6길 57-24 3층",
+      "lat": "37.5494764",
+      "lng": "126.9181519"
+    },
+    "sido": "서울",
+    "sigungu": "마포구",
+    "legalDong": "서교동",
+    "adminDong": "서교동",
+    "bCode": "1144012000",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "20555087",
+    "source": {
+      "address": "서울특별시 강서구 등촌동 645 미래빌딩 103호",
+      "roadAddress": "서울특별시 강서구 화곡로66길 162 미래빌딩 103호",
+      "lat": 37.5545614,
+      "lng": 126.8616276
+    },
+    "sido": "서울",
+    "sigungu": "강서구",
+    "legalDong": "등촌동",
+    "adminDong": "등촌1동",
+    "bCode": "1150010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "2055778899",
+    "source": {
+      "address": "서울특별시 강서구 화곡동 873-12 2층",
+      "roadAddress": "서울특별시 강서구 곰달래로 168 2층",
+      "lat": 37.5307328,
+      "lng": 126.8515807
+    },
+    "sido": "서울",
+    "sigungu": "강서구",
+    "legalDong": "화곡동",
+    "adminDong": "화곡2동",
+    "bCode": "1150010300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "20618102",
+    "source": {
+      "address": "서울특별시 서초구 서초대로25길 99 1층",
+      "roadAddress": "서초대로25길 99 1층",
+      "lat": "37.4919323",
+      "lng": "126.9916668"
+    },
+    "sido": "서울",
+    "sigungu": "서초구",
+    "legalDong": "방배동",
+    "adminDong": "방배4동",
+    "bCode": "1165010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "2065551439",
+    "source": {
+      "address": "서울특별시 강남구 학동로33길 24 1층",
+      "roadAddress": "학동로33길 24 1층",
+      "lat": "37.5164076",
+      "lng": "127.0324364"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "논현동",
+    "adminDong": "논현2동",
+    "bCode": "1168010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "2068444877",
+    "source": {
+      "address": "서울특별시 서초구 서초중앙로22길 107 서초빌딩 2층 201호",
+      "roadAddress": "서초중앙로22길 107 서초빌딩 2층 201호",
+      "lat": "37.4945449",
+      "lng": "127.0197408"
+    },
+    "sido": "서울",
+    "sigungu": "서초구",
+    "legalDong": "서초동",
+    "adminDong": "서초1동",
+    "bCode": "1165010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "2068969839",
+    "source": {
+      "address": "서울특별시 강남구 테헤란로25길 17 더컨시어지 (2층 단독주택)",
+      "roadAddress": "테헤란로25길 17 더컨시어지 (2층 단독주택)",
+      "lat": "37.5017515",
+      "lng": "127.0351674"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "역삼동",
+    "adminDong": "역삼1동",
+    "bCode": "1168010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "2070048041",
+    "source": {
+      "address": "서울특별시 중구 신당동 292-40 B동 2층",
+      "roadAddress": "서울특별시 중구 청구로6길 55 B동 2층",
+      "lat": 37.5623631,
+      "lng": 127.0155728
+    },
+    "sido": "서울",
+    "sigungu": "중구",
+    "legalDong": "신당동",
+    "adminDong": "동화동",
+    "bCode": "1114016200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "2073679520",
+    "source": {
+      "address": "서울특별시 마포구 월드컵로 103 B1층",
+      "roadAddress": "월드컵로 103 B1층",
+      "lat": "37.5576458",
+      "lng": "126.9083558"
+    },
+    "sido": "서울",
+    "sigungu": "마포구",
+    "legalDong": "망원동",
+    "adminDong": "망원1동",
+    "bCode": "1144012300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "2076216422",
+    "source": {
+      "address": "전라남도 목포시 교육로41번길 22 순흥빌딩 3층",
+      "roadAddress": "교육로41번길 22 순흥빌딩 3층",
+      "lat": 34.8007038,
+      "lng": 126.4211786
+    },
+    "sido": "전남광주통합특별시",
+    "sigungu": "목포시",
+    "legalDong": "상동",
+    "adminDong": "신흥동",
+    "bCode": "1211015800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "2076445394",
+    "source": {
+      "address": "서울특별시 강남구 학동로20길 66 4층",
+      "roadAddress": "학동로20길 66 4층",
+      "lat": "37.5098695",
+      "lng": "127.0265614"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "논현동",
+    "adminDong": "논현1동",
+    "bCode": "1168010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "2081240904",
+    "source": {
+      "address": "서울특별시 구로구 개봉동 73-7 102호 누아네",
+      "roadAddress": "서울특별시 구로구 고척로22길 74 102호 누아네",
+      "lat": 37.4983786,
+      "lng": 126.847268
+    },
+    "sido": "서울",
+    "sigungu": "구로구",
+    "legalDong": "개봉동",
+    "adminDong": "개봉1동",
+    "bCode": "1153010700",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "2082094134",
+    "source": {
+      "address": "서울특별시 마포구 성미산로 194-7 지층",
+      "roadAddress": "성미산로 194-7 지층",
+      "lat": "37.5625202",
+      "lng": "126.9263841"
+    },
+    "sido": "서울",
+    "sigungu": "마포구",
+    "legalDong": "연남동",
+    "adminDong": "연남동",
+    "bCode": "1144012400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "2083089473",
+    "source": {
+      "address": "서울특별시 강남구 영동대로 725 7층",
+      "roadAddress": "영동대로 725 7층",
+      "lat": "37.5224834",
+      "lng": "127.0551809"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "청담동",
+    "adminDong": "청담동",
+    "bCode": "1168010400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "2085837436",
+    "source": {
+      "address": "서울특별시 관악구 난곡로31길 8 1층 101호",
+      "roadAddress": "난곡로31길 8 1층 101호",
+      "lat": "37.4714956",
+      "lng": "126.9192417"
+    },
+    "sido": "서울",
+    "sigungu": "관악구",
+    "legalDong": "신림동",
+    "adminDong": "난곡동",
+    "bCode": "1162010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "20875370",
+    "source": {
+      "address": "서울특별시 마포구 연남로 45",
+      "roadAddress": "연남로 45",
+      "lat": "37.5634428",
+      "lng": "126.9207902"
+    },
+    "sido": "서울",
+    "sigungu": "마포구",
+    "legalDong": "연남동",
+    "adminDong": "연남동",
+    "bCode": "1144012400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "2088847321",
+    "source": {
+      "address": "서울특별시 송파구 거마로 96 301호",
+      "roadAddress": "거마로 96 301호",
+      "lat": "37.5011101",
+      "lng": "127.1482923"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "마천동",
+    "adminDong": "마천2동",
+    "bCode": "1171011400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "2089096527",
+    "source": {
+      "address": "서울특별시 송파구 법원로4길 6 3층 322호",
+      "roadAddress": "법원로4길 6 3층 322호",
+      "lat": "37.4823178",
+      "lng": "127.1221100"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "문정동",
+    "adminDong": "문정2동",
+    "bCode": "1171010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "2090526874",
+    "source": {
+      "address": "서울특별시 송파구 법원로4길 6 문정아이파크 3층",
+      "roadAddress": "법원로4길 6 문정아이파크 3층",
+      "lat": "37.4823178",
+      "lng": "127.1221100"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "문정동",
+    "adminDong": "문정2동",
+    "bCode": "1171010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "2095065532",
+    "source": {
+      "address": "서울특별시 양천구 화곡로 97 3층",
+      "roadAddress": "화곡로 97 3층",
+      "lat": "37.5398643",
+      "lng": "126.8326487"
+    },
+    "sido": "서울",
+    "sigungu": "양천구",
+    "legalDong": "신월동",
+    "adminDong": "신월5동",
+    "bCode": "1147010300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "2097971052",
+    "source": {
+      "address": "경기도 용인시 처인구 모현읍 이일로 84 1,2층",
+      "roadAddress": "이일로 84 1,2층",
+      "lat": 37.3289192,
+      "lng": 127.2152285
+    },
+    "sido": "경기",
+    "sigungu": "용인시 처인구",
+    "legalDong": "모현읍",
+    "adminDong": "모현읍",
+    "bCode": "4146125325",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "2098507937",
+    "source": {
+      "address": "서울특별시 양천구 가로공원로 121 1층",
+      "roadAddress": "가로공원로 121 1층",
+      "lat": "37.5363730",
+      "lng": "126.8293863"
+    },
+    "sido": "서울",
+    "sigungu": "양천구",
+    "legalDong": "신월동",
+    "adminDong": "신월5동",
+    "bCode": "1147010300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "21106685",
+    "source": {
+      "address": "서울특별시 노원구 상계동 434-22",
+      "roadAddress": "서울특별시 노원구 한글비석로47길 67",
+      "lat": 37.6611371,
+      "lng": 127.066725
+    },
+    "sido": "서울",
+    "sigungu": "노원구",
+    "legalDong": "상계동",
+    "adminDong": "상계2동",
+    "bCode": "1135010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "2143050697",
+    "source": {
+      "address": "서울특별시 서초구 서초대로19길 39",
+      "roadAddress": "서초대로19길 39",
+      "lat": "37.4886685",
+      "lng": "126.9905012"
+    },
+    "sido": "서울",
+    "sigungu": "서초구",
+    "legalDong": "방배동",
+    "adminDong": "방배4동",
+    "bCode": "1165010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "2147000529",
+    "source": {
+      "address": "서울특별시 강북구 수유동 282-1 씨엘빌딩 5층",
+      "roadAddress": "서울특별시 강북구 삼양로 497 씨엘빌딩 5층",
+      "lat": 37.6474995,
+      "lng": 127.0143652
+    },
+    "sido": "서울",
+    "sigungu": "강북구",
+    "legalDong": "수유동",
+    "adminDong": "우이동",
+    "bCode": "1130510300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "237675770",
+    "source": {
+      "address": "서울특별시 강남구 학동로20길 63-2 1층 (인조잔디 방향)",
+      "roadAddress": "학동로20길 63-2 1층 (인조잔디 방향)",
+      "lat": "37.5095833",
+      "lng": "127.0268132"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "논현동",
+    "adminDong": "논현1동",
+    "bCode": "1168010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "274083032",
+    "source": {
+      "address": "서울특별시 중랑구 신내동 546-25 2층",
+      "roadAddress": "서울특별시 중랑구 신내로 54 2층",
+      "lat": 37.6038808,
+      "lng": 127.0957882
+    },
+    "sido": "서울",
+    "sigungu": "중랑구",
+    "legalDong": "신내동",
+    "adminDong": "신내1동",
+    "bCode": "1126010600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "30926872",
+    "source": {
+      "address": "서울특별시 강남구 논현로67길 56 이루미빌딩 1층",
+      "roadAddress": "논현로67길 56 이루미빌딩 1층",
+      "lat": "37.4930699",
+      "lng": "127.0354502"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "역삼동",
+    "adminDong": "역삼1동",
+    "bCode": "1168010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "310372908",
+    "source": {
+      "address": "서울특별시 송파구 풍성로26길 12",
+      "roadAddress": "풍성로26길 12",
+      "lat": "37.5326035",
+      "lng": "127.1192541"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "풍납동",
+    "adminDong": "풍납2동",
+    "bCode": "1171010300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "31135160",
+    "source": {
+      "address": "서울특별시 동대문구 장안동 374-1 현대벤처빌 104호",
+      "roadAddress": "서울특별시 동대문구 장한로 85 현대벤처빌 104호",
+      "lat": 37.5686982,
+      "lng": 127.0691098
+    },
+    "sido": "서울",
+    "sigungu": "동대문구",
+    "legalDong": "장안동",
+    "adminDong": "장안1동",
+    "bCode": "1123010600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "31383752",
+    "source": {
+      "address": "서울특별시 서초구 서래로3길 3 1층,2층",
+      "roadAddress": "서래로3길 3 1층,2층",
+      "lat": "37.4968850",
+      "lng": "126.9981348"
+    },
+    "sido": "서울",
+    "sigungu": "서초구",
+    "legalDong": "반포동",
+    "adminDong": "반포4동",
+    "bCode": "1165010700",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "31583357",
+    "source": {
+      "address": "서울특별시 관악구 신원로 40-16 지하",
+      "roadAddress": "신원로 40-16 지하",
+      "lat": "37.4815425",
+      "lng": "126.9294514"
+    },
+    "sido": "서울",
+    "sigungu": "관악구",
+    "legalDong": "신림동",
+    "adminDong": "서원동",
+    "bCode": "1162010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "32353230",
+    "source": {
+      "address": "서울특별시 강서구 가양동 1496 일신건영휴먼빌아파트상가 103호 피플앤독",
+      "roadAddress": "서울특별시 강서구 강서로 490 일신건영휴먼빌아파트상가 103호 피플앤독",
+      "lat": 37.5690505,
+      "lng": 126.8418853
+    },
+    "sido": "서울",
+    "sigungu": "강서구",
+    "legalDong": "가양동",
+    "adminDong": "가양1동",
+    "bCode": "1150010400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "32799680",
+    "source": {
+      "address": "서울특별시 관악구 남부순환로 1665 3층",
+      "roadAddress": "남부순환로 1665 3층",
+      "lat": "37.4851596",
+      "lng": "126.9356898"
+    },
+    "sido": "서울",
+    "sigungu": "관악구",
+    "legalDong": "봉천동",
+    "adminDong": "은천동",
+    "bCode": "1162010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "32959882",
+    "source": {
+      "address": "서울특별시 도봉구 창동 45 삼성종합A상가 1층 도그에이드애견샵",
+      "roadAddress": "서울특별시 도봉구 노해로66길 21 삼성종합A상가 1층 도그에이드애견샵",
+      "lat": 37.6500478,
+      "lng": 127.0475553
+    },
+    "sido": "서울",
+    "sigungu": "도봉구",
+    "legalDong": "창동",
+    "adminDong": "창1동",
+    "bCode": "1132010700",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "33996520",
+    "source": {
+      "address": "서울특별시 광진구 화양동 111-72 3층",
+      "roadAddress": "서울특별시 광진구 광나루로 404 3층",
+      "lat": 37.5469905,
+      "lng": 127.0742468
+    },
+    "sido": "서울",
+    "sigungu": "광진구",
+    "legalDong": "화양동",
+    "adminDong": "화양동",
+    "bCode": "1121510700",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "34269096",
+    "source": {
+      "address": "서울특별시 서초구 강남대로10길 91 103호",
+      "roadAddress": "강남대로10길 91 103호",
+      "lat": "37.4706223",
+      "lng": "127.0435334"
+    },
+    "sido": "서울",
+    "sigungu": "서초구",
+    "legalDong": "양재동",
+    "adminDong": "양재2동",
+    "bCode": "1165010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "34360600",
+    "source": {
+      "address": "서울특별시 송파구 삼전로 80",
+      "roadAddress": "삼전로 80",
+      "lat": "37.5055584",
+      "lng": "127.0894762"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "삼전동",
+    "adminDong": "삼전동",
+    "bCode": "1171010600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "34573240",
+    "source": {
+      "address": "서울특별시 송파구 마천로 173 3층",
+      "roadAddress": "마천로 173 3층",
+      "lat": "37.5035428",
+      "lng": "127.1387699"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "오금동",
+    "adminDong": "오금동",
+    "bCode": "1171011200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "34585062",
+    "source": {
+      "address": "서울특별시 성동구 하왕십리동 982-8 1층",
+      "roadAddress": "서울특별시 성동구 무학봉길 63 1층",
+      "lat": 37.5608239,
+      "lng": 127.0297191
+    },
+    "sido": "서울",
+    "sigungu": "성동구",
+    "legalDong": "하왕십리동",
+    "adminDong": "왕십리2동",
+    "bCode": "1120010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "34635449",
+    "source": {
+      "address": "서울특별시 동대문구 장안동 397-16 3F",
+      "roadAddress": "서울특별시 동대문구 한천로14길 59 3F",
+      "lat": 37.5667657,
+      "lng": 127.0659551
+    },
+    "sido": "서울",
+    "sigungu": "동대문구",
+    "legalDong": "장안동",
+    "adminDong": "장안1동",
+    "bCode": "1123010600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "34786661",
+    "source": {
+      "address": "서울특별시 송파구 성내천로8길 3 2층",
+      "roadAddress": "성내천로8길 3 2층",
+      "lat": "37.5022087",
+      "lng": "127.1360465"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "오금동",
+    "adminDong": "오금동",
+    "bCode": "1171011200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "35195193",
+    "source": {
+      "address": "서울특별시 양천구 오목로 337-10 소망빌딩 5층",
+      "roadAddress": "오목로 337-10 소망빌딩 5층",
+      "lat": "37.5252314",
+      "lng": "126.8754220"
+    },
+    "sido": "서울",
+    "sigungu": "양천구",
+    "legalDong": "목동",
+    "adminDong": "목1동",
+    "bCode": "1147010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "35251586",
+    "source": {
+      "address": "서울특별시 강서구 화곡동 1013 2층",
+      "roadAddress": "서울특별시 강서구 강서로 237 2층",
+      "lat": 37.5468699,
+      "lng": 126.8357468
+    },
+    "sido": "서울",
+    "sigungu": "강서구",
+    "legalDong": "화곡동",
+    "adminDong": "화곡3동",
+    "bCode": "1150010300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "35413745",
+    "source": {
+      "address": "경기도 용인시 처인구 모현읍 오산로 208-34",
+      "roadAddress": "오산로 208-34",
+      "lat": 37.3158963,
+      "lng": 127.1502756
+    },
+    "sido": "경기",
+    "sigungu": "용인시 처인구",
+    "legalDong": "모현읍",
+    "adminDong": "모현읍",
+    "bCode": "4146125328",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "35517816",
+    "source": {
+      "address": "서울특별시 중랑구 망우동 582",
+      "roadAddress": "서울특별시 중랑구 용마산로 463",
+      "lat": 37.5928309,
+      "lng": 127.0984428
+    },
+    "sido": "서울",
+    "sigungu": "중랑구",
+    "legalDong": "망우동",
+    "adminDong": "망우3동",
+    "bCode": "1126010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "35861860",
+    "source": {
+      "address": "서울특별시 송파구 백제고분로48길 29-24",
+      "roadAddress": "백제고분로48길 29-24",
+      "lat": "37.5116066",
+      "lng": "127.1170680"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "방이동",
+    "adminDong": "방이2동",
+    "bCode": "1171011100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "36310641",
+    "source": {
+      "address": "서울특별시 영등포구 도림동 151-2 3층",
+      "roadAddress": "서울특별시 영등포구 도신로 85 3층",
+      "lat": 37.5071166,
+      "lng": 126.9017734
+    },
+    "sido": "서울",
+    "sigungu": "영등포구",
+    "legalDong": "도림동",
+    "adminDong": "도림동",
+    "bCode": "1156011800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "36321587",
+    "source": {
+      "address": "서울특별시 서초구 방배중앙로 157 대흥빌딩 A동 2층",
+      "roadAddress": "방배중앙로 157 대흥빌딩 A동 2층",
+      "lat": "37.4931648",
+      "lng": "126.9863215"
+    },
+    "sido": "서울",
+    "sigungu": "서초구",
+    "legalDong": "방배동",
+    "adminDong": "방배본동",
+    "bCode": "1165010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "36395732",
+    "source": {
+      "address": "서울특별시 은평구 갈현동 431-5 정운빌딩 2층",
+      "roadAddress": "서울특별시 은평구 연서로29길 24 정운빌딩 2층",
+      "lat": 37.6196676,
+      "lng": 126.9177131
+    },
+    "sido": "서울",
+    "sigungu": "은평구",
+    "legalDong": "갈현동",
+    "adminDong": "갈현1동",
+    "bCode": "1138010400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "36504804",
+    "source": {
+      "address": "서울특별시 강남구 도산대로96길 13",
+      "roadAddress": "도산대로96길 13",
+      "lat": "37.5236891",
+      "lng": "127.0509222"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "청담동",
+    "adminDong": "청담동",
+    "bCode": "1168010400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "36505072",
+    "source": {
+      "address": "서울특별시 송파구 백제고분로22길 19 3층",
+      "roadAddress": "백제고분로22길 19 3층",
+      "lat": "37.5021286",
+      "lng": "127.0888540"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "삼전동",
+    "adminDong": "삼전동",
+    "bCode": "1171010600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "36513205",
+    "source": {
+      "address": "서울특별시 금천구 시흥동 1011 관악우방 제 1상가 202호",
+      "roadAddress": "서울특별시 금천구 금하로 750 관악우방 제 1상가 202호",
+      "lat": 37.4499475,
+      "lng": 126.9130783
+    },
+    "sido": "서울",
+    "sigungu": "금천구",
+    "legalDong": "시흥동",
+    "adminDong": "시흥2동",
+    "bCode": "1154510300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "36543826",
+    "source": {
+      "address": "서울특별시 은평구 대조동 14-27 3층",
+      "roadAddress": "서울특별시 은평구 통일로 727-5 3층",
+      "lat": 37.6102267,
+      "lng": 126.9291884
+    },
+    "sido": "서울",
+    "sigungu": "은평구",
+    "legalDong": "대조동",
+    "adminDong": "대조동",
+    "bCode": "1138010600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "36666026",
+    "source": {
+      "address": "서울특별시 강북구 미아동 258-300 4층 라울레미 하우스",
+      "roadAddress": "서울특별시 강북구 도봉로34길 66 4층 라울레미 하우스",
+      "lat": 37.62259,
+      "lng": 127.0317501
+    },
+    "sido": "서울",
+    "sigungu": "강북구",
+    "legalDong": "미아동",
+    "adminDong": "송중동",
+    "bCode": "1130510100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "36823717",
+    "source": {
+      "address": "서울특별시 강남구 압구정로 108 덕산빌딩 105호, 203호",
+      "roadAddress": "압구정로 108 덕산빌딩 105호, 203호",
+      "lat": "37.5229551",
+      "lng": "127.0205513"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "신사동",
+    "adminDong": "신사동",
+    "bCode": "1168010700",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "36998708",
+    "source": {
+      "address": "서울특별시 강남구 강남대로118길 39 2층",
+      "roadAddress": "강남대로118길 39 2층",
+      "lat": "37.5073073",
+      "lng": "127.0262855"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "논현동",
+    "adminDong": "논현1동",
+    "bCode": "1168010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "37049506",
+    "source": {
+      "address": "서울특별시 서대문구 홍제동 361-5 2층 3층 루프탑",
+      "roadAddress": "서울특별시 서대문구 홍제내2나길 2 2층 3층 루프탑",
+      "lat": 37.5848476,
+      "lng": 126.9364328
+    },
+    "sido": "서울",
+    "sigungu": "서대문구",
+    "legalDong": "홍제동",
+    "adminDong": "홍제1동",
+    "bCode": "1141011100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "37055436",
+    "source": {
+      "address": "서울특별시 영등포구 영등포동 602-6",
+      "roadAddress": "서울특별시 영등포구 신길로 243",
+      "lat": 37.5136999,
+      "lng": 126.9108081
+    },
+    "sido": "서울",
+    "sigungu": "영등포구",
+    "legalDong": "영등포동",
+    "adminDong": "영등포본동",
+    "bCode": "1156010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "37253732",
+    "source": {
+      "address": "서울특별시 강남구 헌릉로 569",
+      "roadAddress": "헌릉로 569",
+      "lat": "37.4656779",
+      "lng": "127.1011286"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "세곡동",
+    "adminDong": "세곡동",
+    "bCode": "1168011100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "37271745",
+    "source": {
+      "address": "서울특별시 마포구 양화로18안길 16 3층",
+      "roadAddress": "양화로18안길 16 3층",
+      "lat": "37.5567082",
+      "lng": "126.9254949"
+    },
+    "sido": "서울",
+    "sigungu": "마포구",
+    "legalDong": "동교동",
+    "adminDong": "서교동",
+    "bCode": "1144012100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "37371383",
+    "source": {
+      "address": "서울특별시 마포구 마포대로16길 7",
+      "roadAddress": "마포대로16길 7",
+      "lat": "37.5509680",
+      "lng": "126.9564274"
+    },
+    "sido": "서울",
+    "sigungu": "마포구",
+    "legalDong": "아현동",
+    "adminDong": "공덕동",
+    "bCode": "1144010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "37496035",
+    "source": {
+      "address": "서울특별시 관악구 청룡길 45 3층",
+      "roadAddress": "청룡길 45 3층",
+      "lat": "37.4797590",
+      "lng": "126.9461140"
+    },
+    "sido": "서울",
+    "sigungu": "관악구",
+    "legalDong": "봉천동",
+    "adminDong": "청룡동",
+    "bCode": "1162010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "37549474",
+    "source": {
+      "address": "전라남도 목포시 텃골로13번길 4 근화네오빌 2차아파트 상가 2층",
+      "roadAddress": "텃골로13번길 4 근화네오빌 2차아파트 상가 2층",
+      "lat": 34.8226188,
+      "lng": 126.420597
+    },
+    "sido": "전남광주통합특별시",
+    "sigungu": "목포시",
+    "legalDong": "석현동",
+    "adminDong": "상동",
+    "bCode": "1211016000",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "37565777",
+    "source": {
+      "address": "서울특별시 관악구 보라매로 17",
+      "roadAddress": "보라매로 17",
+      "lat": "37.4911744",
+      "lng": "126.9268835"
+    },
+    "sido": "서울",
+    "sigungu": "관악구",
+    "legalDong": "봉천동",
+    "adminDong": "보라매동",
+    "bCode": "1162010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "37648323",
+    "source": {
+      "address": "서울특별시 양천구 지양로 52 104호",
+      "roadAddress": "지양로 52 104호",
+      "lat": "37.5204420",
+      "lng": "126.8349430"
+    },
+    "sido": "서울",
+    "sigungu": "양천구",
+    "legalDong": "신월동",
+    "adminDong": "신월7동",
+    "bCode": "1147010300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "37713021",
+    "source": {
+      "address": "서울특별시 강북구 번동 415-1 2층",
+      "roadAddress": "서울특별시 강북구 한천로131길 33 2층",
+      "lat": 37.6379177,
+      "lng": 127.026923
+    },
+    "sido": "서울",
+    "sigungu": "강북구",
+    "legalDong": "번동",
+    "adminDong": "번1동",
+    "bCode": "1130510200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "37761790",
+    "source": {
+      "address": "서울특별시 동대문구 답십리동 488-59",
+      "roadAddress": "서울특별시 동대문구 전농로2나길 13-1",
+      "lat": 37.5673345,
+      "lng": 127.0574639
+    },
+    "sido": "서울",
+    "sigungu": "동대문구",
+    "legalDong": "답십리동",
+    "adminDong": "답십리2동",
+    "bCode": "1123010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "37848371",
+    "source": {
+      "address": "서울특별시 강북구 수유동 169-48",
+      "roadAddress": "서울특별시 강북구 한천로144길 54",
+      "lat": 37.6430224,
+      "lng": 127.0272962
+    },
+    "sido": "서울",
+    "sigungu": "강북구",
+    "legalDong": "수유동",
+    "adminDong": "수유3동",
+    "bCode": "1130510300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "37870680",
+    "source": {
+      "address": "서울특별시 서대문구 홍제동 334-97 핑키펫 애견호텔유치원",
+      "roadAddress": "서울특별시 서대문구 홍제내길 122 핑키펫 애견호텔유치원",
+      "lat": 37.5876994,
+      "lng": 126.9365193
+    },
+    "sido": "서울",
+    "sigungu": "서대문구",
+    "legalDong": "홍제동",
+    "adminDong": "홍제1동",
+    "bCode": "1141011100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "37914699",
+    "source": {
+      "address": "서울특별시 은평구 신사1동 24-54",
+      "roadAddress": "서울특별시 은평구 증산로21길 2",
+      "lat": 37.5958628,
+      "lng": 126.9144826
+    },
+    "sido": "서울",
+    "sigungu": "은평구",
+    "legalDong": "신사동",
+    "adminDong": "신사1동",
+    "bCode": "1138010900",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "37935996",
+    "source": {
+      "address": "서울특별시 중랑구 면목동 126-3",
+      "roadAddress": "서울특별시 중랑구 면목로 425",
+      "lat": 37.5899192,
+      "lng": 127.0870002
+    },
+    "sido": "서울",
+    "sigungu": "중랑구",
+    "legalDong": "면목동",
+    "adminDong": "면목본동",
+    "bCode": "1126010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "38257174",
+    "source": {
+      "address": "서울특별시 송파구 새말로 125 어은회관 102호",
+      "roadAddress": "새말로 125 어은회관 102호",
+      "lat": "37.4830737",
+      "lng": "127.1279030"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "문정동",
+    "adminDong": "장지동",
+    "bCode": "1171010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "38265296",
+    "source": {
+      "address": "서울특별시 서대문구 영천동 93-2 1층",
+      "roadAddress": "서울특별시 서대문구 독립문로 13-1 1층",
+      "lat": 37.57042,
+      "lng": 126.9601134
+    },
+    "sido": "서울",
+    "sigungu": "서대문구",
+    "legalDong": "영천동",
+    "adminDong": "천연동",
+    "bCode": "1141010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "38415570",
+    "source": {
+      "address": "서울특별시 강남구 논현로 534 지하1층",
+      "roadAddress": "논현로 534 지하1층",
+      "lat": "37.5041297",
+      "lng": "127.0358471"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "역삼동",
+    "adminDong": "역삼1동",
+    "bCode": "1168010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "38427039",
+    "source": {
+      "address": "서울특별시 노원구 상계동 169-77 솔매빌라트 2층",
+      "roadAddress": "서울특별시 노원구 한글비석로 424 솔매빌라트 2층",
+      "lat": 37.6621531,
+      "lng": 127.070169
+    },
+    "sido": "서울",
+    "sigungu": "노원구",
+    "legalDong": "상계동",
+    "adminDong": "상계5동",
+    "bCode": "1135010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "38549336",
+    "source": {
+      "address": "서울특별시 송파구 양산로4길 13",
+      "roadAddress": "양산로4길 13",
+      "lat": "37.4899786",
+      "lng": "127.1446494"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "거여동",
+    "adminDong": "거여2동",
+    "bCode": "1171011300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "38576478",
+    "source": {
+      "address": "서울특별시 관악구 봉천로 283 B1",
+      "roadAddress": "봉천로 283 B1",
+      "lat": "37.4876834",
+      "lng": "126.9326622"
+    },
+    "sido": "서울",
+    "sigungu": "관악구",
+    "legalDong": "봉천동",
+    "adminDong": "보라매동",
+    "bCode": "1162010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "38632538",
+    "source": {
+      "address": "서울특별시 송파구 백제고분로 165 2층",
+      "roadAddress": "백제고분로 165 2층",
+      "lat": "37.5053784",
+      "lng": "127.0852487"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "잠실동",
+    "adminDong": "잠실본동",
+    "bCode": "1171010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "398449188",
+    "source": {
+      "address": "서울특별시 동작구 상도동 26-27",
+      "roadAddress": "서울특별시 동작구 상도로 217-4",
+      "lat": 37.5054372,
+      "lng": 126.9429007
+    },
+    "sido": "서울",
+    "sigungu": "동작구",
+    "legalDong": "상도동",
+    "adminDong": "상도2동",
+    "bCode": "1159010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "458100534",
+    "source": {
+      "address": "서울특별시 양천구 중앙로51길 72",
+      "roadAddress": "중앙로51길 72",
+      "lat": "37.5236830",
+      "lng": "126.8425484"
+    },
+    "sido": "서울",
+    "sigungu": "양천구",
+    "legalDong": "신월동",
+    "adminDong": "신월2동",
+    "bCode": "1147010300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "464291996",
+    "source": {
+      "address": "서울특별시 서대문구 홍은동 396-26",
+      "roadAddress": "서울특별시 서대문구 가좌로 78",
+      "lat": 37.5803009,
+      "lng": 126.92852
+    },
+    "sido": "서울",
+    "sigungu": "서대문구",
+    "legalDong": "홍은동",
+    "adminDong": "홍은2동",
+    "bCode": "1141011800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "49557277",
+    "source": {
+      "address": "서울특별시 강남구 강남대로84길 33 B106호",
+      "roadAddress": "강남대로84길 33 B106호",
+      "lat": "37.4975983",
+      "lng": "127.0312440"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "역삼동",
+    "adminDong": "역삼1동",
+    "bCode": "1168010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "538309699",
+    "source": {
+      "address": "인천광역시 중구 운남동 123-10",
+      "roadAddress": "인천광역시 중구 운중로 44",
+      "lat": 37.4932493,
+      "lng": 126.5383675
+    },
+    "sido": "인천",
+    "sigungu": "영종구",
+    "legalDong": "운남동",
+    "adminDong": "영종동",
+    "bCode": "2815510200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "610201363",
+    "source": {
+      "address": "서울특별시 강동구 성내동 428-5",
+      "roadAddress": "서울특별시 강동구 양재대로 1355",
+      "lat": 37.5274192,
+      "lng": 127.1356279
+    },
+    "sido": "서울",
+    "sigungu": "강동구",
+    "legalDong": "성내동",
+    "adminDong": "성내3동",
+    "bCode": "1174010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "62717305",
+    "source": {
+      "address": "서울특별시 관악구 신림동길 23-1 뉴코리아빌딩 2층",
+      "roadAddress": "신림동길 23-1 뉴코리아빌딩 2층",
+      "lat": "37.4869666",
+      "lng": "126.9261612"
+    },
+    "sido": "서울",
+    "sigungu": "관악구",
+    "legalDong": "신림동",
+    "adminDong": "신림동",
+    "bCode": "1162010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "713693273",
+    "source": {
+      "address": "서울특별시 강남구 선릉로122길 4 개러리아 1층",
+      "roadAddress": "선릉로122길 4 개러리아 1층",
+      "lat": "37.5144675",
+      "lng": "127.0429120"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "삼성동",
+    "adminDong": "삼성2동",
+    "bCode": "1168010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "724036059",
+    "source": {
+      "address": "서울특별시 노원구 상계동 354-11 201호",
+      "roadAddress": "서울특별시 노원구 상계로5길 19 201호",
+      "lat": 37.6569944,
+      "lng": 127.0636783
+    },
+    "sido": "서울",
+    "sigungu": "노원구",
+    "legalDong": "상계동",
+    "adminDong": "상계2동",
+    "bCode": "1135010500",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "734644591",
+    "source": {
+      "address": "서울특별시 관악구 신림로 387 3층 투퍼피",
+      "roadAddress": "신림로 387 3층 투퍼피",
+      "lat": "37.4885741",
+      "lng": "126.9280784"
+    },
+    "sido": "서울",
+    "sigungu": "관악구",
+    "legalDong": "신림동",
+    "adminDong": "신림동",
+    "bCode": "1162010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "756111738",
+    "source": {
+      "address": "서울특별시 구로구 신도림동 432-1",
+      "roadAddress": "서울특별시 구로구 경인로 638",
+      "lat": 37.5071252,
+      "lng": 126.8860851
+    },
+    "sido": "서울",
+    "sigungu": "구로구",
+    "legalDong": "신도림동",
+    "adminDong": "신도림동",
+    "bCode": "1153010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "758656095",
+    "source": {
+      "address": "서울특별시 은평구 갈현동 392-5",
+      "roadAddress": "서울특별시 은평구 통일로 905",
+      "lat": 37.6238509,
+      "lng": 126.919648
+    },
+    "sido": "서울",
+    "sigungu": "은평구",
+    "legalDong": "갈현동",
+    "adminDong": "갈현1동",
+    "bCode": "1138010400",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "762879209",
+    "source": {
+      "address": "서울특별시 강남구 논현로 102 덕흥빌딩",
+      "roadAddress": "논현로 102 덕흥빌딩",
+      "lat": "37.4790336",
+      "lng": "127.0445559"
+    },
+    "sido": "서울",
+    "sigungu": "강남구",
+    "legalDong": "개포동",
+    "adminDong": "개포4동",
+    "bCode": "1168010300",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "766626548",
+    "source": {
+      "address": "서울특별시 동대문구 장안동 326-10 1층 둥글개둥글개 애견미용샵",
+      "roadAddress": "서울특별시 동대문구 장한로32길 27 1층 둥글개둥글개 애견미용샵",
+      "lat": 37.57529,
+      "lng": 127.0735576
+    },
+    "sido": "서울",
+    "sigungu": "동대문구",
+    "legalDong": "장안동",
+    "adminDong": "장안2동",
+    "bCode": "1123010600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "77077544",
+    "source": {
+      "address": "서울특별시 중랑구 면목동 1097-15 1층",
+      "roadAddress": "서울특별시 중랑구 용마산로51길 1 1층",
+      "lat": 37.578569,
+      "lng": 127.0909684
+    },
+    "sido": "서울",
+    "sigungu": "중랑구",
+    "legalDong": "면목동",
+    "adminDong": "면목7동",
+    "bCode": "1126010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "807458939",
+    "source": {
+      "address": "서울특별시 송파구 법원로 114 엠스테이트 B동 915호",
+      "roadAddress": "법원로 114 엠스테이트 B동 915호",
+      "lat": "37.4856289",
+      "lng": "127.1210956"
+    },
+    "sido": "서울",
+    "sigungu": "송파구",
+    "legalDong": "문정동",
+    "adminDong": "문정2동",
+    "bCode": "1171010800",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "858460015",
+    "source": {
+      "address": "서울특별시 관악구 신사로 70",
+      "roadAddress": "신사로 70",
+      "lat": "37.4855408",
+      "lng": "126.9106044"
+    },
+    "sido": "서울",
+    "sigungu": "관악구",
+    "legalDong": "신림동",
+    "adminDong": "조원동",
+    "bCode": "1162010200",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "901445457",
+    "source": {
+      "address": "서울특별시 구로구 고척동 52-58 3층 캣스테이",
+      "roadAddress": "서울특별시 구로구 중앙로8길 10-11 3층 캣스테이",
+      "lat": 37.5021621,
+      "lng": 126.8641875
+    },
+    "sido": "서울",
+    "sigungu": "구로구",
+    "legalDong": "고척동",
+    "adminDong": "고척1동",
+    "bCode": "1153010600",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "97733335",
+    "source": {
+      "address": "서울특별시 강동구 명일동 246-2 2층. 202호 별도입구",
+      "roadAddress": "서울특별시 강동구 상암로61길 38 2층. 202호 별도입구",
+      "lat": 37.5483266,
+      "lng": 127.1527725
+    },
+    "sido": "서울",
+    "sigungu": "강동구",
+    "legalDong": "명일동",
+    "adminDong": "명일2동",
+    "bCode": "1174010100",
+    "method": "ADDRESS"
+  },
+  {
+    "id": "994914900",
+    "source": {
+      "address": "서울특별시 강동구 천호동 280-3 1층",
+      "roadAddress": "서울특별시 강동구 구천면로 259-1 1층",
+      "lat": 37.5434889,
+      "lng": 127.1317809
+    },
+    "sido": "서울",
+    "sigungu": "강동구",
+    "legalDong": "천호동",
+    "adminDong": "천호2동",
+    "bCode": "1174010900",
+    "method": "ADDRESS"
+  }
+]
