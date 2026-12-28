@@ -62,6 +62,8 @@ interface SearchKindergartensUseCase {
 
     fun count(query: KindergartenSearchQuery): Int
 
+    fun countTagged(tag: ServiceTag): Int
+
     fun countWithin(
         bounds: GeoArea,
         tags: List<ServiceTag>,

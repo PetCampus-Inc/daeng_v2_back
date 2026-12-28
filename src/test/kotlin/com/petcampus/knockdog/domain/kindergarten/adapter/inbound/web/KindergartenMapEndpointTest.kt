@@ -1,5 +1,7 @@
 package com.petcampus.knockdog.domain.kindergarten.adapter.inbound.web
 
+import com.petcampus.knockdog.domain.bookmark.application.port.output.SaveBookmarkPort
+import com.petcampus.knockdog.domain.bookmark.domain.Bookmark
 import com.petcampus.knockdog.domain.kindergarten.application.port.output.SaveKindergartenPort
 import com.petcampus.knockdog.domain.kindergarten.domain.Kindergarten
 import com.petcampus.knockdog.domain.kindergarten.domain.KindergartenBusinessHour
@@ -10,11 +12,15 @@ import com.petcampus.knockdog.domain.kindergarten.domain.KindergartenOptionGroup
 import com.petcampus.knockdog.domain.kindergarten.domain.KindergartenRegion
 import org.hamcrest.Matchers.closeTo
 import org.hamcrest.Matchers.contains
+import org.hamcrest.Matchers.containsInAnyOrder
+import org.hamcrest.Matchers.hasToString
+import org.hamcrest.Matchers.startsWith
 import org.junit.jupiter.api.Test
 import org.springframework.beans.factory.annotation.Autowired
 import org.springframework.boot.test.autoconfigure.web.servlet.AutoConfigureMockMvc
 import org.springframework.boot.test.context.SpringBootTest
 import org.springframework.boot.testcontainers.service.connection.ServiceConnection
+import org.springframework.security.test.web.servlet.request.SecurityMockMvcRequestPostProcessors.user
 import org.springframework.test.context.ActiveProfiles
 import org.springframework.test.web.servlet.MockMvc
 import org.springframework.test.web.servlet.ResultActionsDsl
@@ -36,6 +42,9 @@ class KindergartenMapEndpointTest {
 
     @Autowired
     private lateinit var saveKindergartenPort: SaveKindergartenPort
+
+    @Autowired
+    private lateinit var saveBookmarkPort: SaveBookmarkPort
 
     private val origin = "37.5000,127.0000"
     private val bounds = "126.9,37.4,127.1,37.6"
@@ -285,6 +294,99 @@ class KindergartenMapEndpointTest {
         aggregate("14").andExpect {
             jsonPath("$.data.aggregations.sidoAggregations") { value(null as Any?) }
             jsonPath("$.data.aggregations.sigunAggregations") { value(null as Any?) }
+        }
+    }
+
+    private fun nearby(
+        id: String,
+        userCode: String? = null,
+    ) = mockMvc.get("/api/v1/kindergartens/$id/nearby") {
+        param("lat", "37.5")
+        param("lng", "127.0")
+        userCode?.let { with(user(it)) }
+    }
+
+    @Test
+    fun `근처 유치원은 3km 안에서 자신을 빼고 가까운 순으로 10개까지 돌려준다`() {
+        save("base")
+        (1..11).forEach { save("n$it", lat = 37.5 + it * 0.001) }
+        save("far", lat = 37.6)
+        save("hotel", categories = listOf("HOTEL"))
+
+        nearby("base").andExpect {
+            status { isOk() }
+            jsonPath("$.data[*].id", contains<String>(*Array(10) { "n${it + 1}" }))
+            jsonPath("$.data[0].dist", hasToString<Any>(startsWith("0.111")))
+            jsonPath("$.data[0].bookmarked") { value(null as Any?) }
+        }
+        nearby("missing").andExpect { status { isNotFound() } }
+    }
+
+    @Test
+    fun `로그인하면 북마크 여부를 채운다`() {
+        save("base")
+        save("marked", lat = 37.501)
+        save("plain", lat = 37.502)
+        saveBookmarkPort.createIfAbsent(Bookmark.create("usercode", "marked"))
+
+        nearby("base", "usercode").andExpect {
+            jsonPath("$.data[0].bookmarked") { value(true) }
+            jsonPath("$.data[1].bookmarked") { value(false) }
+        }
+    }
+
+    private fun autocomplete(query: String) =
+        mockMvc.get("/api/v1/kindergartens/autocomplete") {
+            param("query", query)
+            param("coord", origin)
+        }
+
+    @Test
+    fun `자동완성은 단어 앞부분으로 유치원 이름과 필터를 제안한다`() {
+        save("far", name = "행복 똑독", lat = 37.52)
+        save("near", name = "똑독 유치원")
+        save("hidden", name = "똑독 미용", categories = listOf("GROOMING"))
+        save("middle", name = "우리똑독", options = listOf(KindergartenOptionGroup.VISITOR_AMENITY to "PARKING"))
+
+        autocomplete("똑독").andExpect {
+            status { isOk() }
+            jsonPath("$.data.place[*].id", contains<String>("near", "far"))
+            jsonPath("$.data.place[0].title") { value("똑독 유치원") }
+            jsonPath("$.data.place[0].ctg") { value("KINDERGARTEN") }
+            jsonPath("$.data.place[0].coord.lat") { value(37.5) }
+            jsonPath("$.data.suggestion") { isEmpty() }
+        }
+        autocomplete("주차").andExpect {
+            jsonPath("$.data.suggestion[0].type") { value("FILTER_ITEM") }
+            jsonPath("$.data.suggestion[0].code") { value("PARKING") }
+            jsonPath("$.data.suggestion[0].label") { value("주차장") }
+            jsonPath("$.data.suggestion[0].count") { value(1) }
+            jsonPath("$.data.suggestion[0].zoom") { value(7) }
+        }
+        autocomplete("수영").andExpect { jsonPath("$.data.suggestion") { isEmpty() } }
+    }
+
+    @Test
+    fun `지역 제안의 개수는 지역 검색 결과와 같고 겹치는 구 이름에는 시도를 붙인다`() {
+        save("a", region = KindergartenRegion("중구", "신당동", "신당동"))
+        save("b", address = "부산광역시 중구 중앙대로 1", region = KindergartenRegion("중구", "중앙동", "중앙동"))
+        save("c", region = KindergartenRegion("강남구", "역삼동", "역삼1동"))
+        save("d", lat = 37.52, region = KindergartenRegion("강남구", "역삼동", "역삼1동"))
+
+        autocomplete("중구").andExpect {
+            jsonPath("$.data.suggestion[*].label", containsInAnyOrder<String>("서울 중구", "부산 중구"))
+        }
+        autocomplete("강남").andExpect {
+            jsonPath("$.data.suggestion[0].label") { value("강남구") }
+            jsonPath("$.data.suggestion[0].count") { value(2) }
+            jsonPath("$.data.suggestion[0].zoom") { value(12) }
+            jsonPath("$.data.suggestion[0].code") { value("00000") }
+        }
+        autocomplete("역삼").andExpect {
+            jsonPath("$.data.suggestion[0].label") { value("강남구 역삼동") }
+            jsonPath("$.data.suggestion[0].count") { value(2) }
+            jsonPath("$.data.suggestion[0].zoom") { value(14) }
+            jsonPath("$.data.suggestion[0].coord.lat", closeTo(37.51, 1e-9))
         }
     }
 

@@ -52,6 +52,8 @@ class SecurityConfig(
                 "/api/v1/kindergartens/map",
                 "/api/v1/kindergartens/map/aggregations",
                 "/api/v1/kindergartens/count",
+                "/api/v1/kindergartens/autocomplete",
+                "/api/v1/kindergartens/*/nearby",
                 "/error",
             )
     }

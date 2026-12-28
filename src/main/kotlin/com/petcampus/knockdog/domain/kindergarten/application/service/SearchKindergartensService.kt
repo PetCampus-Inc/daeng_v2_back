@@ -85,6 +85,8 @@ class SearchKindergartensService(
 
     override fun count(query: KindergartenSearchQuery): Int = find(query).let { it.list.count + if (it.exact == null) 0 else 1 }
 
+    override fun countTagged(tag: ServiceTag): Int = candidates(SearchCriteria(), GeoPoint(0.0, 0.0), listOf(tag)).count
+
     override fun countWithin(
         bounds: GeoArea,
         tags: List<ServiceTag>,

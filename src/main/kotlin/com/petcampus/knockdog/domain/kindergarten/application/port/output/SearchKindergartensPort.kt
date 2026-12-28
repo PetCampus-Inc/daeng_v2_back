@@ -4,6 +4,7 @@ import com.petcampus.knockdog.domain.kindergarten.domain.GeoArea
 import com.petcampus.knockdog.domain.kindergarten.domain.GeoPoint
 import com.petcampus.knockdog.domain.kindergarten.domain.Kindergarten
 import com.petcampus.knockdog.domain.kindergarten.domain.KindergartenBusinessHour
+import com.petcampus.knockdog.domain.kindergarten.domain.RegionGroup
 import com.petcampus.knockdog.domain.kindergarten.domain.RegionQuery
 import com.petcampus.knockdog.domain.kindergarten.domain.ServiceTag
 
@@ -50,7 +51,19 @@ data class RegionCount(
     val center: GeoPoint,
 )
 
+data class PlaceName(
+    val id: String,
+    val name: String,
+    val address: String,
+    val categories: List<String>,
+    val point: GeoPoint,
+)
+
 interface SearchKindergartensPort {
+    fun findByNamePrefix(prefix: String): List<PlaceName>
+
+    fun findRegionGroups(): List<RegionGroup>
+
     fun findMatches(
         criteria: SearchCriteria,
         origin: GeoPoint,

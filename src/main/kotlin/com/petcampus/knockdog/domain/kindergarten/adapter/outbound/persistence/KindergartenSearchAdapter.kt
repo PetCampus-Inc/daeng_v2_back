@@ -3,6 +3,7 @@ package com.petcampus.knockdog.domain.kindergarten.adapter.outbound.persistence
 import com.petcampus.knockdog.domain.kindergarten.application.port.output.AggregationLevel
 import com.petcampus.knockdog.domain.kindergarten.application.port.output.KindergartenMatch
 import com.petcampus.knockdog.domain.kindergarten.application.port.output.MatchSummary
+import com.petcampus.knockdog.domain.kindergarten.application.port.output.PlaceName
 import com.petcampus.knockdog.domain.kindergarten.application.port.output.RegionCount
 import com.petcampus.knockdog.domain.kindergarten.application.port.output.SearchCriteria
 import com.petcampus.knockdog.domain.kindergarten.application.port.output.SearchKindergartensPort
@@ -11,6 +12,7 @@ import com.petcampus.knockdog.domain.kindergarten.domain.GeoArea
 import com.petcampus.knockdog.domain.kindergarten.domain.GeoPoint
 import com.petcampus.knockdog.domain.kindergarten.domain.Kindergarten
 import com.petcampus.knockdog.domain.kindergarten.domain.KindergartenBusinessHour
+import com.petcampus.knockdog.domain.kindergarten.domain.RegionGroup
 import com.petcampus.knockdog.domain.kindergarten.domain.RegionQuery
 import com.petcampus.knockdog.domain.kindergarten.domain.ServiceTag
 import org.springframework.jdbc.core.namedparam.MapSqlParameterSource
@@ -28,6 +30,52 @@ class KindergartenSearchAdapter(
     private val priceImageJpaRepository: KindergartenPriceImageJpaRepository,
     private val menuJpaRepository: KindergartenMenuJpaRepository,
 ) : SearchKindergartensPort {
+    @Transactional(readOnly = true)
+    override fun findByNamePrefix(prefix: String): List<PlaceName> {
+        val where = Where(SearchCriteria())
+        where.parameters
+            .addValue("namePrefix", "${escape(prefix)}%")
+            .addValue("wordPrefix", "% ${escape(prefix)}%")
+        val sql =
+            "SELECT k.id, k.naver_place_id, k.name, k.address, k.lat, k.lng FROM kindergartens k WHERE ${where.sql} " +
+                "AND (k.name COLLATE utf8mb4_bin LIKE :namePrefix OR k.name COLLATE utf8mb4_bin LIKE :wordPrefix) ORDER BY k.id"
+        val rows =
+            jdbcTemplate.query(sql, where.parameters) { row, _ ->
+                row.getLong("id") to
+                    PlaceName(
+                        id = row.getString("naver_place_id"),
+                        name = row.getString("name"),
+                        address = row.getString("address"),
+                        categories = emptyList(),
+                        point = GeoPoint(row.getDouble("lat"), row.getDouble("lng")),
+                    )
+            }
+        if (rows.isEmpty()) return emptyList()
+        val categories = categoryJpaRepository.findAllByKindergartenIdIn(rows.map { it.first }).groupBy { it.kindergartenId }
+        return rows.map { (id, place) -> place.copy(categories = categories[id].orEmpty().map { it.category }) }
+    }
+
+    override fun findRegionGroups(): List<RegionGroup> {
+        val where = Where(SearchCriteria())
+        val sql =
+            "SELECT k.sido_code, k.sigungu, k.legal_dong, k.admin_dong, COUNT(*) AS total, " +
+                "SUM(k.lat) AS lat_sum, SUM(k.lng) AS lng_sum FROM kindergartens k " +
+                "WHERE ${where.sql} AND k.sigungu IS NOT NULL AND k.legal_dong IS NOT NULL " +
+                "GROUP BY k.sido_code, k.sigungu, k.legal_dong, k.admin_dong " +
+                "ORDER BY k.sido_code, k.sigungu, k.legal_dong, k.admin_dong"
+        return jdbcTemplate.query(sql, where.parameters) { row, _ ->
+            RegionGroup(
+                sidoCode = row.getString("sido_code"),
+                sigungu = row.getString("sigungu"),
+                legalDong = row.getString("legal_dong"),
+                adminDong = row.getString("admin_dong"),
+                count = row.getInt("total"),
+                latSum = row.getDouble("lat_sum"),
+                lngSum = row.getDouble("lng_sum"),
+            )
+        }
+    }
+
     override fun findMatches(
         criteria: SearchCriteria,
         origin: GeoPoint,
