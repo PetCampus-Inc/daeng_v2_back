@@ -13,7 +13,6 @@ data class OperatingStatusDescription(
 object KindergartenOperatingStatusCalculator {
     private val TIME_FMT = DateTimeFormatter.ofPattern("HH:mm")
     private const val SEARCH_DAYS_AHEAD = 14
-    private val DEFAULT_PROFILE_ALIASES = setOf("default", "기본")
 
     fun todayRange(
         profiles: List<KindergartenBusinessHour>,
@@ -57,10 +56,7 @@ object KindergartenOperatingStatusCalculator {
     private fun choose(
         profiles: List<KindergartenBusinessHour>,
         dayOfWeek: java.time.DayOfWeek,
-    ): KindergartenBusinessHour? {
-        val default = profiles.firstOrNull { it.name.trim().lowercase() in DEFAULT_PROFILE_ALIASES } ?: return null
-        return default.takeIf { !it.isOffday(dayOfWeek) }
-    }
+    ): KindergartenBusinessHour? = profiles.representative()?.takeUnless { it.isOffday(dayOfWeek) }
 
     private fun isWithin(
         time: java.time.LocalTime,

@@ -5,6 +5,7 @@ import java.time.DayOfWeek
 import java.time.LocalDateTime
 import java.time.LocalTime
 import kotlin.test.assertEquals
+import kotlin.test.assertFalse
 import kotlin.test.assertNull
 import kotlin.test.assertTrue
 
@@ -68,17 +69,32 @@ class ServiceTagTest {
     }
 
     @Test
-    fun `기본 영업시간이 휴무면 다른 항목을 쓴다`() {
-        val profiles =
-            listOf(
-                hours("09:00", "18:00", offdays = listOf(DayOfWeek.MONDAY)),
-                hours("10:00", "17:00", name = "HOTEL"),
-            )
+    fun `대표 영업시간이 휴무면 카페 같은 다른 서비스 시간을 빌려오지 않는다`() {
+        val weekend = listOf(DayOfWeek.SATURDAY, DayOfWeek.SUNDAY)
+        val profiles = listOf(hours("09:00", "18:00", offdays = weekend), hours("10:00", "17:00", name = "CAFE"))
 
-        val status = BusinessStatus.of(profiles, LocalDateTime.of(2026, 12, 28, 9, 30))
+        assertFalse(ServiceTag.WEEKEND_OPEN.matchesHours(profiles, mondayOneAm))
+        assertEquals(BusinessStatusCode.DAY_OFF, BusinessStatus.of(profiles, LocalDateTime.of(2027, 1, 2, 12, 0)).code)
+    }
 
-        assertEquals(BusinessStatusCode.BEFORE_OPEN, status.code)
-        assertEquals("오늘 10:00 영업 시작", status.description)
+    @Test
+    fun `대표 영업시간이 없으면 유치원 영업시간을 쓰고 다른 서비스만 있으면 정보가 없다`() {
+        val now = LocalDateTime.of(2026, 12, 28, 12, 0)
+        val kindergarten = listOf(hours("00:00", "00:00", name = "GROOMING"), hours("09:00", "18:00", name = "KINDERGARTEN"))
+
+        assertEquals("18:00에 영업 종료", BusinessStatus.of(kindergarten, now).description)
+        assertFalse(ServiceTag.OPEN_NOW.matchesHours(listOf(hours("09:00", "18:00", name = "HOTEL")), now))
+    }
+
+    @Test
+    fun `휴업중인 곳은 영업시간이 있어도 영업 조건에 걸리지 않는다`() {
+        val suspended = listOf(hours("10:00", "21:00", name = "휴업중"), hours("10:00", "21:00"))
+        val now = LocalDateTime.of(2026, 12, 28, 12, 0)
+
+        listOf(ServiceTag.OPEN_NOW, ServiceTag.WEEKEND_OPEN, ServiceTag.LATE_PICK_UP).forEach {
+            assertFalse(it.matchesHours(suspended, now), it.name)
+        }
+        assertEquals("영업시간 정보 없음", BusinessStatus.of(suspended, now).description)
     }
 
     @Test

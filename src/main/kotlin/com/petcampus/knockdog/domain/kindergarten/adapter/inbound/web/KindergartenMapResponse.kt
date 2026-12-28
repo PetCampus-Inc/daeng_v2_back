@@ -10,6 +10,7 @@ import com.petcampus.knockdog.domain.kindergarten.domain.BusinessStatus
 import com.petcampus.knockdog.domain.kindergarten.domain.GeoArea
 import com.petcampus.knockdog.domain.kindergarten.domain.Kindergarten
 import com.petcampus.knockdog.domain.kindergarten.domain.ServiceTag
+import com.petcampus.knockdog.domain.kindergarten.domain.representative
 import java.time.DayOfWeek
 import java.time.LocalDateTime
 import java.time.LocalTime
@@ -37,7 +38,7 @@ data class OperationTimesResponse(
             kindergarten: Kindergarten,
             now: LocalDateTime,
         ): OperationTimesResponse {
-            val profile = kindergarten.businessHours.firstOrNull { it.name.equals("DEFAULT", ignoreCase = true) }
+            val profile = kindergarten.businessHours.representative()
             val isWeekend = now.dayOfWeek == DayOfWeek.SATURDAY || now.dayOfWeek == DayOfWeek.SUNDAY
             val open = if (isWeekend) profile?.weekendOpen else profile?.weekdayOpen
             val close = if (isWeekend) profile?.weekendClose else profile?.weekdayClose

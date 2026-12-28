@@ -20,7 +20,6 @@ data class BusinessStatus(
     companion object {
         private val TIME_FORMAT = DateTimeFormatter.ofPattern("HH:mm")
         private const val SEARCH_DAYS_AHEAD = 14L
-        private const val DEFAULT_PROFILE = "DEFAULT"
 
         fun of(
             profiles: List<KindergartenBusinessHour>,
@@ -57,10 +56,7 @@ data class BusinessStatus(
             profiles: List<KindergartenBusinessHour>,
             date: LocalDate,
         ): KindergartenBusinessHour.TimeRange? {
-            val chosen =
-                profiles.firstOrNull { it.name.equals(DEFAULT_PROFILE, ignoreCase = true) && !it.isOffday(date.dayOfWeek) }
-                    ?: profiles.firstOrNull { !it.isOffday(date.dayOfWeek) }
-                    ?: return null
+            val chosen = profiles.representative()?.takeUnless { it.isOffday(date.dayOfWeek) } ?: return null
             val isWeekend = date.dayOfWeek == DayOfWeek.SATURDAY || date.dayOfWeek == DayOfWeek.SUNDAY
             val open = if (isWeekend) chosen.weekendOpen else chosen.weekdayOpen
             val close = if (isWeekend) chosen.weekendClose else chosen.weekdayClose
