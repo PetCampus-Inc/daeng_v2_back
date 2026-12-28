@@ -67,7 +67,9 @@ data class CrawledMenu(
 data class CrawledRegion(
     val id: String,
     val sigungu: String? = null,
+    @JsonProperty("legalDong")
     val legalDong: String? = null,
+    @JsonProperty("adminDong")
     val adminDong: String? = null,
     val unresolved: Boolean = false,
 )

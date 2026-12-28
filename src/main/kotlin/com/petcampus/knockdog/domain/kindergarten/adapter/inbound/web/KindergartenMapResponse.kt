@@ -42,7 +42,8 @@ data class OperationTimesResponse(
             val open = if (isWeekend) profile?.weekendOpen else profile?.weekdayOpen
             val close = if (isWeekend) profile?.weekendClose else profile?.weekdayClose
             if (open == null || close == null) return OperationTimesResponse(null, null)
-            return OperationTimesResponse(format(open), format(close))
+            val end = if (close == LocalTime.MIDNIGHT) "24:00" else format(close)
+            return OperationTimesResponse(format(open), end)
         }
 
         private fun format(time: LocalTime) = TIME_FORMAT.format(time)
@@ -93,7 +94,7 @@ data class MapKindergartenResponse(
                 attending = false,
                 serviceTags = serviceTagsOf(kindergarten),
                 pickupType = pickupTypeOf(kindergarten),
-                phoneNumber = kindergarten.phoneNumber,
+                phoneNumber = kindergarten.phoneNumber.orEmpty(),
                 banner = KindergartenServiceTags.banner(kindergarten).distinct(),
             )
         }

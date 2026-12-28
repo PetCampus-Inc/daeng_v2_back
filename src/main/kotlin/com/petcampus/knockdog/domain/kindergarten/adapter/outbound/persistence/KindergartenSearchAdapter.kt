@@ -51,7 +51,12 @@ class KindergartenSearchAdapter(
                     )
             }
         if (rows.isEmpty()) return emptyList()
-        val categories = categoryJpaRepository.findAllByKindergartenIdIn(rows.map { it.first }).groupBy { it.kindergartenId }
+        val categories =
+            categoryJpaRepository
+                .findAllByKindergartenIdIn(
+                    rows.map { it.first },
+                ).sortedBy { it.id }
+                .groupBy { it.kindergartenId }
         return rows.map { (id, place) -> place.copy(categories = categories[id].orEmpty().map { it.category }) }
     }
 
@@ -157,9 +162,9 @@ class KindergartenSearchAdapter(
     override fun findByIds(ids: List<Long>): List<Kindergarten> {
         if (ids.isEmpty()) return emptyList()
         val entities = kindergartenJpaRepository.findAllById(ids).associateBy { requireNotNull(it.id) }
-        val categories = categoryJpaRepository.findAllByKindergartenIdIn(ids).groupBy { it.kindergartenId }
-        val businessHours = businessHourJpaRepository.findAllByKindergartenIdIn(ids).groupBy { it.kindergartenId }
-        val options = optionJpaRepository.findAllByKindergartenIdIn(ids).groupBy { it.kindergartenId }
+        val categories = categoryJpaRepository.findAllByKindergartenIdIn(ids).sortedBy { it.id }.groupBy { it.kindergartenId }
+        val businessHours = businessHourJpaRepository.findAllByKindergartenIdIn(ids).sortedBy { it.id }.groupBy { it.kindergartenId }
+        val options = optionJpaRepository.findAllByKindergartenIdIn(ids).sortedBy { it.id }.groupBy { it.kindergartenId }
         val priceImages = priceImageJpaRepository.findAllByKindergartenIdIn(ids).groupBy { it.kindergartenId }
         val menus = menuJpaRepository.findAllByKindergartenIdIn(ids).groupBy { it.kindergartenId }
         return ids.mapNotNull { id ->
@@ -179,7 +184,7 @@ class KindergartenSearchAdapter(
         if (ids.isEmpty()) {
             emptyMap()
         } else {
-            businessHourJpaRepository.findAllByKindergartenIdIn(ids).groupBy({ it.kindergartenId }, { it.toDomain() })
+            businessHourJpaRepository.findAllByKindergartenIdIn(ids).sortedBy { it.id }.groupBy({ it.kindergartenId }, { it.toDomain() })
         }
 
     private fun regionCondition(

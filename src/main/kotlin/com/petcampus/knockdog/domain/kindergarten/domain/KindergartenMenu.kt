@@ -17,4 +17,4 @@ data class KindergartenMenu(
     val displayOrder: Int,
 )
 
-fun List<KindergartenMenu>.lowestPrice(): Int = mapNotNull { it.price }.minOrNull() ?: 0
+fun List<KindergartenMenu>.lowestPrice(): Int = mapNotNull { it.price }.filter { it > 0 }.minOrNull() ?: 0

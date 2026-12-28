@@ -1,6 +1,7 @@
 package com.petcampus.knockdog.domain.kindergarten.adapter.outbound.seed
 
 import com.petcampus.knockdog.domain.kindergarten.application.port.output.SaveKindergartenPort
+import com.petcampus.knockdog.domain.kindergarten.application.port.output.SearchKindergartensPort
 import org.junit.jupiter.api.Test
 import org.springframework.beans.factory.annotation.Autowired
 import org.springframework.boot.test.context.SpringBootTest
@@ -20,11 +21,15 @@ class KindergartenSeedMySqlTest {
     @Autowired
     private lateinit var saveKindergartenPort: SaveKindergartenPort
 
+    @Autowired
+    private lateinit var searchKindergartensPort: SearchKindergartensPort
+
     @Test
     fun `배포 데이터 전체를 MySQL에 시딩한다`() {
         KindergartenJsonSeeder(saveKindergartenPort).seed()
 
         assertEquals(504, saveKindergartenPort.count())
+        assertEquals(351, searchKindergartensPort.findRegionGroups().sumOf { it.count })
     }
 
     companion object {

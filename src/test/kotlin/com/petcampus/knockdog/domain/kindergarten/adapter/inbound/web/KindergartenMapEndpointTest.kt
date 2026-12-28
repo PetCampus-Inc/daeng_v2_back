@@ -335,6 +335,68 @@ class KindergartenMapEndpointTest {
         }
     }
 
+    @Test
+    fun `카드는 V1과 같은 값 표현과 저장 순서를 지킨다`() {
+        saveKindergartenPort.save(
+            Kindergarten.seedFromCrawl(
+                naverPlaceId = "card",
+                name = "카드",
+                phoneNumber = null,
+                address = "서울특별시 강남구 테헤란로 1",
+                addressDetail = null,
+                lat = 37.5,
+                lng = 127.0,
+                thumbnailS3Key = null,
+                visitorReviewCount = 0,
+                blogReviewCount = 0,
+                categories = listOf("KINDERGARTEN", "HOTEL", "CAFE").map { KindergartenCategory(it) },
+                businessHours =
+                    listOf("ZETA" to "18:00", "ALPHA" to "00:00").map { (profile, close) ->
+                        val open = LocalTime.MIDNIGHT
+                        val end = LocalTime.parse(close)
+                        KindergartenBusinessHour(profile, open, end, open, end, emptyList())
+                    } +
+                        KindergartenBusinessHour(
+                            "DEFAULT",
+                            LocalTime.of(9, 0),
+                            LocalTime.MIDNIGHT,
+                            LocalTime.of(9, 0),
+                            LocalTime.MIDNIGHT,
+                            emptyList(),
+                        ),
+                links = emptyList(),
+                options = emptyList(),
+                priceImages = emptyList(),
+                menus =
+                    listOf(0, 5000).mapIndexed { index, price ->
+                        KindergartenMenu(
+                            "COUNT_TICKET",
+                            "DAYCARE",
+                            "이용권",
+                            null,
+                            null,
+                            null,
+                            null,
+                            price,
+                            null,
+                            false,
+                            false,
+                            null,
+                            null,
+                            index,
+                        )
+                    },
+            ),
+        )
+
+        map().andExpect {
+            jsonPath("$.data.schoolResult.list[0].ctg") { value("KINDERGARTEN,HOTEL,CAFE") }
+            jsonPath("$.data.schoolResult.list[0].price") { value(5000) }
+            jsonPath("$.data.schoolResult.list[0].phoneNumber") { value("") }
+            jsonPath("$.data.schoolResult.list[0].operationTimes.endTime") { value("24:00") }
+        }
+    }
+
     private fun autocomplete(query: String) =
         mockMvc.get("/api/v1/kindergartens/autocomplete") {
             param("query", query)
