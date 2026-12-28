@@ -4,7 +4,7 @@
 
 - 설계 근거: [`0010`](../adr/0010-신규-db-인스턴스-스키마-재작성.md)(신규 DB 인스턴스), [`0011`](../adr/0011-유치원-도메인-신규db-단발컷오버.md)(source of truth 전환), [`0012`](../adr/0012-신규-서버-v0-미제공-원칙.md)(신규 서버는 `v0`를 만들지 않는다 — 일반 정책). 컷오버 논의 배경은 [`docs/work/KD3-413-kindergarten-static-lookup.md`](../work/KD3-413-kindergarten-static-lookup.md).
 - 원본: `daeng_v1_back`의 `kindergardeninfo/` 패키지. 조회 API의 실제 source of truth는 MySQL이 아니라 **Redis**였다(크롤링 JSON을 적재한 캐시) — `tb_school*`은 원장 인증 후 프로필 오버라이드만 담당.
-- **KD3-413에서 정적 조회(요약/상세/요금표) 구현 완료.** 이 서버는 `v0`를 만들지 않는다([`0012`](../adr/0012-신규-서버-v0-미제공-원칙.md)) — 유치원 도메인은 `v1`만 제공한다. 레거시 엔드포인트별 판정·이관 진척은 [`docs/inventory/api.md`](../inventory/api.md)(kindergarten 행)가 단일 기준이다. 지도/좌표 기반 동적 조회(map-view, near, autocomplete, filters/result)도 `v1`로 구현했다([`map-api`](../work/kindergarten-map-api.md)).
+- **KD3-413에서 정적 조회(요약/상세/요금표) 구현 완료.** 이 서버는 `v0`를 만들지 않는다([`0012`](../adr/0012-신규-서버-v0-미제공-원칙.md)) — 유치원 도메인은 `v1`만 제공한다. 레거시 엔드포인트별 판정·이관 진척은 [`docs/inventory/api.md`](../inventory/api.md)(kindergarten 행)가 단일 기준이다. 지도/좌표 기반 동적 조회(map-view, near, autocomplete, filters/result)도 `v1`로 구현했다(§1-2).
 
 ## 0. 담당 데이터
 
@@ -48,6 +48,51 @@
 - **`serviceType` 응답 필드** — 레거시는 `productType`이었다. 도메인·DTO 필드명 일치 규칙([`code-style.md`](../conventions/code-style.md) §3)에 따라 `serviceType`으로 통일했다. 프론트 수정 필요.
 - **`operatingSchedule`** — 레거시 `weekdayHours`/`weekendHours` 문자열(`"09:00~20:00"`)을 `weekday`/`weekend` `{open, close}` 구조로 바꿨다(`detail`의 `BusinessHours`와 동일, `LocalTime` → `"09:00"`). 프론트 수정 필요. `businessHours` 프로필은 `name == "DEFAULT"` 우선, 없으면 첫 번째.
 - **비교 히스토리 저장** — 로그인 상태로 비교하면 이력이 저장된다(레거시의 GET 부수효과). 이 컨트롤러가 `KindergartensComparedEvent`를 발행하고 `comparison` 도메인이 받아 처리한다 — kindergarten은 `comparison`에 컴파일 의존하지 않는다. 조회·삭제와 스키마는 [`comparison.md`](comparison.md)([`KD3-496`](../work/KD3-496-comparison-history.md)).
+
+### 1-2. 지도·검색 API 상세
+
+### 방향
+
+- 좌표 범위·필터 태그·지역·이름 검색·페이지를 SQL에서 처리한다.
+- 화면에 보이는 행만 자식 테이블 5개를 `IN` 조회로 조립한다.
+- 영업시간 판정이 필요한 태그(영업중·주말·이른 등원·늦은 하원)만 후보의 영업시간을 읽어 애플리케이션에서 거른다.
+- 검색용 컬럼(`V18`)은 시딩 때 계산한다.
+
+### V1 응답 대조
+
+2026-12-28, 로컬에서 V1(`origin/main`)과 이 브랜치를 같은 크롤링 데이터 504곳(지도 노출 351곳)으로 띄워 비교했다.
+
+일치:
+
+- 목록 ID·순서·개수: 범위, 거리, 시도, 이름 정확 일치, 구, 시도+구, 동, 초성, 부분 일치, 서비스·견종·시설 필터, 영업 조건 필터
+- 집계: 7개 조건 × 줌 3단계
+- 근처: 40곳
+- 자동완성: 14개 검색어 중 13개
+
+의도했거나 데이터에서 오는 차이:
+
+| 항목 | V1 | v1 API | 원인 |
+|---|---|---|---|
+| `roadAddress` | 지번 주소 | 도로명 주소 | V1 매퍼 버그(§2) |
+| `serviceTags`의 요금 태그, `MONTHLY_TICKET` 필터 | 153곳 | 101곳 | V1은 `avg_price_per_time.json`, v1 API는 `price_and_product.json` 메뉴 기준. 앞 파일에만 있는 곳 97, 뒤에만 있는 곳 17 |
+| `serviceTags`의 `VALET` | 두 번 | 한 번 | 중복 제거 |
+| 영업 상태·`영업중` 개수 | 324곳 | 322곳 | 한글 휴무일 표기가 있는 8곳. V1은 인식하지 못해 무시한다 |
+| `OPEN_HOLIDAY`, 전문가 태그 | - | 일치 없음 | 해당 데이터 없음 |
+
+앱 데이터가 없어 고정값인 필드: `reviewCount` 0, `rating` null, `verified` false, 등원 여부 false. `rank=REVIEW`는 거리순과 같다. `size`는 최대 100이다.
+
+대조 중 발견해 고친 것: 동 단위 컬럼이 시딩되지 않던 문제, `ctg`·영업시간 순서, 가격 0원이 최저가가 되던 문제(`summary` API에도 적용), 자정 마감 `24:00` 표기, 빈 전화번호 표기.
+
+### 검증
+
+- `./gradlew test ktlintCheck`: 399개 통과
+- 지도 API 통합 테스트는 MySQL 8.0 Testcontainers, 시딩 테스트는 504곳 전체
+
+### 남은 일
+
+- 요금 태그 원본을 `avg_price_per_time.json`까지 넓힐지 결정
+- dev 서버 규모별 성능 비교
+- 프론트 `v1` 전환
 
 ## 2. 레거시에서 발견해 `v1`에서 고친 버그 (로컬 응답 대조 시 참고)
 
