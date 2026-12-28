@@ -15,8 +15,7 @@ data class BusinessStatus(
     val description: String,
     val code: BusinessStatusCode?,
 ) {
-    val isOpen: Boolean
-        get() = code == BusinessStatusCode.OPEN
+    fun opensNow(): Boolean = code == BusinessStatusCode.OPEN
 
     companion object {
         private val TIME_FORMAT = DateTimeFormatter.ofPattern("HH:mm")

@@ -91,7 +91,7 @@ enum class ServiceTag(
         now: LocalDateTime,
     ): Boolean =
         when (this) {
-            OPEN_NOW -> BusinessStatus.of(profiles, now).isOpen
+            OPEN_NOW -> BusinessStatus.of(profiles, now).opensNow()
             WEEKEND_OPEN -> weeklyRanges(profiles, REFERENCE_SATURDAY, days = 2).isNotEmpty()
             EARLY_DROP_OFF -> weeklyRanges(profiles).any { !it.start.isAfter(EARLY_DROP_OFF_TIME) }
             LATE_PICK_UP -> weeklyRanges(profiles).any { !it.end.isAfter(it.start) || !it.end.isBefore(LATE_PICK_UP_TIME) }

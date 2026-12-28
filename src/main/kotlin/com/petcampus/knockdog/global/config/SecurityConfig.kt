@@ -49,6 +49,9 @@ class SecurityConfig(
                 "/api/v0/auth/logout",
                 "/api/v1/users",
                 "/api/v1/kindergartens/comparisons",
+                "/api/v1/kindergartens/map",
+                "/api/v1/kindergartens/map/aggregations",
+                "/api/v1/kindergartens/count",
                 "/error",
             )
     }

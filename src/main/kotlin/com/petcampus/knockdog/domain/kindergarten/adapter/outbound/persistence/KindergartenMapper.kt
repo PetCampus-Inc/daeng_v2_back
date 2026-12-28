@@ -88,7 +88,7 @@ fun Kindergarten.toPriceImageJpaEntities(kindergartenId: Long): List<Kindergarte
 
 fun Kindergarten.toMenuJpaEntities(kindergartenId: Long): List<KindergartenMenuJpaEntity> = menus.map { it.toJpaEntity(kindergartenId) }
 
-private fun KindergartenBusinessHourJpaEntity.toDomain(): KindergartenBusinessHour =
+fun KindergartenBusinessHourJpaEntity.toDomain(): KindergartenBusinessHour =
     KindergartenBusinessHour(
         name = name,
         weekdayOpen = weekdayOpen,
