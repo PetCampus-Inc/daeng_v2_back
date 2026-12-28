@@ -1,10 +1,10 @@
-> 생성: 2026-09-02 · 최종 수정: 2026-09-14 22:40
+> 생성: 2026-09-02 · 최종 수정: 2026-12-28
 
 # kindergarten 도메인 마이그레이션 지시서
 
 - 설계 근거: [`0010`](../adr/0010-신규-db-인스턴스-스키마-재작성.md)(신규 DB 인스턴스), [`0011`](../adr/0011-유치원-도메인-신규db-단발컷오버.md)(source of truth 전환), [`0012`](../adr/0012-신규-서버-v0-미제공-원칙.md)(신규 서버는 `v0`를 만들지 않는다 — 일반 정책). 컷오버 논의 배경은 [`docs/work/KD3-413-kindergarten-static-lookup.md`](../work/KD3-413-kindergarten-static-lookup.md).
 - 원본: `daeng_v1_back`의 `kindergardeninfo/` 패키지. 조회 API의 실제 source of truth는 MySQL이 아니라 **Redis**였다(크롤링 JSON을 적재한 캐시) — `tb_school*`은 원장 인증 후 프로필 오버라이드만 담당.
-- **KD3-413에서 정적 조회(요약/상세/요금표) 구현 완료.** 이 서버는 `v0`를 만들지 않는다([`0012`](../adr/0012-신규-서버-v0-미제공-원칙.md)) — 유치원 도메인은 `v1`만 제공한다. 레거시 엔드포인트별 판정·이관 진척은 [`docs/inventory/api.md`](../inventory/api.md)(kindergarten 행)가 단일 기준이다. 지도/좌표 기반 동적 조회(map-view, near, autocomplete, filters/result)는 미착수(후속 하위 작업).
+- **KD3-413에서 정적 조회(요약/상세/요금표) 구현 완료.** 이 서버는 `v0`를 만들지 않는다([`0012`](../adr/0012-신규-서버-v0-미제공-원칙.md)) — 유치원 도메인은 `v1`만 제공한다. 레거시 엔드포인트별 판정·이관 진척은 [`docs/inventory/api.md`](../inventory/api.md)(kindergarten 행)가 단일 기준이다. 지도/좌표 기반 동적 조회(map-view, near, autocomplete, filters/result)도 `v1`로 구현했다([`map-api`](../work/kindergarten-map-api.md)).
 
 ## 0. 담당 데이터
 
@@ -31,7 +31,13 @@
 | `GET /api/v1/kindergartens/{id}/pricing` | 요금표("요금" 탭) — 상품유형·카테고리별 상품·가격표 이미지 |
 | `GET /api/v1/kindergartens/comparisons?ids=A&ids=B&lat=&lng=` | 유치원 비교("비교하기") — 정확히 2곳의 요금 집계·서비스 태그·영업시간·거리를 나란히 반환([`KD3-469`](../work/KD3-469-kindergarten-comparison.md)) |
 
-`{id}`는 `kindergartens.naver_place_id`(§0)다. 아직 없는 것(지도/좌표 기반 동적 조회, 지도-카운트 등)과 그 판정 근거는 [`docs/inventory/api.md`](../inventory/api.md)(kindergarten 행)에서 관리한다 — 여기서 다시 나열하지 않는다.
+| `GET /api/v1/kindergartens/map?refPoint=&bounds=&distance=&query=&filters=&region=&page=&size=` | 지도 목록. 범위·필터·페이지를 DB에서 처리하고 화면에 보이는 행만 조립한다 |
+| `GET /api/v1/kindergartens/map/aggregations?…&zoomLevel=` | 줌 10 이하는 시도, 13 이하는 시군구 단위 개수 |
+| `GET /api/v1/kindergartens/count?…` | 조건에 맞는 유치원 수 |
+| `GET /api/v1/kindergartens/{id}/nearby?lat=&lng=` | 3km 안의 다른 유치원 최대 10곳. 로그인하면 북마크 여부 포함 |
+| `GET /api/v1/kindergartens/autocomplete?query=&coord=` | 지역·필터 제안과 이름이 일치하는 유치원 |
+
+`{id}`는 `kindergartens.naver_place_id`(§0)다. 아직 없는 것과 그 판정 근거는 [`docs/inventory/api.md`](../inventory/api.md)(kindergarten 행)에서 관리한다 — 여기서 다시 나열하지 않는다.
 
 ### 1-1. 비교(`comparisons`) 상세
 
