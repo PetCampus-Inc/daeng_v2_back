@@ -40,4 +40,34 @@ class KindergartenSeedRegionTest {
         assertEquals(region, withRegion.region)
         assertNull(withoutRegion.region)
     }
+
+    @Test
+    fun `중복된 영업시간 이름, 카테고리, 링크, 옵션, 가격표 이미지는 첫 항목만 남긴다`() {
+        val duplicated =
+            crawled("서울특별시 송파구 가락로 1", null).copy(
+                categories = listOf("KINDERGARTEN", "KINDERGARTEN"),
+                links = List(2) { CrawledLink("ETC", "https://example.com") },
+                dogServices = listOf("HOTEL", "HOTEL"),
+                menuImageS3Keys = listOf("menu/a.webp", "menu/a.webp"),
+                businessHours =
+                    listOf(
+                        CrawledBusinessHour("DEFAULT", CrawledTimeRange("09:00", "18:00")),
+                        CrawledBusinessHour("DEFAULT", CrawledTimeRange("10:00", "17:00")),
+                    ),
+            )
+
+        val kindergarten = KindergartenSeedConverter.toDomain(duplicated, emptyList())
+
+        assertEquals(1, kindergarten.categories.size)
+        assertEquals(1, kindergarten.links.size)
+        assertEquals(1, kindergarten.options.size)
+        assertEquals(1, kindergarten.priceImages.size)
+        assertEquals(
+            "09:00",
+            kindergarten.businessHours
+                .single()
+                .weekdayOpen
+                .toString(),
+        )
+    }
 }
