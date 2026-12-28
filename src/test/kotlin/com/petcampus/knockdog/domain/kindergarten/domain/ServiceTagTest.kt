@@ -87,6 +87,19 @@ class ServiceTagTest {
     }
 
     @Test
+    fun `유치원 영업시간이 있으면 DEFAULT보다 먼저 본다`() {
+        val profiles = listOf(hours("00:00", "00:00"), hours("08:00", "19:00", name = "KINDERGARTEN"))
+        val now = LocalDateTime.of(2026, 12, 28, 12, 0)
+
+        assertEquals("19:00에 영업 종료", BusinessStatus.of(profiles, now).description)
+        assertFalse(ServiceTag.LATE_PICK_UP.matchesHours(profiles, now))
+        assertEquals(
+            "19:00에 영업 종료",
+            KindergartenOperatingStatusCalculator.calculate(profiles, now).description,
+        )
+    }
+
+    @Test
     fun `휴업중인 곳은 영업시간이 있어도 영업 조건에 걸리지 않는다`() {
         val suspended = listOf(hours("10:00", "21:00", name = "휴업중"), hours("10:00", "21:00"))
         val now = LocalDateTime.of(2026, 12, 28, 12, 0)

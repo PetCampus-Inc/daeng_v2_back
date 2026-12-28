@@ -1,6 +1,6 @@
 package com.petcampus.knockdog.domain.kindergarten.domain
 
-private val REPRESENTATIVE_PROFILES = listOf("default", "기본", "kindergarten", "daycare")
+private val REPRESENTATIVE_PROFILES = listOf("kindergarten", "daycare", "default", "기본")
 private const val SUSPENDED_PROFILE = "휴업중"
 
 fun List<KindergartenBusinessHour>.representative(): KindergartenBusinessHour? {
