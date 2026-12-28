@@ -1,5 +1,6 @@
 package com.petcampus.knockdog.domain.kindergarten.adapter.outbound.persistence
 
+import com.petcampus.knockdog.domain.kindergarten.domain.AdministrativeRegions
 import com.petcampus.knockdog.domain.kindergarten.domain.Kindergarten
 import com.petcampus.knockdog.domain.kindergarten.domain.KindergartenBusinessHour
 import com.petcampus.knockdog.domain.kindergarten.domain.KindergartenCategory
@@ -9,6 +10,8 @@ import com.petcampus.knockdog.domain.kindergarten.domain.KindergartenMenu
 import com.petcampus.knockdog.domain.kindergarten.domain.KindergartenOption
 import com.petcampus.knockdog.domain.kindergarten.domain.KindergartenOptionGroup
 import com.petcampus.knockdog.domain.kindergarten.domain.KindergartenPriceImage
+import com.petcampus.knockdog.domain.kindergarten.domain.KindergartenRegion
+import com.petcampus.knockdog.domain.kindergarten.domain.KindergartenSearchKeys
 import com.petcampus.knockdog.domain.kindergarten.domain.KindergartenSource
 import com.petcampus.knockdog.domain.kindergarten.domain.KindergartenStatus
 
@@ -40,6 +43,7 @@ fun KindergartenJpaEntity.toDomain(
         options = options.map { KindergartenOption(KindergartenOptionGroup.valueOf(it.optionGroup), it.optionCode) },
         priceImages = priceImages.map { KindergartenPriceImage(it.s3Key, it.displayOrder) },
         menus = menus.map { it.toDomain() },
+        region = legalDong?.let { KindergartenRegion(sigungu.orEmpty(), it, adminDong) },
     )
 
 fun Kindergarten.toJpaEntity(): KindergartenJpaEntity =
@@ -57,6 +61,14 @@ fun Kindergarten.toJpaEntity(): KindergartenJpaEntity =
         blogReviewCount = blogReviewCount,
         source = source.name,
         status = status.name,
+        shownOnMap = KindergartenSearchKeys.isShownOnMap(categories.map { it.value }),
+        sidoCode = AdministrativeRegions.sidoCode(address),
+        sigunguCode = AdministrativeRegions.sigunguCode(address),
+        sigungu = region?.sigungu,
+        legalDong = region?.legalDong,
+        adminDong = region?.adminDong,
+        nameNormalized = KindergartenSearchKeys.normalize(name),
+        nameChosung = KindergartenSearchKeys.chosung(name),
     )
 
 fun Kindergarten.toCategoryJpaEntities(kindergartenId: Long): List<KindergartenCategoryJpaEntity> =
